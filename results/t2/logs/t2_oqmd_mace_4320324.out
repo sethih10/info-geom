@@ -1,0 +1,24 @@
+NVIDIA GH200 120GB, 97871 MiB
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/env/lib64/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/env/lib64/python3.12/site-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+0 31024 2
+2000 31024 59
+4000 31024 115
+6000 31024 170
+8000 31024 226
+10000 31024 282
+12000 31024 347
+14000 31024 403
+16000 31024 459
+18000 31024 515
+20000 31024 570
+22000 31024 626
+24000 31024 682
+26000 31024 737
+28000 31024 793
+30000 31024 849
+[2026-12-23T13:31:35.339] error: *** JOB 4320324 ON rg1101 CANCELLED AT 2026-12-23T13:31:35 DUE TO TIME LIMIT ***

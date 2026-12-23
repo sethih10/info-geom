@@ -12,3 +12,5 @@ results/**/*_ckpt/
 results/t0/mp20_sites.jsonl
 results/t0/qm9_husugiyama_authors_encode.npz
 nohup.out
+results/t2/oqmd_predictions.parquet
+results/t2/oqmd_mace*.npz

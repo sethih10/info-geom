@@ -6,10 +6,10 @@ Last updated: 2026-12-23. Keep this file current: update it in the same commit a
 
 1. `CLAUDE.md`: the researcher's brief. Its working rules (section 3) are binding.
 2. This file.
-3. The reports, newest first: `notes/REPORT_T2_1a_T3_0.md`, `REPORT_T2_0.md`, `REPORT_T1.md`,
+3. The reports, newest first: `notes/REPORT_T2_1b.md`, `notes/REPORT_T2_1a_T3_0.md`, `REPORT_T2_0.md`, `REPORT_T1.md`,
    `REPORT_T0b.md`, `REPORT_T0.md`. One page each.
 4. `notes/LOG.md` (what was run, in order, with deviations), `notes/PREREG.md` (rules written
-   before each experiment; append only), `notes/CLAIMS.md` (every claim with its label, 1 to 109).
+   before each experiment; append only), `notes/CLAIMS.md` (every claim with its label, 1 to 119).
 
 ## How the researcher wants the work done
 
@@ -45,17 +45,25 @@ a crystal, exactly normalised" feasible, and novel enough for NeurIPS or ICLR?
 | T1 | Pairwise on sites against the researcher's idea (autoencoder with a many-body model on latent bits), one MP-20 task | Pairwise wins by 0.72 bits; ties with a tuned one-after-another model; 0 of 12 latent bits readable |
 | T2-0 | Disorder: thermal distribution of two elements on 8-site alloy cells with exact DFT energies (BA10-18) | Pairs carry a median 99% of the dependence, at least 95% in 21 of 30 cells (bar met exactly); Sugiyama's completion algorithm ties with least squares; MACE cannot replace DFT |
 | T2-1a | One model for all alloys (the hypernetwork idea of arXiv:2607.07127), leave one alloy out | No transfer with 10 alloys: worse than assuming no interaction |
+| T2-1b | The same idea on 3,488 alloy systems (copy of OQMD), against a plain regressor and MACE | Negative: 133 meV/atom against 95 (plain) and 101 (MACE); the lattice model is the bottleneck |
 | T3-0 | Many-body method on a lattice theory (Ising, discretised phi^4), exact | Applies trivially (the action is a pair model); after coarse-graining still at least 99.3% pairwise; nothing new |
 
 ## Open decision (waiting for the researcher)
 
-The one remaining test with a chance of a real result: **one network for all alloys against one
-fit per alloy**, on hundreds of alloy systems. It needs a larger DFT data set. Candidate: the
-AFLOW binary alloy library (search results say more than 650 two-element systems, free for
-scientific use; terms not yet read on the primary page). I asked: "Want me to read AFLOW's terms
-and, if they allow it, download its two-element alloy energies through its official interface for
-this test?" No answer yet. Do not download, and do not write the rules for that test, before the
-researcher says yes.
+Every use of the method as a predictor has now lost or tied. Recommendation given on 2026-12-23:
+use it as a measuring instrument on measured data where the interactions are unknown. Candidates
+from an exploration agent (claims 110 to 114):
+
+1. Artificial spin ice, Zenodo 10.5281/zenodo.8250892 (CC BY 4.0), already in `data/spinice/`:
+   7 temperatures, about 100 frames each, about 1,000 magnets per frame. Only the file format has
+   been looked at. Needed before any analysis: a section in `notes/PREREG.md` (windows of at most
+   23 magnets, held-out likelihood, a noise floor from shuffled data, frames are correlated in
+   time), and registration of magnet positions to the lattice.
+2. Quantum-gas-microscope snapshots of the Hubbard model, Harvard Dataverse 10.7910/DVN/1CSVBV:
+   files and terms not yet verified.
+3. Short-range order in multi-element alloys (Mendeley 10.17632/vt44jzp87k.1).
+
+Wait for the researcher's choice before starting one of these.
 
 Other items still open from earlier: milestones M1 and M3 of the brief were never run; bulk
 MAGNDATA needs a Bilbao Crystallographic Server account that only the researcher can register
@@ -67,12 +75,16 @@ never formally changed from "magnetic order".
 - MACE-MPA-0 as a source of training energies for alloys (36 meV/atom error; fails the check).
 - Sugiyama's completion algorithm against least squares on these cells (tie).
 - A latent space over 10 alloys, or any cross-alloy model on BA10-18 alone (too few systems).
+- A network that outputs pair couplings as an energy predictor across alloys (T2-1b: loses to a
+  plain regressor and to MACE on 3,488 systems).
+- Reaching aflow.org or oqmd.org from Roihu (time-outs); Hugging Face and Zenodo work.
 - The many-body method on a lattice theory whose action is known to be pairwise.
 
 ## Running things
 
 - Cluster: Roihu (CSC). Login and GPU nodes are aarch64. Slurm account `project_2001912`.
-  `gputest`: 15 minutes, `--gres=gpu:gh200:1 --ntasks=1`; about two jobs may be queued at once.
+  `gputest`: 15 minutes (a job that does not save before the limit loses everything; make long
+  loops resumable), `--gres=gpu:gh200:1 --ntasks=1`; about two jobs may be queued at once.
 - Environment: `source env.sh` in every shell. Install as in `README.md` (`env/` is not in the
   repository). Home quota is nearly full: `pip install --no-cache-dir`, keep files under /scratch.
 - Long runs: `nohup python -u script.py > log 2>&1 &`. Output piped through `grep` or `tail` is

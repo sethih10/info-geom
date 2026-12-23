@@ -1,0 +1,29 @@
+54 templates in 27 buckets {'fcc': 27, 'bcc': 27}
+53584 OQMD entries with <= 2 elements and <= 4 atoms
+spglib: ssm_get_exact_positions failed.
+spglib: get_bravais_exact_positions_and_lattice failed.
+{
+ "n_templates": 54,
+ "n_entries_small": 53584,
+ "n_binary_small": 51615,
+ "n_binary_in_a_template_bucket": 33728,
+ "n_rows": 61436,
+ "n_rows_with_pure": 61436,
+ "n_systems": 3488,
+ "n_pure_fcc": 89,
+ "n_pure_bcc": 89,
+ "templates_matched": "{('bcc', 'AgCu-635'): 6938, ('fcc', 'AgCu-29'): 6919, ('fcc', 'AgCu-28'): 6919, ('bcc', 'AgCu-656'): 6915, ('bcc', 'AgCu-646'): 6915, ('fcc', 'AgCu-25'): 6609, ('fcc', 'AgCu-15'): 6609, ('fcc', 'AgCu-4'): 5926, ('fcc', 'AgCu-3'): 5524, ('bcc', 'AgCu-638'): 371, ('bcc', 'AgCu-641'): 371, ('fcc', 'AgCu-7'): 310, ('fcc', 'AgCu-10'): 310, ('fcc', 'AgCu-17'): 132, ('bcc', 'AgCu-648'): 122, ('fcc', 'AgCu-5'): 70, ('fcc', 'AgCu-8'): 70, ('bcc', 'AgCu-651'): 66, ('bcc', 'AgCu-637'): 62, ('bcc', 'AgCu-640'): 62, ('bcc', 'AgCu-660'): 33, ('bcc', 'AgCu-659'): 33, ('fcc', 'AgCu-18'): 32, ('bcc', 'AgCu-649'): 30, ('fcc', 'AgCu-19'): 20, ('fcc', 'AgCu-16'): 16, ('fcc', 'AgCu-6'): 15, ('fcc', 'AgCu-9'): 15, ('fcc', 'AgCu-20'): 10, ('bcc', 'AgCu-645'): 5, ('bcc', 'AgCu-655'): 5, ('bcc', 'AgCu-639'): 1, ('bcc', 'AgCu-636'): 1}",
+ "structures_per_system_lattice": {
+  "1": 6,
+  "2": 39,
+  "3": 2974,
+  "4": 334,
+  "5": 936,
+  "6": 2255,
+  "7": 138,
+  "8": 257,
+  "9": 24,
+  "10": 8
+ },
+ "seconds": 304.7
+}

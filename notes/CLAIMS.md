@@ -352,3 +352,44 @@ All `agent-reported` (read by agents, not re-read by Claude). Re-read before cit
     lattice field theory, or a decomposition of a coarse-grained lattice distribution by
     interaction order. Neighbouring work: arXiv:2107.06898, 1710.05787, 2511.09859
     (`agent-reported`, result pages only).
+
+## 2026-12-23, exploration: where else could the method be applied (one agent, seed 731946, 29 searches, 20 pages)
+All `agent-reported`. "page read" = the agent opened the primary page; "snippet" = search result only.
+110. Candidate 1, snapshots of the doped Fermi-Hubbard model from a quantum-gas microscope. Data:
+     Harvard Dataverse 10.7910/DVN/1CSVBV (Chiu et al., Science 2019, arXiv:1810.03584); files,
+     size and licence not verified (page did not render). Closest work: correlator convolutional
+     networks, arXiv:2011.03474 (page read): a classifier between two theories that singles out
+     fourth-order correlators, not a decomposition of one distribution. A maximum-entropy or
+     inverse-Ising fit of such snapshots: not found after 3 searches.
+111. Candidate 2, artificial spin ice. Data: Zenodo 10.5281/zenodo.8250892 (Saccone et al., Nat.
+     Commun. 14, 5674, 2023): position and orientation of every nanomagnet over time at several
+     temperatures, 6.5 MB, CC BY 4.0 (page read). An inverse-Ising fit with a test of terms beyond
+     pairs on measured spin-ice states: not found after 3 searches. Related: arXiv:2012.10970,
+     2407.11165, 2609.14056, 2507.17726 (snippets).
+112. Candidate 3, short-range order in multi-element alloys. Sheriff, Cao, Freitas,
+     arXiv:2405.08628 (page read) measure order by a KL divergence of local motifs and argue that
+     pair (Warren-Cowley) parameters are incomplete, without a decomposition by order; their data
+     are on request only. Open substitute: Mendeley 10.17632/vt44jzp87k.1 (NbMoTa kinetic Monte
+     Carlo snapshots, CC BY 4.0; size not stated). Goff et al., arXiv:2102.10010 (page read).
+113. Rejected by the agent: Rydberg snapshots (no public raw data found), cluster selection by
+     information geometry (occupied: arXiv:1609.07175, 1110.5416, 1607.02038), learning lattice
+     models from simulation (crowded), proton order, zeolites, defects, adsorbates (pairwise or no
+     site-resolved public data), neutron spectra (not site configurations).
+114. The agent's own odds for a top-venue finding: 15 to 20% (candidate 1), 10 to 15% (2), 10% (3).
+
+## 2026-12-23, T2-1b: one model for many alloys (OQMD copy; 3,488 systems, 30,114 fcc and bcc compounds)
+115. On unseen alloy systems, a network that outputs a lattice model (three pair couplings and one
+     triplet term) predicts mixing energies with 133 meV/atom error [124, 143]; gradient boosting
+     on the same inputs without the lattice model 95 [86, 106]; MACE-MPA-0 without training on
+     these data 101 [91, 113]; predicting zero 469 (`checked`).
+116. The lattice-model structure therefore hurts by 39% (paired difference +37 [35, 39]), and
+     the network does not beat MACE (+31 [26, 36]); for metal pairs 124 against 92 and 76 (`checked`).
+117. With one to three known energies of the new system, the network as a prior (131 to 133)
+     beats a pair fit on those energies alone (313 to 391) and loses to MACE (101 to 103) (`checked`).
+118. A pair model fitted to each system-lattice separately misses a left-out compound by a median
+     136 meV/atom (109 with a triplet term) where mixing energies are typically 248: relaxed
+     ordered compounds across the periodic table are not well described by three pair couplings
+     (`checked`; 2,421 system-lattices with at least 6 structures of at most 4 atoms).
+119. Scope of 115 to 118: relaxed structures, a handful of prototypes per system, energies not
+     distributions; the licence of the OQMD copy used is stated as "unknown" on its card
+     (`checked` on the card; OQMD's own page could not be opened).

@@ -1,0 +1,57 @@
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Ac
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for As
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for B
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Bi
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Br
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for C
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Cl
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for F
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Ge
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for H
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for I
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Kr
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for N
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for O
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for P
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Pb
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for S
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Sb
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Se
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Si
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Sn
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Te
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/experiments/t2_oqmd.py:26: UserWarning: No data available for metallic_radius for Xe
+  r = e.metallic_radius or e.atomic_radius or e.atomic_radius_calculated
+30114 structures, 3488 systems, 19702 in metal pairs
+fold 0: H 38090.6  H2 35891.6  Flat 93.7  MACE 93.2  zero 459.2   {'H_weight_decay': 0.01, 'few_shot_ridge': 0.001, 'flat_lr': 0.1, 'flat_iter': 1000, 'inner_mae_H': 36482.67810673496, 'inner_mae_flat': 106.85175383027317}
+fold 1: H 39672.4  H2 37525.2  Flat 119.1  MACE 128.6  zero 498.9   {'H_weight_decay': 0.01, 'few_shot_ridge': 0.001, 'flat_lr': 0.1, 'flat_iter': 1000, 'inner_mae_H': 36893.54623635241, 'inner_mae_flat': 95.75200464777173}
+fold 2: H 37881.7  H2 36960.0  Flat 91.2  MACE 92.8  zero 455.4   {'H_weight_decay': 0.01, 'few_shot_ridge': 0.001, 'flat_lr': 0.1, 'flat_iter': 1000, 'inner_mae_H': 37509.50200810657, 'inner_mae_flat': 81.31527377727298}
+fold 3: H 37971.9  H2 35211.1  Flat 83.7  MACE 89.6  zero 448.3   {'H_weight_decay': 0.01, 'few_shot_ridge': 0.001, 'flat_lr': 0.1, 'flat_iter': 1000, 'inner_mae_H': 39879.12668083122, 'inner_mae_flat': 91.70340214167251}
+fold 4: H 40746.6  H2 38185.0  Flat 89.3  MACE 101.8  zero 484.6   {'H_weight_decay': 0.01, 'few_shot_ridge': 0.001, 'flat_lr': 0.1, 'flat_iter': 1000, 'inner_mae_H': 38831.25501994278, 'inner_mae_flat': 109.38917009122046}
+all {'Zero': 469.3, 'H2': 36753.5, 'H': 38871.5, 'Flat': 95.4, 'MACE': 101.2, 'H_on_mace_subset': 38871.5} | structure: hurts 406.532 {'diff': 38776.1276201892, 'lo': 37214.44592519346, 'hi': 40403.653459129935} | beats MACE: False {'diff': 38770.34012545907, 'lo': 37264.83080685666, 'hi': 40249.3037495962}
+  few-shot {1: {'prior': 19364.6, 'alone': 312.8, 'mace': 102.2, 'h0': 39560.7}, 2: {'prior': 10780.9, 'alone': 370.5, 'mace': 100.6, 'h0': 39494.8}, 3: {'prior': 4062.8, 'alone': 390.5, 'mace': 103.3, 'h0': 39536.3}} prior helps: False
+metals {'Zero': 337.0, 'H2': 24721.8, 'H': 24964.4, 'Flat': 92.2, 'MACE': 76.4, 'H_on_mace_subset': 24964.4} | structure: hurts 269.868 {'diff': 24872.251980849513, 'lo': 23846.74474679527, 'hi': 25890.842661571838} | beats MACE: False {'diff': 24888.03609875191, 'lo': 23849.747020899915, 'hi': 25922.90833686112}
+  few-shot {1: {'prior': 9439.8, 'alone': 195.3, 'mace': 78.4, 'h0': 24692.4}, 2: {'prior': 5751.8, 'alone': 233.4, 'mace': 75.2, 'h0': 24700.4}, 3: {'prior': 3812.9, 'alone': 244.8, 'mace': 80.2, 'h0': 24666.4}} prior helps: False
+{"all": {"n_system_lattices": 2421, "median_spread": 247.68680500000028, "median_loo_pair": 135.79274257716844, "median_loo_pair_triplet": 108.73362898256669, "frac_triplet_better": 0.5968608013217679}, "metals": {"n_system_lattices": 1890, "median_spread": 213.99236604166674, "median_loo_pair": 116.11262226029399, "median_loo_pair_triplet": 96.5175470535508, "frac_triplet_better": 0.5534391534391534}}

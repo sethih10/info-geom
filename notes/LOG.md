@@ -334,3 +334,50 @@ weights, with an interpretable latent space) can be used here. Rules in `notes/P
   lattice distribution by interaction order.
 - Repository: the researcher asked for a git repository at github.com/sethih10/info-geom so that
   another session can continue, commits under their name. See `notes/HANDOFF.md`.
+
+## 2026-12-23, T2-1b: one model for many alloys, and an exploration agent (researcher: "so where shall we apply? and complete your test. While launch another agent to explore more give it a random seed")
+- I read "complete your test" as the yes to the pending question (many-alloy test on a larger DFT
+  set). AFLOW (aflow.org, aflowlib.duke.edu) and oqmd.org timed out from the cluster; used the
+  ColabFit copy of OQMD on Hugging Face instead (`colabfit/JARVIS_OQMD_no_CFID`, revision
+  625886d1cb, 0.36 GB, sha256 9c14b0e1... and 91f785a3...), in `data/oqmd_jarvis/`. Licence on the
+  card: "unknown". No OQMD-derived per-structure file is committed to git.
+- Rules: `notes/PREREG.md`, section T2-1b, written before any energy was analysed.
+- Commands:
+  `python experiments/t2_oqmd_prep.py`  -> `data/oqmd_lattice.parquet`, `results/t2/oqmd_prep.json` (5 min)
+  `sbatch experiments/t2_oqmd_mace.sbatch` (resumable; run again until it prints "done") -> `results/t2/oqmd_mace.npz`
+  `python experiments/t2_oqmd.py`       -> `results/t2/oqmd.json`, `results/t2/oqmd.log` (12 min, CPU)
+  `python experiments/t3_figures.py`    -> `results/t2/fig_t2_oqmd.png`
+- Data found: 3,488 two-element systems, 30,114 structures (about 9 per system: L1_0, L1_2,
+  D0_22-type and one more on fcc; B2 and D0_3 on bcc), 19,702 of them in metal pairs.
+- Outcome against the rules (error on unseen systems, meV/atom, 95% interval over systems):
+  plain regressor 95 [86, 106]; MACE 101 [91, 113]; network that outputs the lattice model
+  133 [124, 143]; the same with pairs only 201; predict zero 469.
+  - "the lattice-model structure **hurts**": +39% against the plain regressor, difference
+    +37 [35, 39].
+  - "beats the pretrained energy model": **no**, +31 [26, 36]. Metal pairs: 124 against 76 (MACE)
+    and 92 (plain).
+  - Few-shot: with 1, 2, 3 revealed energies the corrected network (133, 131, 132) beats a pair
+    fit alone (313, 371, 391) but not MACE (102, 101, 103): "the prior helps" is **not** met.
+  - Secondary: a pair fit per system-lattice (at least 6 structures, leave one out) is off by a
+    median 136 meV/atom, 109 with the triplet term, for a typical mixing energy of 248. The limit
+    is the lattice-model family on relaxed compounds, not the network that predicts it.
+- My predictions: tie with the plain regressor, FAILED (hurts); error 40 to 70, FAILED (133);
+  MACE lower, held; triplet term lowers the pair-only error by more than 10%, held (34%);
+  prior helps at k = 1 only, FAILED (at no k).
+- Deviations and repairs:
+  1. Data source changed from AFLOW to a copy of OQMD (above). OQMD structures are relaxed and
+     only the common prototypes exist per system, so this is a test on ordered compounds, not on
+     enumerated arrangements as in BA10-18.
+  2. First run of `t2_oqmd.py` had a unit bug in my network (predictions multiplied by 100;
+     errors near 38,000). Fixed and re-run; the faulty log is kept as `oqmd_v0_unit_bug.log`. The
+     plain regressor and MACE numbers were identical in both runs.
+  3. GPU: job 4320324 hit the 15-minute limit before saving (lost); the script was made
+     resumable; job 4321247 did 27,150 structures, the rest ran on CPU (174 s); job 4321248
+     cancelled by me. About 30 GPU-minutes.
+  4. Pure-element references: one-atom fcc and bcc entries of OQMD; 89 elements each.
+- Exploration agent (seed 731946; 29 searches, 20 pages): claims 110 to 114. Its first two
+  candidates have open data. I downloaded the spin-ice set (Zenodo 10.5281/zenodo.8250892,
+  6.5 MB, CC BY 4.0, sha256 1f165c40...) into `data/spinice/` and looked at its format only:
+  7 temperatures (250 K to 310 K), 92 to 100 frames each, about 1,000 magnets per frame with
+  position, moment direction and axis (+-45 degrees). No correlation was computed; no rule is
+  written yet.

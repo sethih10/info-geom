@@ -1,6 +1,6 @@
 # mbo: symmetric many-body models for order on crystals
 
-Brief: `CLAUDE.md`. Reports: `notes/REPORT_T0.md` (magnetic order), `notes/REPORT_T0b.md` (generation, molecules, closing verdict), `notes/REPORT_T1.md` (pairwise on sites against a many-body model on latent bits), `notes/REPORT_T2_0.md` (disorder probe on binary alloys), `notes/REPORT_T2_1a_T3_0.md` (one model for all alloys; many-body method on a lattice theory).
+Brief: `CLAUDE.md`. Reports: `notes/REPORT_T0.md` (magnetic order), `notes/REPORT_T0b.md` (generation, molecules, closing verdict), `notes/REPORT_T1.md` (pairwise on sites against a many-body model on latent bits), `notes/REPORT_T2_0.md` (disorder probe on binary alloys), `notes/REPORT_T2_1a_T3_0.md` (one model for all alloys; many-body method on a lattice theory), `notes/REPORT_T2_1b.md` (the same on 3,488 alloy systems).
 
 **Continuing this work in a new session: read `notes/HANDOFF.md` first.**
 
@@ -35,6 +35,9 @@ Afterwards, in every shell: `source env.sh`.
     python experiments/t2_figures.py
     python experiments/t2_hyper.py              # T2-1a: one model for all alloys, leave one alloy out
     python experiments/t3_lattice.py            # T3-0: many-body method on Ising and phi^4, exact
+    python experiments/t2_oqmd_prep.py          # T2-1b: OQMD compounds on fcc and bcc lattices (needs data/oqmd_jarvis/)
+    sbatch experiments/t2_oqmd_mace.sbatch      # MACE on them; resumable, repeat until it prints "done"
+    python experiments/t2_oqmd.py               # one model for many alloys against a plain regressor and MACE
     python experiments/t3_figures.py
 Results and figures land in `results/t0/`, `results/t1/`, `results/t2/` and `results/t3/`. Decision rules are in `notes/PREREG.md`.
 

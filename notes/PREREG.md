@@ -458,3 +458,54 @@ experiment was coded or run. Data already on disk only; CPU only; no download.
 - Whatever B gives, the statement "the lattice theory is itself a member of the pair family, so
   the method applies but adds nothing to sampling it" is an argument from the form of the action
   and is tested only by part A.
+
+## 2026-12-23, T2-1b: one model for many alloys (researcher: "complete your test")
+Written while the matching script was running and before any energy of this data set was
+looked at (only counts of entries were seen).
+- Change of data source, stated here: AFLOW (aflow.org, aflowlib.duke.edu) and oqmd.org did not
+  answer from the cluster (time-outs). Used instead: the ColabFit copy of OQMD on Hugging Face,
+  `colabfit/JARVIS_OQMD_no_CFID`, revision 625886d1cb, 0.36 GB, 811,368 entries with DFT-PBE
+  formation energies. The card gives the licence as "unknown"; another mirror of OQMD on Hugging
+  Face states CC-BY-4.0; the OQMD site itself could not be opened. To be settled before any
+  redistribution; no OQMD-derived file goes into the git repository.
+- Data: OQMD compounds of two elements with at most 4 atoms that are decorations of the fcc or
+  bcc lattice (matched to the 54 derivative structures of BA10-18). Target: mixing energy
+  `E_mix = E_f(structure) - x E_f(pure A on that lattice) - (1 - x) E_f(pure B on that lattice)`,
+  meV/atom; x: fraction of A. Structures are relaxed in OQMD (unlike BA10-18).
+- Split: 5 folds by alloy system (seed 0); every structure of a system is in one fold.
+- Models, all trained on the training systems only, hyper-parameters by an inner split by
+  system, never on the test fold:
+  - H (the hypernetwork): a small network reads the two elements and the lattice and outputs the
+    lattice model: three pair couplings w_1..w_3 (symmetric in the two elements) and one triplet
+    coefficient t (antisymmetric). Prediction: `E_mix = -Σ_s w_s (1 - π_s) + t (τ - (2x - 1))`,
+    π_s: pair correlation of shell s, τ: correlation of the compact triangle. Trained on energies.
+  - H2: H with pair couplings only (t = 0).
+  - Flat: gradient boosting from the same element descriptors and the same structure numbers
+    (x, π_1..3, τ, lattice) straight to E_mix. No lattice-model structure.
+  - MACE-MPA-0, no training, on the same structures.
+  - Zero: E_mix = 0.
+  Element descriptors (pymatgen): electronegativity, metallic or atomic radius, group, row,
+  Mendeleev number.
+- Score: mean absolute error on held-out systems, meV/atom; 95% interval by bootstrap over systems.
+- Rules:
+  - "the lattice-model structure helps": error of H at least 5% below Flat, interval of the
+    paired difference excludes 0. "hurts": at least 5% above, interval excludes 0. Else "tie".
+  - "beats the pretrained energy model": error of H below MACE, interval excludes 0.
+  - Few-shot: for a held-out system-lattice with at least 4 structures, reveal k = 1, 2, 3
+    energies (5 random draws), predict the rest. H corrected by ridge towards its own prediction
+    (strength from the inner split) against a pair fit on the k energies alone (minimum norm) and
+    against MACE (no correction). "The prior helps" if the corrected H beats both at k = 1 and
+    k = 2, intervals excluding 0.
+  - Secondary, "how pairwise": per system-lattice with at least 6 structures, leave-one-structure-out
+    error of a three-coupling pair fit, with and without the triplet term.
+- Stop rule: if fewer than 200 alloy systems have at least 3 matched structures with both pure
+  references, the test is not run and the shortage is reported.
+- My predictions: H against Flat: tie. H error 40 to 70 meV/atom; MACE lower than H. The triplet
+  term lowers the error of H2 by more than 10%. Few-shot: the prior helps at k = 1 only.
+- Added before any energy was analysed (counts only seen: 3,488 systems, 30,416 structures, about
+  9 per system; stop rule not triggered): (i) a structure matched to two different templates is
+  dropped as ambiguous; (ii) Flat is trained on both labellings of every structure (which element
+  is called A), H is symmetric by construction; (iii) every score is also reported on the subset
+  where both elements are metals (pymatgen `is_metal`), because rare-gas and non-metal pairs on
+  an fcc or bcc lattice are artificial and may dominate the mean; the rules above are applied to
+  the full set, the metal subset is secondary; (iv) losses are absolute errors, to match the score.

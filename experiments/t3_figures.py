@@ -98,3 +98,29 @@ def fig_lattice():
 if __name__ == "__main__":
     fig_hyper()
     fig_lattice()
+
+
+def fig_oqmd():
+    d = json.loads((ROOT / "results" / "t2" / "oqmd.json").read_text())
+    style.use()
+    fig, ax = plt.subplots(1, 2, figsize=(10.6, 3.3), gridspec_kw={"wspace": 0.75})
+    rows = [("Flat", "Plain regressor, no lattice model", style.NEUTRAL), ("MACE", "Pretrained energy model (MACE)", style.NEUTRAL),
+            ("H", "Network that outputs the lattice model\n(pairs and one triplet term)", style.PAIR),
+            ("H2", "Same, pairs only", style.PAIR), ("Zero", "Predict zero", style.NEUTRAL)]
+    for a, key, title in ((ax[0], "all", "All 3,488 systems"), (ax[1], "metals", "Metal pairs only")):
+        y = np.arange(len(rows))[::-1]
+        for yy, (k, lab, col) in zip(y, rows):
+            v = d[key][k]["mae"]
+            a.barh(yy, v, color=col, height=0.62, alpha=0.55 if k == "H2" else 1.0)
+            a.text(v + 6, yy, f"{v:.0f}", va="center", fontsize=8.5)
+        a.set_yticks(y, [r[1] for r in rows], fontsize=8)
+        a.set_xlim(0, 540)
+        a.grid(axis="y", visible=False)
+        a.set_xlabel("error on unseen alloy systems (meV per atom; lower is better)", fontsize=8.5)
+        a.set_title(title)
+    fig.savefig(ROOT / "results" / "t2" / "fig_t2_oqmd.png")
+    plt.close(fig)
+
+
+if __name__ == "__main__":
+    fig_oqmd()
