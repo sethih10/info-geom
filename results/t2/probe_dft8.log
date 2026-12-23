@@ -1,0 +1,100 @@
+AgCu_bcc T*=1492 {'D1_bits': 3.387, 'share_2': 0.874, 'share_3': 0.965, 'share_4': 0.995, 'share_nn': 0.814}
+AgCu_fcc T*=1598 {'D1_bits': 3.706, 'share_2': 0.946, 'share_3': 0.991, 'share_4': 0.996, 'share_nn': 0.929}
+AgCu_hcp T*=1725 {'D1_bits': 3.595, 'share_2': 0.919, 'share_3': 0.975, 'share_4': 0.994, 'share_nn': 0.857}
+AlFe_bcc T*=3808 {'D1_bits': 3.988, 'share_2': 0.991, 'share_3': 0.993, 'share_4': 1.0, 'share_nn': 0.991}
+AlFe_fcc T*=459 {'D1_bits': 3.967, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.978}
+AlFe_hcp T*=461 {'D1_bits': 3.422, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.155}
+AlMg_bcc T*=195 {'D1_bits': 3.902, 'share_2': 0.89, 'share_3': 0.984, 'share_4': 0.997, 'share_nn': 0.882}
+AlMg_fcc T*=246 {'D1_bits': 3.995, 'share_2': 0.996, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.905}
+AlMg_hcp T*=174 {'D1_bits': 4.0, 'share_2': 0.991, 'share_3': 0.999, 'share_4': 1.0, 'share_nn': 0.143}
+AlNi_bcc T*=4806 {'D1_bits': 3.951, 'share_2': 0.999, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.993}
+AlNi_fcc T*=244 {'D1_bits': 3.972, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.998}
+AlNi_hcp T*=824 {'D1_bits': 3.972, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.176}
+AlTi_bcc T*=201 {'D1_bits': 3.748, 'share_2': 0.795, 'share_3': 0.96, 'share_4': 1.0, 'share_nn': 0.628}
+AlTi_fcc T*=1444 {'D1_bits': 3.979, 'share_2': 0.997, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.989}
+AlTi_hcp T*=1222 {'D1_bits': 3.988, 'share_2': 0.997, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.183}
+CoNi_bcc T*=291 {'D1_bits': 1.475, 'share_2': 0.204, 'share_3': 0.759, 'share_4': 0.96, 'share_nn': 0.174}
+CoNi_fcc T*=473 {'D1_bits': 3.727, 'share_2': 0.948, 'share_3': 0.992, 'share_4': 0.996, 'share_nn': 0.948}
+CoNi_hcp T*=319 {'D1_bits': 3.868, 'share_2': 0.954, 'share_3': 0.978, 'share_4': 0.998, 'share_nn': 0.713}
+CuFe_bcc T*=2903 {'D1_bits': 3.923, 'share_2': 0.985, 'share_3': 0.999, 'share_4': 0.999, 'share_nn': 0.982}
+CuFe_fcc T*=4297 {'D1_bits': 3.999, 'share_2': 0.996, 'share_3': 0.997, 'share_4': 0.999, 'share_nn': 0.994}
+CuFe_hcp T*=4509 {'D1_bits': 3.997, 'share_2': 0.998, 'share_3': 0.999, 'share_4': 1.0, 'share_nn': 0.97}
+CuNi_bcc T*=110 {'D1_bits': 3.434, 'share_2': 0.997, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.815}
+CuNi_fcc T*=113 {'D1_bits': 4.0, 'share_2': 0.986, 'share_3': 0.988, 'share_4': 1.0, 'share_nn': 0.0}
+CuNi_hcp T*=245 {'D1_bits': 3.969, 'share_2': 0.971, 'share_3': 0.986, 'share_4': 1.0, 'share_nn': 0.78}
+FeV_bcc T*=1245 {'D1_bits': 3.693, 'share_2': 0.936, 'share_3': 0.993, 'share_4': 1.0, 'share_nn': 0.746}
+FeV_fcc T*=370 {'D1_bits': 3.314, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.806}
+FeV_hcp T*=341 {'D1_bits': 3.072, 'share_2': 1.0, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.213}
+NbNi_bcc T*=627 {'D1_bits': 2.43, 'share_2': 0.89, 'share_3': 0.96, 'share_4': 1.0, 'share_nn': 0.559}
+NbNi_fcc T*=2441 {'D1_bits': 3.981, 'share_2': 0.994, 'share_3': 0.998, 'share_4': 1.0, 'share_nn': 0.976}
+NbNi_hcp T*=4046 {'D1_bits': 2.998, 'share_2': 0.961, 'share_3': 0.997, 'share_4': 1.0, 'share_nn': 0.33}
+{
+ "at_T_star": {
+  "n_cells": 30,
+  "n_with_dependence": 30,
+  "share_2_quartiles": [
+   0.9461726958120106,
+   0.9914401740893798,
+   0.9980022842191516
+  ],
+  "share_2_iqr": 0.051829588407141025,
+  "frac_share_2_ge_0.95": 0.7,
+  "frac_share_3_ge_0.95": 0.9666666666666667,
+  "frac_share_4_ge_0.95": 1.0,
+  "frac_share_nn_ge_0.95": 0.3,
+  "share_nn_median": 0.8144872849091394,
+  "outcome_A_pair_terms_suffice": true,
+  "outcome_C_one_coupling": false,
+  "no_finding": false
+ },
+ "at_1000K": {
+  "n_cells": 30,
+  "n_with_dependence": 30,
+  "share_2_quartiles": [
+   0.895232618565343,
+   0.9745820887147139,
+   0.9999105330197413
+  ],
+  "share_2_iqr": 0.10467791445439834,
+  "frac_share_2_ge_0.95": 0.6666666666666666,
+  "frac_share_3_ge_0.95": 0.8,
+  "frac_share_4_ge_0.95": 0.7333333333333333,
+  "frac_share_nn_ge_0.95": 0.3333333333333333,
+  "share_nn_median": 0.6666988527040618,
+  "outcome_A_pair_terms_suffice": false,
+  "outcome_C_one_coupling": false,
+  "no_finding": false
+ },
+ "part_c_order2": {
+  "n_pairs": 300,
+  "median_kl_lbtc": 0.21424153498378812,
+  "median_kl_ls": 0.2507542345662526,
+  "mean_kl_lbtc": 1.1974470642003185,
+  "mean_kl_ls": 2.919076933014757,
+  "frac_lbtc_lower_kl": 0.51,
+  "wilcoxon_p_kl": 4.813413416391128e-05,
+  "verdict_kl": "tie",
+  "median_rmse_lbtc": 24.98229884281269,
+  "median_rmse_ls": 17.596860362543893,
+  "frac_lbtc_lower_rmse": 0.2833333333333333,
+  "wilcoxon_p_rmse": 1.5531194046684244e-12,
+  "lowest_ok_lbtc": 0.75,
+  "lowest_ok_ls": 0.7433333333333333
+ },
+ "part_c_order3": {
+  "n_pairs": 300,
+  "median_kl_lbtc": 0.2790099718203387,
+  "median_kl_ls": 0.16555016606003917,
+  "mean_kl_lbtc": 1.1448492788209474,
+  "mean_kl_ls": 1.944477098789758,
+  "frac_lbtc_lower_kl": 0.47,
+  "wilcoxon_p_kl": 0.8533300455091692,
+  "verdict_kl": "tie",
+  "median_rmse_lbtc": 29.984005969746878,
+  "median_rmse_ls": 14.89490328167266,
+  "frac_lbtc_lower_rmse": 0.2,
+  "wilcoxon_p_rmse": 6.00062114561884e-26,
+  "lowest_ok_lbtc": 0.65,
+  "lowest_ok_ls": 0.7566666666666667
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "note": "ADDITIONAL METRIC, decided after the first results (results/t0/qm9_skeleton.json) had been seen; not part of the pre-registered protocol. No retraining and no change of the selected settings. The test split is read a second time here, only to score the already selected models at the level of the whole orbit.",
+ "definition": "orbit bits = -log2(sum of p over the distinct images of the observed assignment under the skeleton automorphisms)",
+ "eval_split": "test",
+ "n_eval": 6642,
+ "n_orbit_eq_1": 3968,
+ "n_orbit_gt_1": 2674,
+ "n_orbit_members_total": 10020,
+ "largest_orbit": 9,
+ "n_molecules_where_enumerated_orbit_size_differs_from_stored": 0,
+ "mean_log2_orbit": 0.4516863538966412,
+ "mean_log2_orbit_given_orbit_gt_1": 1.1219524168217991,
+ "mean_one_over_orbit_given_orbit_gt_1": 0.4706380370647386,
+ "device": "cpu",
+ "job_id": "none",
+ "models": {
+  "indep": {
+   "selected": {
+    "lr": 0.0003,
+    "wd": 0.0,
+    "stopping_epoch": 11,
+    "val_bits": 8.494312170584088
+   },
+   "orbit_bits_per_molecule": {
+    "all": {
+     "mean": 7.331426448040241,
+     "se": 0.02859697268064549,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 7.218784367543241,
+     "se": 0.03774824578253288,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 7.498578196511481,
+     "se": 0.043487415293944356,
+     "n": 2674
+    }
+   },
+   "observed_member_bits_per_molecule": {
+    "all": {
+     "mean": 7.783112799845743,
+     "se": 0.029617341465862944,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 7.218784367543241,
+     "se": 0.03774824578253288,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 8.620530608139056,
+     "se": 0.04284943064417304,
+     "n": 2674
+    }
+   },
+   "max_abs_diff_observed_member_bits_vs_first_run": 4.657138291896956e-06,
+   "max_abs_diff_orbit_bits_vs_nll_minus_log2_orbit": 1.9777991298042252e-06,
+   "share_of_orbit_mass_on_dataset_member_given_orbit_gt_1": {
+    "mean": 0.470638039017397,
+    "se": 0.001595490837009234,
+    "n": 2674
+   },
+   "seconds": 0.5161800384521484
+  },
+  "pair": {
+   "selected": {
+    "lr": 0.0003,
+    "wd": 0.01,
+    "stopping_epoch": 41,
+    "val_bits": 7.354630408931421
+   },
+   "orbit_bits_per_molecule": {
+    "all": {
+     "mean": 6.150227048103849,
+     "se": 0.024206547424261586,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 6.037919862963126,
+     "se": 0.026080524524004535,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 6.316881838918506,
+     "se": 0.04583343924135699,
+     "n": 2674
+    }
+   },
+   "observed_member_bits_per_molecule": {
+    "all": {
+     "mean": 6.60191339923613,
+     "se": 0.02527729783662996,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 6.037919862963126,
+     "se": 0.026080524524004535,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 7.4388342488738575,
+     "se": 0.04479341383657032,
+     "n": 2674
+    }
+   },
+   "max_abs_diff_observed_member_bits_vs_first_run": 7.4899312725307254e-06,
+   "max_abs_diff_orbit_bits_vs_nll_minus_log2_orbit": 1.9079337949534647e-06,
+   "share_of_orbit_mass_on_dataset_member_given_orbit_gt_1": {
+    "mean": 0.4706380396013214,
+    "se": 0.0015954908582925648,
+    "n": 2674
+   },
+   "seconds": 10.431153297424316
+  },
+  "ar": {
+   "selected": {
+    "lr": 0.001,
+    "wd": 0.0,
+    "stopping_epoch": 20,
+    "val_bits": 6.59876036271635
+   },
+   "orbit_bits_per_molecule": {
+    "all": {
+     "mean": 5.747048415222827,
+     "se": 0.027235234516054942,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 5.621088851008124,
+     "se": 0.03273057509689252,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 5.933962233773293,
+     "se": 0.046865731113614854,
+     "n": 2674
+    }
+   },
+   "observed_member_bits_per_molecule": {
+    "all": {
+     "mean": 5.879927274576786,
+     "se": 0.028309804623993542,
+     "n": 6642
+    },
+    "orbit_eq_1": {
+     "mean": 5.621088851008124,
+     "se": 0.03273057509689252,
+     "n": 3968
+    },
+    "orbit_gt_1": {
+     "mean": 6.26402258673851,
+     "se": 0.04994228236307569,
+     "n": 2674
+    }
+   },
+   "max_abs_diff_observed_member_bits_vs_first_run": 9.616176402715837e-06,
+   "max_abs_diff_orbit_bits_vs_nll_minus_log2_orbit": 13.483517228713975,
+   "share_of_orbit_mass_on_dataset_member_given_orbit_gt_1": {
+    "mean": 0.8537143130975146,
+    "se": 0.004321559695364453,
+    "n": 2674
+   },
+   "seconds": 2.225757360458374
+  }
+ },
+ "paired_orbit_bits_indep_minus_pair": {
+  "all": {
+   "mean": 1.1811993999363914,
+   "se": 0.02057874056767757,
+   "n": 6642
+  },
+  "orbit_eq_1": {
+   "mean": 1.180864504580115,
+   "se": 0.027080899492661643,
+   "n": 3968
+  },
+  "orbit_gt_1": {
+   "mean": 1.1816963575929755,
+   "se": 0.03159621943711922,
+   "n": 2674
+  }
+ },
+ "paired_orbit_bits_ar_minus_pair": {
+  "all": {
+   "mean": -0.4031786328810224,
+   "se": 0.01893427190969676,
+   "n": 6642
+  },
+  "orbit_eq_1": {
+   "mean": -0.4168310119550031,
+   "se": 0.025475804202983735,
+   "n": 3968
+  },
+  "orbit_gt_1": {
+   "mean": -0.3829196051452128,
+   "se": 0.02797948962256442,
+   "n": 2674
+  }
+ },
+ "total_seconds": 16.52187991142273
+}

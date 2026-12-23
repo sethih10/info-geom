@@ -1,0 +1,142 @@
+NVIDIA GH200 120GB, 97871 MiB
+device cuda; task loaded 0.9s; grid g3
+== K16_w256_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.562 bits  val rec 17.301 bits  val all-sites-correct 0.001
+  ae ep  25 train loss(last batch) 9.355 bits  val rec 7.970 bits  val all-sites-correct 0.065
+  ae ep  50 train loss(last batch) 8.080 bits  val rec 7.569 bits  val all-sites-correct 0.083
+  ae ep  75 train loss(last batch) 7.477 bits  val rec 7.330 bits  val all-sites-correct 0.095
+  ae ep 100 train loss(last batch) 7.125 bits  val rec 7.212 bits  val all-sites-correct 0.095
+  ae ep 125 train loss(last batch) 6.864 bits  val rec 7.137 bits  val all-sites-correct 0.104
+  ae ep 149 train loss(last batch) 7.267 bits  val rec 7.118 bits  val all-sites-correct 0.109
+  ae done 39s best epoch 140 val {'bits': 7.101462364196777, 'acc': 0.11004666984081268, 'bits_novel': 7.152432441711426, 'acc_novel': 0.10287556052207947} train {'bits': 3.986664295196533, 'acc': 0.39181628823280334, 'bits_novel': nan, 'acc_novel': nan}
+  cache 1.7s; codes 6152 distinct train, 0.640 of val codes seen in train
+  indep_bits  val novel 12.693 all 12.647 code bits 15.963 step 200 (12s)
+  two_body    val novel 12.606 all 12.559 code bits 13.985 step 1200 (12s)
+  three_body  val novel 12.588 all 12.540 code bits 13.388 step 1300 (12s)
+  ar_bits     val novel 12.580 all 12.531 code bits 13.312 step 1700 (28s)
+  pooled order 1: lam 1e-06  val code bits 15.982  val novel score 12.694
+  pooled order 2: lam 1e-05  val code bits 14.167  val novel score 12.628
+  pooled order 3: lam 0.0001  val code bits 13.729  val novel score 12.621
+  uniform prior val novel 12.697; I1 {'order1': 15.981834053143288, 'order2': 14.166891883341744, 'order3': 13.728866756131074, 'share_order2': 0.8055785684099543}
+   total 113s; job elapsed 1.9 min
+== K8_w256_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.531 bits  val rec 17.263 bits  val all-sites-correct 0.000
+  ae ep  25 train loss(last batch) 11.089 bits  val rec 9.881 bits  val all-sites-correct 0.023
+  ae ep  50 train loss(last batch) 9.955 bits  val rec 9.560 bits  val all-sites-correct 0.027
+  ae ep  75 train loss(last batch) 9.514 bits  val rec 9.499 bits  val all-sites-correct 0.029
+  ae ep 100 train loss(last batch) 8.959 bits  val rec 9.374 bits  val all-sites-correct 0.030
+  ae ep 125 train loss(last batch) 9.064 bits  val rec 9.383 bits  val all-sites-correct 0.029
+  ae ep 149 train loss(last batch) 8.902 bits  val rec 9.323 bits  val all-sites-correct 0.029
+  ae done 38s best epoch 145 val {'bits': 9.3184814453125, 'acc': 0.028494225814938545, 'bits_novel': 9.370755195617676, 'acc_novel': 0.023797720670700073} train {'bits': 6.1802520751953125, 'acc': 0.20425887405872345, 'bits_novel': nan, 'acc_novel': nan}
+  cache 0.6s; codes 246 distinct train, 0.999 of val codes seen in train
+  indep_bits  val novel 12.781 all 12.732 code bits 7.895 step 1200 (11s)
+  two_body    val novel 12.701 all 12.652 code bits 7.344 step 600 (11s)
+  three_body  val novel 12.676 all 12.627 code bits 7.197 step 2000 (12s)
+  ar_bits     val novel 12.667 all 12.616 code bits 7.090 step 1700 (15s)
+  pooled order 1: lam 1e-06  val code bits 7.988  val novel score 12.791
+  pooled order 2: lam 0.001  val code bits 7.579  val novel score 12.732
+  pooled order 3: lam 0.0001  val code bits 7.449  val novel score 12.714
+  uniform prior val novel 12.794; I1 {'order1': 7.987852756940822, 'order2': 7.578528249998988, 'order3': 7.44860054749286, 'share_order2': 0.759059489734615}
+   total 93s; job elapsed 3.4 min
+== K16_w256_p0.1_e0.05_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.551 bits  val rec 17.296 bits  val all-sites-correct 0.001
+  ae ep  25 train loss(last batch) 8.189 bits  val rec 7.320 bits  val all-sites-correct 0.094
+  ae ep  50 train loss(last batch) 7.017 bits  val rec 6.776 bits  val all-sites-correct 0.131
+  ae ep  75 train loss(last batch) 6.364 bits  val rec 6.379 bits  val all-sites-correct 0.167
+  ae ep 100 train loss(last batch) 5.438 bits  val rec 6.116 bits  val all-sites-correct 0.188
+  ae ep 125 train loss(last batch) 5.616 bits  val rec 6.015 bits  val all-sites-correct 0.194
+  ae ep 149 train loss(last batch) 5.315 bits  val rec 5.937 bits  val all-sites-correct 0.204
+  ae done 38s best epoch 148 val {'bits': 5.936488151550293, 'acc': 0.2041267454624176, 'bits_novel': 5.9823737144470215, 'acc_novel': 0.19806644320487976} train {'bits': 2.8565192222595215, 'acc': 0.5565761923789978, 'bits_novel': nan, 'acc_novel': nan}
+  cache 1.6s; codes 8032 distinct train, 0.498 of val codes seen in train
+  indep_bits  val novel 12.691 all 12.649 code bits 15.842 step 1700 (11s)
+  two_body    val novel 12.648 all 12.603 code bits 14.654 step 1100 (12s)
+  three_body  val novel 12.635 all 12.591 code bits 14.499 step 700 (12s)
+  ar_bits     val novel 12.622 all 12.576 code bits 14.333 step 1500 (28s)
+  pooled order 1: lam 1e-06  val code bits 15.967  val novel score 12.707
+  pooled order 2: lam 1e-06  val code bits 15.006  val novel score 12.690
+  pooled order 3: lam 0.0001  val code bits 14.739  val novel score 12.683
+  uniform prior val novel 12.716; I1 {'order1': 15.967016126118551, 'order2': 15.006447441956015, 'order3': 14.739099745476096, 'share_order2': 0.7822753237154146}
+   total 110s; job elapsed 5.3 min
+== K8_w256_p0.1_e0.05_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.523 bits  val rec 17.258 bits  val all-sites-correct 0.000
+  ae ep  25 train loss(last batch) 9.886 bits  val rec 9.338 bits  val all-sites-correct 0.037
+  ae ep  50 train loss(last batch) 9.063 bits  val rec 9.212 bits  val all-sites-correct 0.040
+  ae ep  75 train loss(last batch) 7.891 bits  val rec 9.078 bits  val all-sites-correct 0.044
+  ae ep 100 train loss(last batch) 7.987 bits  val rec 8.983 bits  val all-sites-correct 0.045
+  ae ep 125 train loss(last batch) 7.623 bits  val rec 8.949 bits  val all-sites-correct 0.048
+  ae ep 149 train loss(last batch) 7.882 bits  val rec 8.964 bits  val all-sites-correct 0.045
+  ae done 38s best epoch 134 val {'bits': 8.93041706085205, 'acc': 0.04618029668927193, 'bits_novel': 8.986714363098145, 'acc_novel': 0.040654439479112625} train {'bits': 5.515531063079834, 'acc': 0.26062631607055664, 'bits_novel': nan, 'acc_novel': nan}
+  cache 0.6s; codes 256 distinct train, 1.000 of val codes seen in train
+  indep_bits  val novel 12.748 all 12.699 code bits 7.895 step 600 (11s)
+  two_body    val novel 12.711 all 12.662 code bits 7.646 step 500 (11s)
+  three_body  val novel 12.694 all 12.644 code bits 7.570 step 2000 (11s)
+  ar_bits     val novel 12.699 all 12.649 code bits 7.602 step 1700 (15s)
+  pooled order 1: lam 1e-06  val code bits 7.961  val novel score 12.757
+  pooled order 2: lam 1e-06  val code bits 7.830  val novel score 12.734
+  pooled order 3: lam 1e-06  val code bits 7.765  val novel score 12.725
+  uniform prior val novel 12.763; I1 {'order1': 7.960919231000051, 'order2': 7.830113575759204, 'order3': 7.7649356050403995, 'share_order2': 0.6674315499590614}
+   total 92s; job elapsed 6.8 min
+== K12_w256_p0.3_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.643 bits  val rec 17.351 bits  val all-sites-correct 0.000
+  ae ep  25 train loss(last batch) 11.242 bits  val rec 9.404 bits  val all-sites-correct 0.028
+  ae ep  50 train loss(last batch) 10.722 bits  val rec 8.875 bits  val all-sites-correct 0.035
+  ae ep  75 train loss(last batch) 9.893 bits  val rec 8.620 bits  val all-sites-correct 0.037
+  ae ep 100 train loss(last batch) 10.354 bits  val rec 8.488 bits  val all-sites-correct 0.039
+  ae ep 125 train loss(last batch) 9.768 bits  val rec 8.390 bits  val all-sites-correct 0.042
+  ae ep 149 train loss(last batch) 9.633 bits  val rec 8.302 bits  val all-sites-correct 0.044
+  ae done 38s best epoch 149 val {'bits': 8.302303314208984, 'acc': 0.043723899871110916, 'bits_novel': 8.335711479187012, 'acc_novel': 0.04164601117372513} train {'bits': 6.948761940002441, 'acc': 0.11173278093338013, 'bits_novel': nan, 'acc_novel': nan}
+  cache 0.6s; codes 1697 distinct train, 0.955 of val codes seen in train
+  indep_bits  val novel 12.832 all 12.798 code bits 11.552 step 1400 (11s)
+  two_body    val novel 12.670 all 12.636 code bits 9.813 step 1900 (11s)
+  three_body  val novel 12.592 all 12.555 code bits 9.344 step 2000 (11s)
+  ar_bits     val novel 12.647 all 12.612 code bits 9.465 step 2000 (15s)
+  pooled order 1: lam 1e-06  val code bits 11.976  val novel score 12.886
+  pooled order 2: lam 0.0001  val code bits 10.506  val novel score 12.827
+  pooled order 3: lam 0.0001  val code bits 10.206  val novel score 12.813
+  uniform prior val novel 12.888; I1 {'order1': 11.975894905364715, 'order2': 10.506151061255892, 'order3': 10.206252583483455, 'share_order2': 0.8305315859231807}
+   total 96s; job elapsed 8.4 min
+== K12_w128_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.818 bits  val rec 17.567 bits  val all-sites-correct 0.000
+  ae ep  25 train loss(last batch) 10.758 bits  val rec 9.146 bits  val all-sites-correct 0.041
+  ae ep  50 train loss(last batch) 9.591 bits  val rec 8.665 bits  val all-sites-correct 0.047
+  ae ep  75 train loss(last batch) 9.262 bits  val rec 8.520 bits  val all-sites-correct 0.053
+  ae ep 100 train loss(last batch) 8.938 bits  val rec 8.346 bits  val all-sites-correct 0.053
+  ae ep 125 train loss(last batch) 9.197 bits  val rec 8.241 bits  val all-sites-correct 0.057
+  ae ep 149 train loss(last batch) 9.033 bits  val rec 8.211 bits  val all-sites-correct 0.058
+  ae done 38s best epoch 140 val {'bits': 8.206649780273438, 'acc': 0.055760253220796585, 'bits_novel': 8.246618270874023, 'acc_novel': 0.05280119180679321} train {'bits': 6.475603103637695, 'acc': 0.1591649353504181, 'bits_novel': nan, 'acc_novel': nan}
+  cache 0.6s; codes 1872 distinct train, 0.957 of val codes seen in train
+  indep_bits  val novel 12.708 all 12.669 code bits 11.721 step 1600 (11s)
+  two_body    val novel 12.587 all 12.547 code bits 10.209 step 1900 (12s)
+  three_body  val novel 12.549 all 12.508 code bits 10.003 step 1900 (12s)
+  ar_bits     val novel 12.560 all 12.519 code bits 9.964 step 2000 (15s)
+  pooled order 1: lam 1e-06  val code bits 11.974  val novel score 12.724
+  pooled order 2: lam 1e-06  val code bits 10.615  val novel score 12.658
+  pooled order 3: lam 0.0001  val code bits 10.440  val novel score 12.652
+  uniform prior val novel 12.721; I1 {'order1': 11.973746006682621, 'order2': 10.614926361225741, 'order3': 10.440191821504444, 'share_order2': 0.8860591028278559}
+   total 97s; job elapsed 10.0 min
+== K12_w256_p0.1_e0.1_wd0.0001_ep300_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0
+  ae ep   0 train loss(last batch) 17.660 bits  val rec 17.396 bits  val all-sites-correct 0.000
+  ae ep  25 train loss(last batch) 9.896 bits  val rec 9.002 bits  val all-sites-correct 0.037
+  ae ep  50 train loss(last batch) 9.145 bits  val rec 8.468 bits  val all-sites-correct 0.050
+  ae ep  75 train loss(last batch) 8.210 bits  val rec 8.322 bits  val all-sites-correct 0.059
+  ae ep 100 train loss(last batch) 8.634 bits  val rec 8.231 bits  val all-sites-correct 0.054
+  ae ep 125 train loss(last batch) 8.565 bits  val rec 8.219 bits  val all-sites-correct 0.056
+  ae ep 150 train loss(last batch) 8.231 bits  val rec 8.212 bits  val all-sites-correct 0.062
+  ae ep 175 train loss(last batch) 7.884 bits  val rec 8.270 bits  val all-sites-correct 0.061
+  ae ep 200 train loss(last batch) 7.487 bits  val rec 8.250 bits  val all-sites-correct 0.060
+  ae ep 225 train loss(last batch) 7.532 bits  val rec 8.269 bits  val all-sites-correct 0.063
+  ae ep 250 train loss(last batch) 7.560 bits  val rec 8.249 bits  val all-sites-correct 0.054
+  ae ep 275 train loss(last batch) 7.343 bits  val rec 8.215 bits  val all-sites-correct 0.062
+  ae ep 299 train loss(last batch) 7.208 bits  val rec 8.211 bits  val all-sites-correct 0.064
+  ae done 77s best epoch 192 val {'bits': 8.18637466430664, 'acc': 0.05870793014764786, 'bits_novel': 8.24029541015625, 'acc_novel': 0.053792763501405716} train {'bits': 4.783233165740967, 'acc': 0.3252609670162201, 'bits_novel': nan, 'acc_novel': nan}
+  cache 0.6s; codes 1960 distinct train, 0.949 of val codes seen in train
+  indep_bits  val novel 12.797 all 12.745 code bits 11.940 step 100 (11s)
+  two_body    val novel 12.693 all 12.639 code bits 10.644 step 1800 (12s)
+  three_body  val novel 12.667 all 12.613 code bits 10.296 step 1800 (12s)
+  ar_bits     val novel 12.672 all 12.618 code bits 10.239 step 1300 (15s)
+  pooled order 1: lam 0.01  val code bits 11.944  val novel score 12.799
+  pooled order 2: lam 1e-06  val code bits 10.809  val novel score 12.706
+  pooled order 3: lam 0.0001  val code bits 10.574  val novel score 12.688
+  uniform prior val novel 12.791; I1 {'order1': 11.943918484288043, 'order2': 10.808982790099902, 'order3': 10.574135795320066, 'share_order2': 0.828551640584117}
+   total 135s; job elapsed 12.3 min
+done

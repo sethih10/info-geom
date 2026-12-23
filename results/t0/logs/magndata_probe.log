@@ -1,0 +1,60 @@
+0.1 ok LaMnO3 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +--+ 
+0.2 non_collinear Cd2Os2O7 n= 16 |O|= None exact2= None shells= None afm= None null= None  
+0.3 ok LiCa3OsO6 n= 6 |O|= 2 exact2= True shells= 2 afm= True null= 1.0 +++--- 
+0.4 ok Cr2NiO4 n= 12 |O|= 2 exact2= True shells= 3 afm= False null= 0.19 ++++++++---- 
+0.5 ok Cr2S3 n= 12 |O|= 2 exact2= True shells= 2 afm= False null= 0.94 ++++++------ 
+0.6 non_collinear YMnO3 n= 6 |O|= None exact2= None shells= None afm= None null= None  
+0.7 non_collinear ScMnO3 n= 6 |O|= None exact2= None shells= None afm= None null= None  
+0.8 non_collinear ScMnO3 n= 6 |O|= None exact2= None shells= None afm= None null= None  
+0.9 non_collinear GdB4 n= 4 |O|= None exact2= None shells= None afm= None null= None  
+0.10 non_collinear DyFeO3 n= 8 |O|= None exact2= None shells= None afm= None null= None  
+0.11 non_collinear DyFeO3 n= 8 |O|= None exact2= None shells= None afm= None null= None  
+0.12 non_collinear U3(Al3Ru)4 n= 6 |O|= None exact2= None shells= None afm= None null= None  
+0.13 ok Ca3MnCoO6 n= 12 |O|= 4 exact2= True shells= 6 afm= False null= 0.775 +++---+++--- 
+0.14 ok Gd5Ge4 n= 20 |O|= 2 exact2= True shells= 4 afm= False null= 0.96 +--++--++--++--++--+ 
+0.15 ok MnF2 n= 2 |O|= 2 exact2= True shells= 1 afm= True null= 1.0 +- 
+0.16 ok EuTiO3 n= 4 |O|= 2 exact2= True shells= 2 afm= True null= 1.0 ++-- 
+0.17 non_collinear FePO4 n= 4 |O|= None exact2= None shells= None afm= None null= None  
+0.18 ok Ba(MnAs)2 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 ++-- 
+0.19 ok TiMnO3 n= 6 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +++--- 
+0.20 non_collinear MnTe2 n= 4 |O|= None exact2= None shells= None afm= None null= None  
+0.21 ok NiPbO3 n= 6 |O|= 2 exact2= True shells= 1 afm= True null= 1.0 +++--- 
+0.22 ok DyB4 n= 4 |O|= 4 exact2= True shells= 1 afm= False null= 1.0 +-+- 
+0.23 ok Ca3Mn2O7 n= 8 |O|= 2 exact2= True shells= 4 afm= False null= 0.205 ++--++-- 
+0.24 ok LiMnPO4 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 ++-- 
+0.25 ok NaOsO3 n= 4 |O|= 2 exact2= True shells= 2 afm= True null= 1.0 +-+- 
+0.26 non_collinear TmAgGe n= 3 |O|= None exact2= None shells= None afm= None null= None  
+0.27 non_collinear Y(Fe2Ge)2 n= 8 |O|= None exact2= None shells= None afm= None null= None  
+0.28 ok LiFe(SiO3)2 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +--+ 
+0.29 non_collinear Er2Ti2O7 n= 16 |O|= None exact2= None shells= None afm= None null= None  
+0.30 non_collinear YbMnO3 n= 6 |O|= None exact2= None shells= None afm= None null= None  
+1.1 ok Mn3O4 n= 16 |O|= 2 exact2= True shells= 5 afm= False null= 0.0 +--+-++-+--+-++- 
+1.2 non_collinear CuSe2O5 n= 4 |O|= None exact2= None shells= None afm= None null= None  
+1.3 ok Sr2IrO4 n= 8 |O|= 4 exact2= True shells= 4 afm= False null= 0.195 +--++--+ 
+1.4 ok Cu n= 8 |O|= 2 exact2= True shells= 2 afm= False null= 0.24 ++----++ 
+1.5 ok Cu n= 16 |O|= 2 exact2= True shells= 6 afm= False null= 0.005 ++++----++++---- 
+1.6 too_large NiO n= 32 |O|= None exact2= None shells= None afm= None null= None  
+1.7 too_large NdFe3 n= 24 |O|= None exact2= None shells= None afm= None null= None  
+1.8 ok Ce(Al5Ru)2 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +--+ 
+1.9 ok Li2VSiO5 n= 8 |O|= 4 exact2= True shells= 2 afm= False null= 0.095 ++----++ 
+1.10 parse_error None n= None |O|= None exact2= None shells= None afm= None null= None  NotImplementedError: Disordered magnetic structures not currently supported.
+1.11 disordered Fe10Bi8O25F n= None |O|= None exact2= None shells= None afm= None null= None  
+1.12 ok Ba2NdMoO6 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +-+- 
+1.13 non_collinear Ba3Nb2NiO9 n= 18 |O|= None exact2= None shells= None afm= None null= None  
+1.14 too_large BaHo2NiO5 n= 24 |O|= None exact2= None shells= None afm= None null= None  
+1.15 non_collinear BaHo2NiO5 n= 24 |O|= None exact2= None shells= None afm= None null= None  
+1.16 ok Ba(FeAs)2 n= 8 |O|= 2 exact2= True shells= 4 afm= False null= 0.205 ++--++-- 
+1.17 ok V2CoO6 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 ++-- 
+1.18 ok MnS2 n= 8 |O|= 2 exact2= True shells= 3 afm= False null= 0.19 +--+-++- 
+1.19 non_collinear PrMn2O5 n= 16 |O|= None exact2= None shells= None afm= None null= None  
+1.20 ok HoMnO3 n= 8 |O|= 4 exact2= True shells= 4 afm= False null= 0.19 +--+-++- 
+1.21 ok Dy(CoSi)2 n= 2 |O|= 2 exact2= True shells= 1 afm= True null= 1.0 +- 
+1.22 ok Dy(CuSi)2 n= 8 |O|= 4 exact2= True shells= 3 afm= False null= 0.22 ++++---- 
+1.23 ok La2CuO4 n= 4 |O|= 2 exact2= True shells= 2 afm= False null= 1.0 +-+- 
+1.24 ok V2ZnO4 n= 8 |O|= 4 exact2= True shells= 3 afm= False null= 0.2 +-+-+--+ 
+1.25 non_collinear KFe3(SO7)2 n= 18 |O|= None exact2= None shells= None afm= None null= None  
+1.26 too_large CsFe2Se3 n= 32 |O|= None exact2= None shells= None afm= None null= None  
+1.27 disordered Ta8Fe9.376Te24 n= None |O|= None exact2= None shells= None afm= None null= None  
+1.28 ok CrN n= 16 |O|= 8 exact2= False shells= None afm= False null= 0.01 ++++----++++---- 
+1.29 parse_error None n= None |O|= None exact2= None shells= None afm= None null= None  NotImplementedError: Disordered magnetic structures not currently supported.
+1.30 ok BaV2(CoO4)2 n= 16 |O|= 4 exact2= True shells= 5 afm= False null= 0.0 +-+--+-++-+--+-+ 

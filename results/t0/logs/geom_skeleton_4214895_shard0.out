@@ -1,0 +1,8 @@
+10:36:13 device cuda NVIDIA GH200 120GB job 4214895
+10:36:17 molecules 314222 unique (skeleton, elements) 294889 {'train': 235972, 'val': 29249, 'test': 29668} states ['B', 'C', 'N', 'O', 'F', 'Si', 'P', 'S', 'Cl', 'Br', 'I', 'Bi'] + reserved; Q = 13
+10:36:21 data on device 8s; train atoms 5862016 bonds 6333176
+10:36:23 indep lr=0.001 wd=0.0: continuing after epoch 30
+10:40:50 indep lr=0.001 wd=0.0 epoch 35/40 val-subset 10.3548 bits/mol best 10.3548 at 35  1673s
+10:45:17 indep lr=0.001 wd=0.0 epoch 40/40 val-subset 10.3566 bits/mol best 10.3548 at 35  1941s
+10:45:18 indep lr=0.001 wd=0.0 done: stopping epoch 35, FULL validation 10.3387 bits/mol, 1941s
+10:45:18 stage 1 of this process finished; 11 settings not finished here

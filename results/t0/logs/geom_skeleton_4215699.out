@@ -1,0 +1,50 @@
+NVIDIA GH200 120GB, 97871 MiB
+==> results/t0/logs/geom_skeleton_4215699_shard0.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard10.out <==
+11:10:39 ar lr=0.0003 wd=0.0 done: stopping epoch 40, FULL validation 4.5820 bits/mol, 3206s
+11:10:39 stage 1 of this process finished; 2 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard11.out <==
+11:10:39 ar lr=0.0003 wd=0.01 done: stopping epoch 40, FULL validation 4.5894 bits/mol, 3207s
+11:10:39 stage 1 of this process finished; 3 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard1.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard2.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard3.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard4.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard5.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard6.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard7.out <==
+10:59:56 data on device 8s; train atoms 5862016 bonds 6333176
+10:59:56 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard8.out <==
+11:10:39 ar lr=0.001 wd=0.0 done: stopping epoch 40, FULL validation 4.5563 bits/mol, 3207s
+11:10:40 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215699_shard9.out <==
+11:10:39 ar lr=0.001 wd=0.01 done: stopping epoch 40, FULL validation 4.5322 bits/mol, 3206s
+11:10:39 stage 1 of this process finished; 3 settings not finished here
+0 %, 2 MiB
+seconds used so far: 657

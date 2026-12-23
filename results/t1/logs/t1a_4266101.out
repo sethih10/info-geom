@@ -1,0 +1,283 @@
+NVIDIA GH200 120GB, 97871 MiB
+[2509407     1s] b_s1_00 {'width': 256, 'depth': 1, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.0003, 'd': 64}
+[2509217     1s] c_s1_00 {'width': 512, 'depth': 3, 'dropout': 0.0, 'wd': 0.1, 'lr': 0.0003, 'variant': 'canon_mask', 'net': 'mlp', 'dec_depth': 1}
+[2509312     1s] a_s1_00 {'width': 512, 'depth': 2, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.002}
+[2509501     1s] b_s1_01 {'width': 512, 'depth': 3, 'dropout': 0.2, 'wd': 0.1, 'lr': 0.002, 'd': 16}
+[2509595     1s] c_s1_01 {'width': 256, 'depth': 3, 'dropout': 0.0, 'wd': 0.001, 'lr': 0.001, 'variant': 'canon', 'net': 'tf', 'dec_depth': 1}
+[2509690     1s] a_s1_01 {'width': 128, 'depth': 3, 'dropout': 0.2, 'wd': 0.1, 'lr': 0.0003}
+[2509786     1s] b_s1_02 {'width': 128, 'depth': 1, 'dropout': 0.2, 'wd': 0.001, 'lr': 0.002, 'd': 16}
+[2509882     1s] c_s1_02 {'width': 256, 'depth': 1, 'dropout': 0.3, 'wd': 0.001, 'lr': 0.0003, 'variant': 'canon_mask', 'net': 'tf', 'dec_depth': 3}
+[2509978     1s] a_s1_02 {'width': 256, 'depth': 1, 'dropout': 0.1, 'wd': 0.1, 'lr': 0.001}
+[2510074     1s] b_s1_03 {'width': 256, 'depth': 2, 'dropout': 0.2, 'wd': 0.1, 'lr': 0.001, 'd': 64}
+[2509312     3s]    ep   0 train 17.020 val 15.710 best 15.710@0 lr 2.0e-03 1s
+[2509217     3s]    ep   0 train 16.995 val 16.009 best 16.009@0 lr 3.0e-04 1s
+[2510172     1s] c_s1_03 {'width': 512, 'depth': 3, 'dropout': 0.0, 'wd': 0.01, 'lr': 0.0003, 'variant': 'canon_mask', 'net': 'mlp', 'dec_depth': 3}
+[2509595     3s]    ep   0 train 17.359 val 16.061 best 16.061@0 lr 1.0e-03 1s
+[2509690     3s]    ep   0 train 17.807 val 17.178 best 17.178@0 lr 3.0e-04 1s
+[2510269     1s] a_s1_03 {'width': 512, 'depth': 2, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.0003}
+[2509882     3s]    ep   0 train 17.676 val 16.724 best 16.724@0 lr 3.0e-04 1s
+[2509978     3s]    ep   0 train 17.405 val 16.269 best 16.269@0 lr 1.0e-03 1s
+[2509407     6s]    ep   0 train 17.718 val 16.726 best 16.726@0 lr 3.0e-04 4s
+[2510269     3s]    ep   0 train 17.322 val 16.301 best 16.301@0 lr 3.0e-04 1s
+[2510172     4s]    ep   0 train 17.276 val 16.422 best 16.422@0 lr 3.0e-04 2s
+[2509501     6s]    ep   0 train 16.957 val 15.531 best 15.531@0 lr 2.0e-03 4s
+[2509786     7s]    ep   0 train 17.591 val 16.355 best 16.355@0 lr 2.0e-03 5s
+[2510074     8s]    ep   0 train 17.398 val 16.026 best 16.026@0 lr 1.0e-03 6s
+[2509312    16s]    ep  20 train 13.213 val 13.767 best 13.687@12 lr 2.0e-03 14s
+[2509595    16s]    ep  20 train 8.924 val 13.208 best 12.427@10 lr 5.0e-04 14s
+[2509217    17s]    ep  20 train 9.030 val 12.845 best 12.566@12 lr 3.0e-04 15s
+[2509690    16s]    ep  20 train 14.762 val 14.294 best 14.294@20 lr 3.0e-04 14s
+[2509978    17s]    ep  20 train 13.130 val 13.581 best 13.581@20 lr 1.0e-03 15s
+[2509882    18s]    ep  20 train 12.148 val 12.702 best 12.702@20 lr 3.0e-04 16s
+[2510269    17s]    ep  20 train 12.639 val 13.544 best 13.513@18 lr 3.0e-04 15s
+[2509312    30s]    ep  40 train 12.478 val 13.989 best 13.687@12 lr 5.0e-04 28s
+[2509595    30s]    ep  40 train 7.588 val 14.545 best 12.427@10 lr 1.3e-04 28s
+[2509595    30s]    done val 12.4273 @ep 10 of 41 params 1514073 28.3s
+[2509595    30s] b_s1_04 {'width': 128, 'depth': 2, 'dropout': 0.0, 'wd': 0.1, 'lr': 0.0003, 'd': 32}
+[2509690    30s]    ep  40 train 14.105 val 13.810 best 13.810@40 lr 3.0e-04 28s
+[2509312    31s]    done val 13.6874 @ep 12 of 43 params 2578521 28.9s
+[2509312    31s] c_s1_04 {'width': 512, 'depth': 3, 'dropout': 0.2, 'wd': 0.01, 'lr': 0.001, 'variant': 'shuffle', 'net': 'tf', 'dec_depth': 1}
+[2509217    31s]    ep  40 train 7.933 val 13.429 best 12.566@12 lr 7.5e-05 29s
+[2509978    30s]    ep  40 train 12.530 val 13.612 best 13.551@24 lr 5.0e-04 29s
+[2510172    30s]    ep  20 train 8.813 val 12.885 best 12.291@12 lr 3.0e-04 28s
+[2509217    33s]    done val 12.5659 @ep 12 of 43 params 4726873 30.2s
+[2509217    33s] a_s1_04 {'width': 128, 'depth': 3, 'dropout': 0.2, 'wd': 0.01, 'lr': 0.0003}
+[2509312    33s]    ep   0 train 17.138 val 15.710 best 15.710@0 lr 1.0e-03 1s
+[2509217    34s]    ep   0 train 17.807 val 17.178 best 17.178@0 lr 3.0e-04 1s
+[2510269    31s]    ep  40 train 12.023 val 13.635 best 13.509@24 lr 1.5e-04 29s
+[2509882    33s]    ep  40 train 10.780 val 12.425 best 12.425@40 lr 3.0e-04 31s
+[2509595    35s]    ep   0 train 17.893 val 17.233 best 17.233@0 lr 3.0e-04 4s
+[2509978    38s]    done val 13.5507 @ep 24 of 55 params 436313 36.5s
+[2509978    38s] b_s1_05 {'width': 256, 'depth': 3, 'dropout': 0.3, 'wd': 0.001, 'lr': 0.001, 'd': 16}
+[2510269    39s]    done val 13.5091 @ep 24 of 55 params 2578521 36.6s
+[2510269    39s] c_s1_05 {'width': 256, 'depth': 1, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.001, 'variant': 'canon_mask', 'net': 'tf', 'dec_depth': 1}
+[2510269    39s]    ep   0 train 17.161 val 16.202 best 16.202@0 lr 1.0e-03 1s
+[2509690    41s]    ep  60 train 13.773 val 13.620 best 13.620@60 lr 3.0e-04 40s
+[2509978    43s]    ep   0 train 17.599 val 16.376 best 16.376@0 lr 1.0e-03 4s
+[2509217    45s]    ep  20 train 14.752 val 14.282 best 14.282@20 lr 3.0e-04 12s
+[2509882    47s]    ep  60 train 9.963 val 12.539 best 12.417@42 lr 1.5e-04 45s
+[2510269    50s]    ep  20 train 9.502 val 12.634 best 12.471@12 lr 1.0e-03 11s
+[2510172    51s]    ep  40 train 7.636 val 14.301 best 12.291@12 lr 7.5e-05 49s
+[2509690    52s]    ep  80 train 13.547 val 13.523 best 13.523@80 lr 3.0e-04 50s
+[2509312    54s]    ep  20 train 10.183 val 12.502 best 12.350@14 lr 1.0e-03 22s
+[2510172    53s]    done val 12.2909 @ep 12 of 43 params 5252185 50.7s
+[2510172    53s] a_s1_05 {'width': 512, 'depth': 2, 'dropout': 0.3, 'wd': 0.1, 'lr': 0.002}
+[2509217    56s]    ep  40 train 14.093 val 13.802 best 13.802@40 lr 3.0e-04 23s
+[2510172    53s]    ep   0 train 17.020 val 15.711 best 15.711@0 lr 2.0e-03 1s
+[2509882    55s]    done val 12.4168 @ep 42 of 73 params 2041945 53.6s
+[2509882    55s] b_s1_06 {'width': 128, 'depth': 1, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.0003, 'd': 32}
+[2509882    59s]    ep   0 train 18.018 val 17.314 best 17.314@0 lr 3.0e-04 4s
+[2510269    60s]    ep  40 train 8.018 val 13.401 best 12.471@12 lr 2.5e-04 22s
+[2509690    63s]    ep 100 train 13.375 val 13.472 best 13.472@100 lr 3.0e-04 61s
+[2510269    61s]    done val 12.4710 @ep 12 of 43 params 987737 22.6s
+[2510269    61s] c_s1_06 {'width': 256, 'depth': 3, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.002, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 2}
+[2510269    62s]    ep   0 train 17.241 val 15.827 best 15.827@0 lr 2.0e-03 1s
+[2509217    65s]    ep  60 train 13.761 val 13.615 best 13.615@60 lr 3.0e-04 32s
+[2510172    63s]    ep  20 train 13.209 val 13.721 best 13.676@12 lr 2.0e-03 10s
+[2509312    73s]    ep  40 train 8.715 val 13.428 best 12.350@14 lr 2.5e-04 41s
+[2509690    73s]    ep 120 train 13.276 val 13.468 best 13.459@119 lr 3.0e-04 71s
+[2510269    72s]    ep  20 train 11.472 val 11.967 best 11.967@20 lr 2.0e-03 11s
+[2509217    75s]    ep  80 train 13.537 val 13.523 best 13.523@80 lr 3.0e-04 42s
+[2510172    73s]    ep  40 train 12.465 val 13.944 best 13.676@12 lr 5.0e-04 20s
+[2509312    77s]    done val 12.3505 @ep 14 of 45 params 5780569 45.1s
+[2509312    77s] a_s1_06 {'width': 512, 'depth': 1, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.002}
+[2510172    74s]    done val 13.6764 @ep 12 of 43 params 2578521 21.3s
+[2510172    74s] b_s1_07 {'width': 512, 'depth': 2, 'dropout': 0.1, 'wd': 0.5, 'lr': 0.0003, 'd': 16}
+[2509312    77s]    ep   0 train 16.861 val 15.541 best 15.541@0 lr 2.0e-03 0s
+[2510172    78s]    ep   0 train 17.434 val 16.300 best 16.300@0 lr 3.0e-04 3s
+[2509690    82s]    ep 140 train 13.178 val 13.432 best 13.432@140 lr 3.0e-04 80s
+[2509217    84s]    ep 100 train 13.367 val 13.478 best 13.478@100 lr 3.0e-04 51s
+[2510269    82s]    ep  40 train 10.591 val 11.964 best 11.909@27 lr 1.0e-03 20s
+[2509312    86s]    ep  20 train 12.664 val 13.875 best 13.720@12 lr 2.0e-03 9s
+[2509407    87s]    ep  20 train 9.655 val 13.458 best 13.133@10 lr 1.5e-04 84s
+[2509786    87s]    ep  20 train 11.306 val 12.051 best 11.990@18 lr 2.0e-03 85s
+[2510074    87s]    ep  20 train 8.841 val 13.850 best 12.898@5 lr 5.0e-04 85s
+[2509501    90s]    ep  20 train 10.322 val 12.412 best 12.286@15 lr 2.0e-03 88s
+[2509690    90s]    ep 160 train 13.054 val 13.448 best 13.432@140 lr 7.5e-05 89s
+[2510269    89s]    done val 11.9091 @ep 27 of 58 params 1315161 27.5s
+[2510269    89s] c_s1_07 {'width': 128, 'depth': 2, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.001, 'variant': 'canon', 'net': 'tf', 'dec_depth': 2}
+[2509217    93s]    ep 120 train 13.269 val 13.473 best 13.467@119 lr 3.0e-04 60s
+[2510269    90s]    ep   0 train 17.613 val 16.543 best 16.543@0 lr 1.0e-03 1s
+[2509312    94s]    ep  40 train 11.986 val 14.219 best 13.720@12 lr 5.0e-04 17s
+[2509312    95s]    done val 13.7204 @ep 12 of 43 params 1527897 18.0s
+[2509312    95s] a_s1_07 {'width': 128, 'depth': 1, 'dropout': 0.2, 'wd': 0.001, 'lr': 0.001}
+[2509312    95s]    ep   0 train 17.684 val 16.779 best 16.779@0 lr 1.0e-03 0s
+[2509690    95s]    done val 13.4323 @ep 140 of 171 params 268377 93.1s
+[2509690    95s] b_s1_08 {'width': 512, 'depth': 2, 'dropout': 0.3, 'wd': 0.5, 'lr': 0.001, 'd': 16}
+[2509690    98s]    ep   0 train 17.267 val 15.943 best 15.943@0 lr 1.0e-03 3s
+[2509217   102s]    ep 140 train 13.178 val 13.444 best 13.444@140 lr 3.0e-04 69s
+[2509312   102s]    ep  20 train 14.178 val 13.847 best 13.847@20 lr 1.0e-03 7s
+[2509595   102s]    ep  20 train 10.918 val 12.663 best 12.663@20 lr 3.0e-04 72s
+[2510269   102s]    ep  20 train 10.733 val 12.342 best 12.342@20 lr 1.0e-03 12s
+[2509978   107s]    ep  20 train 11.260 val 12.244 best 12.244@20 lr 1.0e-03 69s
+[2509312   109s]    ep  40 train 13.748 val 13.635 best 13.635@40 lr 1.0e-03 14s
+[2509217   112s]    ep 160 train 13.055 val 13.464 best 13.444@140 lr 7.5e-05 79s
+[2509312   116s]    ep  60 train 13.526 val 13.575 best 13.575@60 lr 1.0e-03 21s
+[2509217   117s]    done val 13.4441 @ep 140 of 171 params 268377 83.5s
+[2509217   117s] c_s1_08 {'width': 512, 'depth': 2, 'dropout': 0.2, 'wd': 0.5, 'lr': 0.0003, 'variant': 'canon', 'net': 'tf', 'dec_depth': 2}
+[2510269   114s]    ep  40 train 9.342 val 12.706 best 12.292@22 lr 5.0e-04 24s
+[2509217   118s]    ep   0 train 17.467 val 16.204 best 16.204@0 lr 3.0e-04 1s
+[2509882   118s]    ep  20 train 12.996 val 13.133 best 13.133@20 lr 3.0e-04 63s
+[2509312   124s]    ep  80 train 13.383 val 13.571 best 13.566@61 lr 5.0e-04 29s
+[2510269   121s]    done val 12.2917 @ep 22 of 53 params 479449 31.6s
+[2510269   121s] a_s1_08 {'width': 256, 'depth': 1, 'dropout': 0.1, 'wd': 0.5, 'lr': 0.001}
+[2510269   121s]    ep   0 train 17.406 val 16.273 best 16.273@0 lr 1.0e-03 0s
+[2509312   128s]    done val 13.5662 @ep 61 of 92 params 136281 32.9s
+[2509312   128s] b_s1_09 {'width': 256, 'depth': 3, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.001, 'd': 64}
+[2510074   127s]    done val 12.8982 @ep 5 of 36 params 1889177 125.2s
+[2510074   127s] c_s1_09 {'width': 128, 'depth': 3, 'dropout': 0.2, 'wd': 0.001, 'lr': 0.0003, 'variant': 'canon', 'net': 'mlp', 'dec_depth': 2}
+[2510074   128s]    ep   0 train 17.752 val 17.256 best 17.256@0 lr 3.0e-04 1s
+[2509312   131s]    ep   0 train 17.534 val 16.239 best 16.239@0 lr 1.0e-03 3s
+[2510269   129s]    ep  20 train 13.234 val 13.557 best 13.557@20 lr 1.0e-03 8s
+[2509217   132s]    ep  20 train 10.388 val 12.395 best 12.395@20 lr 3.0e-04 16s
+[2510172   133s]    ep  20 train 10.999 val 12.797 best 12.797@20 lr 3.0e-04 58s
+[2510269   137s]    ep  40 train 12.649 val 13.504 best 13.482@28 lr 5.0e-04 16s
+[2510074   138s]    ep  20 train 13.284 val 13.124 best 13.124@20 lr 3.0e-04 11s
+[2509407   141s]    ep  40 train 8.764 val 14.162 best 13.133@10 lr 3.7e-05 139s
+[2509407   141s]    done val 13.1327 @ep 10 of 41 params 1626009 138.8s
+[2509407   141s] a_s1_09 {'width': 256, 'depth': 3, 'dropout': 0.3, 'wd': 0.001, 'lr': 0.0003}
+[2509407   142s]    ep   0 train 17.742 val 16.920 best 16.920@0 lr 3.0e-04 0s
+[2509786   141s]    ep  40 train 10.590 val 11.965 best 11.929@24 lr 1.0e-03 140s
+[2510269   144s]    done val 13.4817 @ep 28 of 59 params 436313 23.4s
+[2510269   144s] b_s1_10 {'width': 128, 'depth': 1, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.002, 'd': 32}
+[2509217   148s]    ep  40 train 8.883 val 12.848 best 12.368@22 lr 1.5e-04 31s
+[2509501   150s]    ep  40 train 9.329 val 12.869 best 12.286@15 lr 5.0e-04 148s
+[2510074   148s]    ep  40 train 12.294 val 12.440 best 12.440@40 lr 3.0e-04 21s
+[2510269   148s]    ep   0 train 17.383 val 16.098 best 16.098@0 lr 2.0e-03 3s
+[2509407   151s]    ep  20 train 14.294 val 13.942 best 13.942@20 lr 3.0e-04 9s
+[2509690   153s]    ep  20 train 10.748 val 12.227 best 12.227@20 lr 1.0e-03 58s
+[2509217   158s]    done val 12.3678 @ep 22 of 53 params 6832729 41.0s
+[2509217   158s] c_s1_10 {'width': 128, 'depth': 2, 'dropout': 0.1, 'wd': 0.001, 'lr': 0.002, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 2}
+[2509217   158s]    ep   0 train 17.396 val 16.104 best 16.104@0 lr 2.0e-03 0s
+[2509595   159s]    ep  40 train 9.521 val 12.694 best 12.614@26 lr 1.5e-04 128s
+[2509407   160s]    ep  40 train 13.650 val 13.608 best 13.608@40 lr 3.0e-04 18s
+[2510074   158s]    ep  60 train 11.707 val 12.176 best 12.176@60 lr 3.0e-04 31s
+[2509501   165s]    done val 12.2863 @ep 15 of 46 params 4286697 163.0s
+[2509501   165s] a_s1_10 {'width': 128, 'depth': 3, 'dropout': 0.0, 'wd': 0.001, 'lr': 0.001}
+[2509501   166s]    ep   0 train 17.520 val 16.546 best 16.546@0 lr 1.0e-03 0s
+[2509978   164s]    ep  40 train 10.488 val 12.159 best 12.106@37 lr 1.0e-03 126s
+[2509217   167s]    ep  20 train 11.061 val 12.080 best 12.068@17 lr 2.0e-03 9s
+[2509407   168s]    ep  60 train 13.308 val 13.498 best 13.498@60 lr 3.0e-04 27s
+[2510074   167s]    ep  80 train 11.346 val 12.062 best 12.057@79 lr 3.0e-04 40s
+[2509501   174s]    ep  20 train 12.754 val 13.608 best 13.569@19 lr 1.0e-03 9s
+[2509217   175s]    ep  40 train 10.118 val 12.207 best 12.068@17 lr 5.0e-04 18s
+[2509407   177s]    ep  80 train 13.069 val 13.487 best 13.478@65 lr 1.5e-04 35s
+[2509217   178s]    done val 12.0684 @ep 17 of 48 params 296665 20.5s
+[2509217   178s] b_s1_11 {'width': 512, 'depth': 3, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.002, 'd': 64}
+[2510074   176s]    ep 100 train 11.078 val 12.007 best 11.998@99 lr 3.0e-04 49s
+[2509882   177s]    ep  40 train 11.718 val 12.571 best 12.571@40 lr 3.0e-04 122s
+[2509217   182s]    ep   0 train 16.486 val 14.815 best 14.815@0 lr 2.0e-03 3s
+[2509501   182s]    ep  40 train 12.018 val 13.760 best 13.569@19 lr 2.5e-04 17s
+[2509407   183s]    done val 13.4776 @ep 65 of 96 params 962649 41.6s
+[2509407   183s] c_s1_11 {'width': 128, 'depth': 1, 'dropout': 0.1, 'wd': 0.5, 'lr': 0.002, 'variant': 'shuffle', 'net': 'tf', 'dec_depth': 3}
+[2509407   184s]    ep   0 train 17.451 val 16.183 best 16.183@0 lr 2.0e-03 1s
+[2509786   183s]    done val 11.9286 @ep 24 of 55 params 203625 180.9s
+[2509786   183s] a_s1_11 {'width': 256, 'depth': 2, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.002}
+[2509786   183s]    ep   0 train 17.082 val 15.781 best 15.781@0 lr 2.0e-03 0s
+[2509501   186s]    done val 13.5688 @ep 19 of 50 params 268377 21.1s
+[2509501   186s] b_s1_12 {'width': 256, 'depth': 3, 'dropout': 0.0, 'wd': 0.1, 'lr': 0.002, 'd': 64}
+[2510074   186s]    ep 120 train 10.899 val 11.979 best 11.966@119 lr 3.0e-04 59s
+[2509501   189s]    ep   0 train 16.905 val 15.311 best 15.311@0 lr 2.0e-03 3s
+[2509312   190s]    ep  20 train 9.066 val 13.696 best 12.941@7 lr 5.0e-04 62s
+[2509786   191s]    ep  20 train 12.602 val 13.588 best 13.527@16 lr 2.0e-03 8s
+[2510172   191s]    ep  40 train 10.041 val 12.615 best 12.580@33 lr 3.0e-04 117s
+[2509407   197s]    ep  20 train 11.224 val 12.080 best 12.076@19 lr 2.0e-03 13s
+[2510074   196s]    ep 140 train 10.691 val 11.962 best 11.960@124 lr 1.5e-04 69s
+[2509786   199s]    ep  40 train 11.942 val 13.737 best 13.527@16 lr 5.0e-04 16s
+[2509786   201s]    done val 13.5273 @ep 16 of 47 params 699481 18.2s
+[2509786   201s] c_s1_12 {'width': 512, 'depth': 1, 'dropout': 0.2, 'wd': 0.1, 'lr': 0.002, 'variant': 'canon', 'net': 'mlp', 'dec_depth': 1}
+[2509786   201s]    ep   0 train 16.601 val 15.037 best 15.037@0 lr 2.0e-03 0s
+[2510074   203s]    done val 11.9603 @ep 124 of 155 params 362713 75.6s
+[2510074   203s] b_s1_13 {'width': 128, 'depth': 1, 'dropout': 0.0, 'wd': 0.001, 'lr': 0.002, 'd': 32}
+[2509595   204s]    done val 12.6137 @ep 26 of 57 params 370169 174.0s
+[2509595   204s] c_s1_13 {'width': 512, 'depth': 2, 'dropout': 0.1, 'wd': 0.1, 'lr': 0.002, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 3}
+[2509595   205s]    ep   0 train 16.895 val 15.287 best 15.287@0 lr 2.0e-03 1s
+[2510269   205s]    ep  20 train 9.721 val 12.234 best 12.146@13 lr 2.0e-03 61s
+[2510074   206s]    ep   0 train 17.382 val 16.090 best 16.090@0 lr 2.0e-03 3s
+[2509407   210s]    ep  40 train 10.622 val 12.062 best 11.960@30 lr 1.0e-03 26s
+[2509786   210s]    ep  20 train 8.782 val 13.488 best 12.736@7 lr 1.0e-03 9s
+[2509690   212s]    ep  40 train 9.939 val 12.280 best 12.185@24 lr 5.0e-04 116s
+[2509595   215s]    ep  20 train 8.906 val 13.175 best 12.170@7 lr 1.0e-03 10s
+[2509786   217s]    done val 12.7365 @ep 7 of 38 params 2625625 16.3s
+[2509786   217s] b_s1_14 {'width': 128, 'depth': 2, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.001, 'd': 32}
+[2509786   220s]    ep   0 train 17.702 val 16.649 best 16.649@0 lr 1.0e-03 3s
+[2509407   223s]    ep  60 train 9.582 val 12.170 best 11.895@41 lr 5.0e-04 40s
+[2509595   223s]    done val 12.1697 @ep 7 of 38 params 4201561 18.2s
+[2509595   223s] c_s1_14 {'width': 128, 'depth': 2, 'dropout': 0.0, 'wd': 0.5, 'lr': 0.0003, 'variant': 'canon_mask', 'net': 'mlp', 'dec_depth': 3}
+[2509595   223s]    ep   0 train 17.597 val 17.492 best 17.492@0 lr 3.0e-04 0s
+[2509978   222s]    ep  60 train 9.935 val 12.327 best 12.106@37 lr 2.5e-04 184s
+[2509407   230s]    done val 11.8949 @ep 41 of 72 params 545881 46.8s
+[2509407   230s] b_s1_15 {'width': 512, 'depth': 1, 'dropout': 0.2, 'wd': 0.001, 'lr': 0.001, 'd': 32}
+[2509407   232s]    ep   0 train 17.096 val 15.673 best 15.673@0 lr 1.0e-03 2s
+[2509595   233s]    ep  20 train 12.214 val 12.893 best 12.893@20 lr 3.0e-04 10s
+[2509882   233s]    ep  60 train 11.070 val 12.452 best 12.448@58 lr 3.0e-04 177s
+[2509312   237s]    done val 12.9414 @ep 7 of 38 params 2152345 109.1s
+[2509312   237s] c_s1_15 {'width': 256, 'depth': 1, 'dropout': 0.1, 'wd': 0.001, 'lr': 0.001, 'variant': 'shuffle', 'net': 'tf', 'dec_depth': 1}
+[2509312   238s]    ep   0 train 17.445 val 16.179 best 16.179@0 lr 1.0e-03 0s
+[2509978   239s]    done val 12.1056 @ep 37 of 68 params 1161193 200.6s
+[2509978   239s] b_s1_16 {'width': 256, 'depth': 3, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.0003, 'd': 64}
+[2509217   241s]    ep  20 train 8.677 val 13.032 best 12.493@4 lr 1.0e-03 63s
+[2509595   242s]    ep  40 train 11.135 val 12.395 best 12.388@39 lr 3.0e-04 19s
+[2509501   243s]    ep  20 train 8.463 val 13.449 best 12.648@4 lr 1.0e-03 57s
+[2509978   242s]    ep   0 train 17.729 val 16.752 best 16.752@0 lr 3.0e-04 2s
+[2510172   245s]    ep  60 train 9.534 val 12.711 best 12.580@33 lr 7.5e-05 170s
+[2509312   248s]    ep  20 train 10.556 val 12.416 best 12.330@16 lr 1.0e-03 10s
+[2509690   247s]    done val 12.1849 @ep 24 of 55 params 3236073 152.0s
+[2509690   247s] c_s1_16 {'width': 128, 'depth': 2, 'dropout': 0.3, 'wd': 0.1, 'lr': 0.002, 'variant': 'canon', 'net': 'mlp', 'dec_depth': 2}
+[2509690   248s]    ep   0 train 17.520 val 16.322 best 16.322@0 lr 2.0e-03 0s
+[2509595   251s]    ep  60 train 10.597 val 12.225 best 12.217@58 lr 3.0e-04 28s
+[2510172   253s]    done val 12.5795 @ep 33 of 64 params 3236073 178.3s
+[2510172   253s] b_s1_17 {'width': 512, 'depth': 2, 'dropout': 0.1, 'wd': 0.001, 'lr': 0.0003, 'd': 16}
+[2509312   257s]    ep  40 train 9.138 val 13.027 best 12.330@16 lr 2.5e-04 20s
+[2509690   256s]    ep  20 train 12.199 val 12.169 best 12.169@20 lr 2.0e-03 9s
+[2510172   255s]    ep   0 train 17.434 val 16.299 best 16.299@0 lr 3.0e-04 3s
+[2509312   260s]    done val 12.3303 @ep 16 of 47 params 987737 22.3s
+[2509312   260s] c_s1_17 {'width': 256, 'depth': 1, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.001, 'variant': 'canon_mask', 'net': 'tf', 'dec_depth': 3}
+[2509312   260s]    ep   0 train 17.251 val 16.291 best 16.291@0 lr 1.0e-03 1s
+[2510269   258s]    ep  40 train 8.714 val 12.620 best 12.146@13 lr 5.0e-04 113s
+[2510074   258s]    ep  20 train 8.847 val 13.272 best 12.471@7 lr 1.0e-03 55s
+[2509595   260s]    ep  80 train 10.247 val 12.214 best 12.137@78 lr 3.0e-04 37s
+[2509690   265s]    ep  40 train 11.653 val 11.924 best 11.924@40 lr 2.0e-03 18s
+[2510269   266s]    done val 12.1457 @ep 13 of 44 params 304121 121.1s
+[2510269   266s] worker finished
+[2509595   269s]    ep 100 train 9.942 val 12.157 best 12.113@91 lr 1.5e-04 47s
+[2509786   271s]    ep  20 train 10.090 val 12.493 best 12.366@14 lr 1.0e-03 53s
+[2509312   274s]    ep  20 train 10.811 val 12.385 best 12.385@20 lr 1.0e-03 14s
+[2509690   275s]    ep  60 train 11.366 val 11.871 best 11.844@58 lr 2.0e-03 27s
+[2509595   279s]    ep 120 train 9.789 val 12.124 best 12.113@91 lr 3.7e-05 56s
+[2509595   279s]    done val 12.1129 @ep 91 of 122 params 313177 56.1s
+[2509595   279s] worker finished
+[2509501   280s]    done val 12.6484 @ep 4 of 35 params 2152345 93.1s
+[2509501   280s] worker finished
+[2509217   281s]    done val 12.4928 @ep 4 of 35 params 6260889 102.0s
+[2509217   281s] worker finished
+[2509407   282s]    ep  20 train 9.119 val 13.402 best 12.789@7 lr 5.0e-04 52s
+[2509882   282s]    ep  80 train 10.652 val 12.458 best 12.419@72 lr 3.0e-04 226s
+[2509690   283s]    ep  80 train 11.174 val 11.859 best 11.793@70 lr 1.0e-03 36s
+[2509312   286s]    ep  40 train 9.435 val 12.764 best 12.362@22 lr 5.0e-04 26s
+[2509978   288s]    ep  20 train 9.505 val 13.494 best 13.172@11 lr 3.0e-04 49s
+[2509690   290s]    ep 100 train 10.825 val 11.769 best 11.760@87 lr 5.0e-04 43s
+[2509312   293s]    done val 12.3618 @ep 22 of 53 params 2041945 33.5s
+[2509312   293s] worker finished
+[2510074   293s]    done val 12.4705 @ep 7 of 38 params 304121 90.1s
+[2510074   293s] worker finished
+[2510172   295s]    ep  20 train 10.887 val 13.036 best 12.999@18 lr 3.0e-04 42s
+[2509690   297s]    ep 120 train 10.711 val 11.786 best 11.758@101 lr 2.5e-04 50s
+[2509690   301s]    done val 11.7584 @ep 101 of 132 params 296665 54.0s
+[2509690   301s] worker finished
+[2509786   302s]    ep  40 train 9.169 val 12.954 best 12.366@14 lr 2.5e-04 85s
+[2509407   305s]    done val 12.7891 @ep 7 of 38 params 2580857 74.5s
+[2509407   305s] worker finished
+[2509786   306s]    done val 12.3659 @ep 14 of 45 params 370169 88.0s
+[2509786   306s] worker finished
+[2509882   306s]    ep 100 train 10.406 val 12.514 best 12.419@72 lr 7.5e-05 250s
+[2509882   307s]    done val 12.4189 @ep 72 of 103 params 304121 251.6s
+[2509882   307s] worker finished
+[2509978   309s]    ep  40 train 8.606 val 14.247 best 13.172@11 lr 7.5e-05 69s
+[2509978   309s]    done val 13.1722 @ep 11 of 42 params 2152345 70.0s
+[2509978   309s] worker finished
+[2510172   310s]    ep  40 train 9.932 val 13.099 best 12.972@33 lr 3.0e-04 58s
+[2510172   320s]    ep  60 train 9.384 val 13.419 best 12.972@33 lr 7.5e-05 67s
+[2510172   322s]    done val 12.9719 @ep 33 of 64 params 3236073 68.9s
+[2510172   322s] worker finished
+48

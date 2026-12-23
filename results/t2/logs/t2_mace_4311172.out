@@ -1,0 +1,16 @@
+NVIDIA GH200 120GB, 97871 MiB
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/env/lib64/python3.12/site-packages/e3nn/o3/_wigner.py:10: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  _Jd, _W3j_flat, _W3j_indices = torch.load(os.path.join(os.path.dirname(__file__), 'constants.pt'))
+/scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/env/lib64/python3.12/site-packages/mace/calculators/mace.py:274: UserWarning: Environment variable TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD detected, since the`weights_only` argument was not explicitly passed to `torch.load`, forcing weights_only=False.
+  torch.load(f=model_path, map_location=device)
+cuequivariance or cuequivariance_torch is not available. Cuequivariance acceleration will be disabled.
+Using float64 for MACECalculator, which is slower but more accurate. Recommended for geometry optimization.
+0 1s
+2000 62s
+4000 120s
+6000 179s
+8000 238s
+10000 296s
+12000 355s
+14000 414s
+done 15920 cuda 470s

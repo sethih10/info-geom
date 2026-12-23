@@ -1,0 +1,108 @@
+{
+ "logZ": [
+  {
+   "case": "path of 4 atoms",
+   "atoms": 4,
+   "bonds": 3,
+   "states": 3,
+   "joint_states": 81,
+   "induced_width": 1,
+   "logZ_elimination": 8.126332203951756,
+   "logZ_brute_force": 8.126332203951756,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 0.0
+  },
+  {
+   "case": "ring of 5 atoms",
+   "atoms": 5,
+   "bonds": 5,
+   "states": 4,
+   "joint_states": 1024,
+   "induced_width": 2,
+   "logZ_elimination": 25.470104386121566,
+   "logZ_brute_force": 25.470104386121566,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 3.552713678800501e-15
+  },
+  {
+   "case": "two fused 4-rings plus one substituent (7 atoms)",
+   "atoms": 7,
+   "bonds": 8,
+   "states": 4,
+   "joint_states": 16384,
+   "induced_width": 2,
+   "logZ_elimination": 22.831430529754897,
+   "logZ_brute_force": 22.831430529754904,
+   "abs_diff": 7.105427357601002e-15,
+   "abs_diff_other_order": 3.552713678800501e-15
+  },
+  {
+   "case": "naphthalene skeleton (10 atoms, two fused 6-rings)",
+   "atoms": 10,
+   "bonds": 11,
+   "states": 3,
+   "joint_states": 59049,
+   "induced_width": 2,
+   "logZ_elimination": 28.933572186846277,
+   "logZ_brute_force": 28.933572186846273,
+   "abs_diff": 3.552713678800501e-15,
+   "abs_diff_other_order": 7.105427357601002e-15
+  },
+  {
+   "case": "tetrahedron K4 (width 3)",
+   "atoms": 4,
+   "bonds": 6,
+   "states": 5,
+   "joint_states": 625,
+   "induced_width": 3,
+   "logZ_elimination": 19.188784209854543,
+   "logZ_brute_force": 19.188784209854543,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 0.0
+  },
+  {
+   "case": "norbornane skeleton (7 atoms, bridged)",
+   "atoms": 7,
+   "bonds": 8,
+   "states": 4,
+   "joint_states": 16384,
+   "induced_width": 2,
+   "logZ_elimination": 18.94957893028398,
+   "logZ_brute_force": 18.94957893028398,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 0.0
+  },
+  {
+   "case": "5-ring plus substituent, 13 states (6 atoms)",
+   "atoms": 6,
+   "bonds": 6,
+   "states": 13,
+   "joint_states": 4826809,
+   "induced_width": 2,
+   "logZ_elimination": 33.882876312192415,
+   "logZ_brute_force": 33.882876312192415,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 0.0
+  },
+  {
+   "case": "two separate pieces (ring of 3 and a pair)",
+   "atoms": 5,
+   "bonds": 4,
+   "states": 4,
+   "joint_states": 1024,
+   "induced_width": 2,
+   "logZ_elimination": 14.465972213287056,
+   "logZ_brute_force": 14.465972213287056,
+   "abs_diff": 0.0,
+   "abs_diff_other_order": 0.0
+  }
+ ],
+ "sampler": {
+  "case": "two fused 4-rings plus substituent, 2 states, 128 joint states",
+  "samples": 100000,
+  "sum_p": 0.9999999999999989,
+  "total_variation_sampler_vs_exact": 0.0069643760323495636,
+  "total_variation_of_direct_draws_from_exact_same_n": 0.005388843206677018
+ },
+ "max_abs_diff": 7.105427357601002e-15
+}

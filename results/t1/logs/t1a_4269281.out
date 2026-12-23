@@ -1,0 +1,294 @@
+NVIDIA GH200 120GB, 97871 MiB
+[3858072     1s] b_s5_00 {'width': 64, 'depth': 3, 'dropout': 0.3, 'wd': 0.01, 'lr': 0.002, 'd': 16}
+[3857665     2s] c_s5_00 {'width': 128, 'depth': 3, 'dropout': 0.4, 'wd': 0.01, 'lr': 0.0005, 'variant': 'canon', 'net': 'mlp', 'dec_depth': 2}
+[3857869     2s] a_s5_00 {'width': 128, 'depth': 3, 'dropout': 0.3, 'wd': 0.5, 'lr': 0.0003}
+[3857970     1s] b_s5_01 {'width': 64, 'depth': 3, 'dropout': 0.1, 'wd': 0.01, 'lr': 0.002, 'd': 16}
+[3857767     2s] c_s5_01 {'width': 128, 'depth': 3, 'dropout': 0.4, 'wd': 0.01, 'lr': 0.0005, 'variant': 'canon_mask', 'net': 'mlp', 'dec_depth': 2}
+[3858174     1s] a_s5_01 {'width': 128, 'depth': 3, 'dropout': 0.1, 'wd': 0.5, 'lr': 0.0003}
+[3858277     1s] b_s5_02 {'width': 64, 'depth': 3, 'dropout': 0.2, 'wd': 0.05, 'lr': 0.002, 'd': 16}
+[3858377     1s] c_s5_02 {'width': 64, 'depth': 3, 'dropout': 0.4, 'wd': 0.01, 'lr': 0.0005, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 2}
+[3858486     1s] a_s5_02 {'width': 128, 'depth': 3, 'dropout': 0.2, 'wd': 2.5, 'lr': 0.0003}
+[3858592     1s] b_s5_03 {'width': 64, 'depth': 3, 'dropout': 0.2, 'wd': 0.002, 'lr': 0.002, 'd': 16}
+[3858696     1s] c_s5_03 {'width': 128, 'depth': 3, 'dropout': 0.5, 'wd': 0.01, 'lr': 0.0005, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 2}
+[3857869     4s]    ep   0 train 17.835 val 17.211 best 17.211@0 lr 3.0e-04 1s
+[3858174     3s]    ep   0 train 17.784 val 17.150 best 17.150@0 lr 3.0e-04 1s
+[3857767     4s]    ep   0 train 17.568 val 17.325 best 17.325@0 lr 5.0e-04 1s
+[3857665     4s]    ep   0 train 17.751 val 17.193 best 17.193@0 lr 5.0e-04 1s
+[3858796     1s] a_s5_03 {'width': 128, 'depth': 3, 'dropout': 0.2, 'wd': 0.1, 'lr': 0.0003}
+[3858377     3s]    ep   0 train 17.754 val 17.347 best 17.347@0 lr 5.0e-04 1s
+[3858486     3s]    ep   0 train 17.807 val 17.184 best 17.184@0 lr 3.0e-04 1s
+[3858696     3s]    ep   0 train 17.770 val 17.264 best 17.264@0 lr 5.0e-04 1s
+[3858796     3s]    ep   0 train 17.807 val 17.178 best 17.178@0 lr 3.0e-04 1s
+[3857970     6s]    ep   0 train 17.731 val 16.804 best 16.804@0 lr 2.0e-03 3s
+[3858072     5s]    ep   0 train 17.861 val 16.924 best 16.924@0 lr 2.0e-03 3s
+[3858277     6s]    ep   0 train 17.794 val 16.864 best 16.864@0 lr 2.0e-03 4s
+[3858592     7s]    ep   0 train 17.794 val 16.863 best 16.863@0 lr 2.0e-03 5s
+[3857869    14s]    ep  20 train 15.179 val 14.626 best 14.626@20 lr 3.0e-04 11s
+[3858174    13s]    ep  20 train 14.419 val 14.094 best 14.094@20 lr 3.0e-04 11s
+[3857767    14s]    ep  20 train 13.594 val 13.229 best 13.229@20 lr 5.0e-04 12s
+[3857665    14s]    ep  20 train 13.741 val 13.222 best 13.222@20 lr 5.0e-04 12s
+[3858377    14s]    ep  20 train 15.236 val 14.342 best 14.342@20 lr 5.0e-04 12s
+[3858486    14s]    ep  20 train 15.176 val 14.695 best 14.695@20 lr 3.0e-04 12s
+[3858696    14s]    ep  20 train 14.524 val 13.597 best 13.597@20 lr 5.0e-04 12s
+[3858796    14s]    ep  20 train 14.762 val 14.294 best 14.294@20 lr 3.0e-04 12s
+[3857869    25s]    ep  40 train 14.524 val 14.069 best 14.069@40 lr 3.0e-04 23s
+[3858174    24s]    ep  40 train 13.777 val 13.682 best 13.682@40 lr 3.0e-04 23s
+[3857767    25s]    ep  40 train 12.796 val 12.584 best 12.584@40 lr 5.0e-04 23s
+[3857665    25s]    ep  40 train 12.950 val 12.577 best 12.577@40 lr 5.0e-04 23s
+[3858377    25s]    ep  40 train 14.531 val 13.600 best 13.600@40 lr 5.0e-04 23s
+[3858486    25s]    ep  40 train 14.732 val 14.313 best 14.310@39 lr 3.0e-04 23s
+[3858696    25s]    ep  40 train 13.831 val 12.985 best 12.985@40 lr 5.0e-04 23s
+[3858796    25s]    ep  40 train 14.105 val 13.810 best 13.810@40 lr 3.0e-04 23s
+[3857869    36s]    ep  60 train 14.200 val 13.841 best 13.841@60 lr 3.0e-04 34s
+[3858174    36s]    ep  60 train 13.450 val 13.522 best 13.522@60 lr 3.0e-04 34s
+[3857767    37s]    ep  60 train 12.442 val 12.298 best 12.298@60 lr 5.0e-04 34s
+[3857665    37s]    ep  60 train 12.564 val 12.277 best 12.277@60 lr 5.0e-04 34s
+[3858377    36s]    ep  60 train 14.193 val 13.278 best 13.278@60 lr 5.0e-04 34s
+[3858486    36s]    ep  60 train 14.554 val 14.148 best 14.148@60 lr 3.0e-04 34s
+[3858696    37s]    ep  60 train 13.505 val 12.690 best 12.690@60 lr 5.0e-04 35s
+[3858796    37s]    ep  60 train 13.773 val 13.620 best 13.620@60 lr 3.0e-04 35s
+[3857869    48s]    ep  80 train 13.990 val 13.697 best 13.697@80 lr 3.0e-04 45s
+[3858174    47s]    ep  80 train 13.245 val 13.454 best 13.450@79 lr 3.0e-04 45s
+[3857767    48s]    ep  80 train 12.161 val 12.164 best 12.149@79 lr 5.0e-04 45s
+[3857665    48s]    ep  80 train 12.281 val 12.142 best 12.138@79 lr 5.0e-04 45s
+[3858377    47s]    ep  80 train 13.994 val 13.100 best 13.092@79 lr 5.0e-04 45s
+[3858486    47s]    ep  80 train 14.460 val 14.078 best 14.061@75 lr 3.0e-04 45s
+[3858696    48s]    ep  80 train 13.266 val 12.511 best 12.511@80 lr 5.0e-04 46s
+[3858796    48s]    ep  80 train 13.547 val 13.523 best 13.523@80 lr 3.0e-04 46s
+[3857869    59s]    ep 100 train 13.837 val 13.621 best 13.621@100 lr 3.0e-04 56s
+[3858174    58s]    ep 100 train 13.075 val 13.413 best 13.404@99 lr 3.0e-04 56s
+[3857767    59s]    ep 100 train 12.012 val 12.054 best 12.054@100 lr 5.0e-04 56s
+[3857665    59s]    ep 100 train 12.130 val 12.028 best 12.026@99 lr 5.0e-04 56s
+[3858377    58s]    ep 100 train 13.869 val 12.957 best 12.957@100 lr 5.0e-04 57s
+[3858486    58s]    ep 100 train 14.446 val 14.037 best 14.018@95 lr 3.0e-04 57s
+[3858696    59s]    ep 100 train 13.134 val 12.394 best 12.394@100 lr 5.0e-04 57s
+[3858796    59s]    ep 100 train 13.375 val 13.472 best 13.472@100 lr 3.0e-04 57s
+[3857869    70s]    ep 120 train 13.734 val 13.573 best 13.566@119 lr 3.0e-04 67s
+[3858174    69s]    ep 120 train 12.966 val 13.399 best 13.389@119 lr 3.0e-04 67s
+[3857767    70s]    ep 120 train 11.842 val 11.989 best 11.988@119 lr 2.5e-04 67s
+[3857665    70s]    ep 120 train 12.005 val 11.974 best 11.974@120 lr 5.0e-04 67s
+[3858377    69s]    ep 120 train 13.729 val 12.852 best 12.852@119 lr 5.0e-04 68s
+[3858486    70s]    ep 120 train 14.426 val 14.006 best 14.006@120 lr 1.5e-04 68s
+[3858696    70s]    ep 120 train 13.002 val 12.301 best 12.301@120 lr 5.0e-04 68s
+[3858796    70s]    ep 120 train 13.276 val 13.468 best 13.459@119 lr 3.0e-04 68s
+[3857869    81s]    ep 140 train 13.654 val 13.523 best 13.523@140 lr 3.0e-04 78s
+[3858174    80s]    ep 140 train 12.827 val 13.379 best 13.379@140 lr 1.5e-04 78s
+[3857767    81s]    ep 140 train 11.752 val 11.959 best 11.954@137 lr 2.5e-04 78s
+[3857665    81s]    ep 140 train 11.816 val 11.933 best 11.924@137 lr 2.5e-04 78s
+[3858377    81s]    ep 140 train 13.648 val 12.780 best 12.780@140 lr 5.0e-04 79s
+[3858486    81s]    ep 140 train 14.464 val 14.026 best 14.003@121 lr 7.5e-05 79s
+[3858696    81s]    ep 140 train 12.916 val 12.251 best 12.249@138 lr 5.0e-04 79s
+[3858796    81s]    ep 140 train 13.178 val 13.432 best 13.432@140 lr 3.0e-04 79s
+[3858072    87s]    ep  20 train 12.483 val 12.273 best 12.273@20 lr 2.0e-03 85s
+[3857970    87s]    ep  20 train 11.419 val 11.965 best 11.965@20 lr 2.0e-03 85s
+[3858277    87s]    ep  20 train 11.978 val 12.059 best 12.059@20 lr 2.0e-03 86s
+[3858486    87s]    done val 14.0032 @ep 121 of 152 params 268377 85.0s
+[3858486    87s] b_s5_04 {'width': 32, 'depth': 3, 'dropout': 0.2, 'wd': 0.01, 'lr': 0.002, 'd': 16}
+[3858592    88s]    ep  20 train 11.983 val 12.066 best 12.066@20 lr 2.0e-03 86s
+[3857869    92s]    ep 160 train 13.554 val 13.501 best 13.501@160 lr 3.0e-04 89s
+[3858174    91s]    ep 160 train 12.755 val 13.389 best 13.379@140 lr 3.7e-05 89s
+[3857767    92s]    ep 160 train 11.694 val 11.932 best 11.932@160 lr 2.5e-04 89s
+[3857665    92s]    ep 160 train 11.788 val 11.895 best 11.895@160 lr 2.5e-04 89s
+[3858377    91s]    ep 160 train 13.583 val 12.713 best 12.713@160 lr 5.0e-04 90s
+[3858486    91s]    ep   0 train 17.879 val 17.124 best 17.124@0 lr 2.0e-03 4s
+[3858696    92s]    ep 160 train 12.889 val 12.200 best 12.200@158 lr 5.0e-04 90s
+[3858796    92s]    ep 160 train 13.054 val 13.448 best 13.432@140 lr 7.5e-05 90s
+[3858174    96s]    done val 13.3793 @ep 140 of 171 params 268377 94.5s
+[3858174    96s] c_s5_04 {'width': 128, 'depth': 3, 'dropout': 0.4, 'wd': 0.05, 'lr': 0.0005, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 2}
+[3858174    97s]    ep   0 train 17.752 val 17.187 best 17.187@0 lr 5.0e-04 1s
+[3858796    97s]    done val 13.4323 @ep 140 of 171 params 268377 95.3s
+[3858796    97s] a_s5_04 {'width': 64, 'depth': 3, 'dropout': 0.2, 'wd': 0.5, 'lr': 0.0003}
+[3858796    98s]    ep   0 train 17.898 val 17.427 best 17.427@0 lr 3.0e-04 1s
+[3857869   102s]    ep 180 train 13.520 val 13.479 best 13.479@180 lr 3.0e-04 100s
+[3857767   103s]    ep 180 train 11.657 val 11.925 best 11.924@175 lr 2.5e-04 100s
+[3857665   103s]    ep 180 train 11.724 val 11.890 best 11.883@174 lr 2.5e-04 100s
+[3858377   102s]    ep 180 train 13.520 val 12.654 best 12.654@180 lr 5.0e-04 100s
+[3858696   102s]    ep 180 train 12.800 val 12.156 best 12.156@180 lr 5.0e-04 101s
+[3858174   108s]    ep  20 train 13.971 val 13.194 best 13.194@20 lr 5.0e-04 11s
+[3858796   108s]    ep  20 train 15.666 val 15.054 best 15.054@20 lr 3.0e-04 11s
+[3857869   113s]    ep 200 train 13.454 val 13.465 best 13.465@200 lr 1.5e-04 110s
+[3857767   113s]    ep 200 train 11.610 val 11.903 best 11.895@197 lr 2.5e-04 110s
+[3857665   113s]    ep 200 train 11.684 val 11.879 best 11.871@196 lr 2.5e-04 110s
+[3858377   113s]    ep 200 train 13.517 val 12.619 best 12.612@199 lr 5.0e-04 111s
+[3858696   113s]    ep 200 train 12.734 val 12.132 best 12.129@199 lr 5.0e-04 111s
+[3858174   118s]    ep  40 train 13.232 val 12.565 best 12.565@40 lr 5.0e-04 22s
+[3858796   119s]    ep  40 train 15.062 val 14.496 best 14.496@40 lr 3.0e-04 22s
+[3857869   124s]    ep 220 train 13.408 val 13.462 best 13.462@220 lr 7.5e-05 121s
+[3857767   124s]    ep 220 train 11.562 val 11.893 best 11.891@213 lr 1.3e-04 121s
+[3857665   124s]    ep 220 train 11.647 val 11.869 best 11.862@213 lr 1.3e-04 121s
+[3858377   123s]    ep 220 train 13.433 val 12.580 best 12.577@218 lr 5.0e-04 121s
+[3858696   124s]    ep 220 train 12.663 val 12.095 best 12.095@220 lr 2.5e-04 122s
+[3858174   129s]    ep  60 train 12.879 val 12.310 best 12.310@60 lr 5.0e-04 32s
+[3858796   130s]    ep  60 train 14.729 val 14.193 best 14.193@60 lr 3.0e-04 32s
+[3857869   134s]    ep 240 train 13.398 val 13.459 best 13.455@234 lr 7.5e-05 131s
+[3857767   134s]    ep 240 train 11.531 val 11.882 best 11.882@240 lr 1.3e-04 132s
+[3857665   134s]    ep 240 train 11.592 val 11.854 best 11.854@240 lr 1.3e-04 132s
+[3858377   134s]    ep 240 train 13.441 val 12.531 best 12.531@240 lr 5.0e-04 132s
+[3858696   134s]    ep 240 train 12.638 val 12.066 best 12.066@240 lr 2.5e-04 132s
+[3858174   139s]    ep  80 train 12.647 val 12.148 best 12.144@79 lr 5.0e-04 43s
+[3858796   140s]    ep  80 train 14.488 val 14.019 best 14.019@80 lr 3.0e-04 43s
+[3857869   145s]    ep 260 train 13.373 val 13.459 best 13.455@234 lr 1.9e-05 142s
+[3857767   145s]    ep 260 train 11.510 val 11.882 best 11.882@260 lr 6.3e-05 142s
+[3857665   145s]    ep 260 train 11.591 val 11.860 best 11.854@240 lr 3.1e-05 142s
+[3858377   144s]    ep 260 train 13.374 val 12.504 best 12.504@260 lr 5.0e-04 142s
+[3857869   147s]    done val 13.4551 @ep 234 of 265 params 268377 144.0s
+[3857869   147s] b_s5_05 {'width': 64, 'depth': 3, 'dropout': 0.2, 'wd': 0.01, 'lr': 0.002, 'd': 8}
+[3858696   145s]    ep 260 train 12.615 val 12.053 best 12.052@256 lr 2.5e-04 143s
+[3857665   150s]    done val 11.8539 @ep 240 of 271 params 362713 147.2s
+[3857665   150s] c_s5_05 {'width': 128, 'depth': 3, 'dropout': 0.4, 'wd': 0.01, 'lr': 0.0005, 'variant': 'shuffle', 'net': 'mlp', 'dec_depth': 3}
+[3858174   150s]    ep 100 train 12.463 val 12.032 best 12.032@100 lr 5.0e-04 53s
+[3857665   151s]    ep   0 train 17.739 val 17.280 best 17.280@0 lr 5.0e-04 1s
+[3857869   151s]    ep   0 train 17.852 val 16.902 best 16.902@0 lr 2.0e-03 4s
+[3858796   150s]    ep 100 train 14.364 val 13.903 best 13.900@99 lr 3.0e-04 53s
+[3857767   155s]    ep 280 train 11.486 val 11.877 best 11.875@267 lr 3.1e-05 152s
+[3858377   154s]    ep 280 train 13.363 val 12.502 best 12.483@277 lr 5.0e-04 152s
+[3858696   154s]    ep 280 train 12.602 val 12.042 best 12.036@279 lr 2.5e-04 153s
+[3858174   159s]    ep 120 train 12.337 val 11.942 best 11.942@120 lr 5.0e-04 63s
+[3857665   161s]    ep  20 train 14.240 val 13.417 best 13.417@20 lr 5.0e-04 11s
+[3858796   160s]    ep 120 train 14.229 val 13.814 best 13.814@120 lr 3.0e-04 63s
+[3858072   163s]    ep  40 train 11.884 val 11.929 best 11.928@39 lr 2.0e-03 161s
+[3857970   163s]    ep  40 train 10.848 val 11.827 best 11.827@40 lr 2.0e-03 161s
+[3858277   163s]    ep  40 train 11.391 val 11.790 best 11.790@40 lr 2.0e-03 161s
+[3857767   165s]    ep 300 train 11.466 val 11.874 best 11.872@291 lr 3.1e-05 162s
+[3858377   164s]    ep 300 train 13.332 val 12.469 best 12.467@299 lr 5.0e-04 163s
+[3858592   164s]    ep  40 train 11.390 val 11.822 best 11.822@40 lr 2.0e-03 162s
+[3858696   164s]    ep 300 train 12.534 val 12.039 best 12.027@293 lr 2.5e-04 162s
+[3858486   167s]    ep  20 train 12.977 val 12.555 best 12.555@20 lr 2.0e-03 80s
+[3858174   169s]    ep 140 train 12.242 val 11.902 best 11.900@138 lr 5.0e-04 73s
+[3857665   171s]    ep  40 train 13.525 val 12.841 best 12.841@40 lr 5.0e-04 21s
+[3858796   170s]    ep 140 train 14.155 val 13.744 best 13.744@140 lr 3.0e-04 73s
+[3857767   175s]    ep 320 train 11.455 val 11.874 best 11.872@291 lr 7.8e-06 172s
+[3857767   175s]    done val 11.8724 @ep 291 of 322 params 362713 172.6s
+[3857767   175s] a_s5_05 {'width': 128, 'depth': 2, 'dropout': 0.2, 'wd': 0.5, 'lr': 0.0003}
+[3858377   174s]    ep 320 train 13.293 val 12.444 best 12.437@319 lr 5.0e-04 172s
+[3857767   176s]    ep   0 train 17.843 val 17.288 best 17.288@0 lr 3.0e-04 0s
+[3858696   174s]    ep 320 train 12.535 val 12.018 best 12.018@320 lr 1.3e-04 172s
+[3858174   179s]    ep 160 train 12.206 val 11.867 best 11.865@155 lr 5.0e-04 83s
+[3857665   181s]    ep  60 train 13.154 val 12.521 best 12.521@60 lr 5.0e-04 30s
+[3858796   180s]    ep 160 train 14.072 val 13.698 best 13.695@159 lr 3.0e-04 82s
+[3858377   184s]    ep 340 train 13.281 val 12.429 best 12.423@338 lr 5.0e-04 182s
+[3857767   186s]    ep  20 train 14.946 val 14.445 best 14.445@20 lr 3.0e-04 10s
+[3858696   184s]    ep 340 train 12.502 val 12.007 best 12.004@336 lr 1.3e-04 182s
+[3858174   189s]    ep 180 train 12.108 val 11.820 best 11.820@180 lr 5.0e-04 92s
+[3857665   190s]    ep  80 train 12.917 val 12.356 best 12.353@79 lr 5.0e-04 40s
+[3858796   189s]    ep 180 train 14.015 val 13.653 best 13.646@179 lr 3.0e-04 92s
+[3858377   193s]    ep 360 train 13.212 val 12.405 best 12.403@359 lr 2.5e-04 192s
+[3857767   195s]    ep  40 train 14.292 val 13.953 best 13.953@40 lr 3.0e-04 20s
+[3858696   193s]    ep 360 train 12.517 val 11.998 best 11.998@360 lr 1.3e-04 191s
+[3858174   198s]    ep 200 train 12.043 val 11.795 best 11.789@197 lr 5.0e-04 102s
+[3857665   200s]    ep 100 train 12.788 val 12.241 best 12.239@99 lr 5.0e-04 50s
+[3858796   199s]    ep 200 train 13.980 val 13.613 best 13.613@197 lr 3.0e-04 101s
+[3858377   203s]    ep 380 train 13.227 val 12.386 best 12.383@370 lr 1.3e-04 201s
+[3857767   205s]    ep  60 train 13.970 val 13.757 best 13.757@60 lr 3.0e-04 29s
+[3858696   203s]    ep 380 train 12.485 val 12.002 best 11.995@363 lr 6.3e-05 201s
+[3858174   208s]    ep 220 train 12.008 val 11.775 best 11.762@217 lr 5.0e-04 111s
+[3857665   209s]    ep 120 train 12.670 val 12.133 best 12.133@120 lr 5.0e-04 59s
+[3858796   208s]    ep 220 train 13.917 val 13.587 best 13.587@220 lr 3.0e-04 111s
+[3858696   209s]    done val 11.9949 @ep 363 of 394 params 362713 207.3s
+[3858696   209s] worker finished
+[3858377   212s]    ep 400 train 13.209 val 12.374 best 12.372@394 lr 1.3e-04 211s
+[3857767   214s]    ep  80 train 13.772 val 13.635 best 13.635@80 lr 3.0e-04 39s
+[3858174   217s]    ep 240 train 11.958 val 11.750 best 11.750@240 lr 5.0e-04 120s
+[3857665   219s]    ep 140 train 12.572 val 12.085 best 12.084@138 lr 5.0e-04 68s
+[3858796   217s]    ep 240 train 13.867 val 13.569 best 13.562@236 lr 3.0e-04 120s
+[3857869   220s]    ep  20 train 12.957 val 12.670 best 12.670@20 lr 2.0e-03 73s
+[3857767   222s]    ep 100 train 13.635 val 13.547 best 13.547@100 lr 3.0e-04 47s
+[3858377   221s]    ep 420 train 13.158 val 12.371 best 12.371@412 lr 6.3e-05 219s
+[3858174   226s]    ep 260 train 11.862 val 11.732 best 11.732@249 lr 2.5e-04 129s
+[3857665   228s]    ep 160 train 12.485 val 12.040 best 12.023@158 lr 5.0e-04 78s
+[3858796   225s]    ep 260 train 13.821 val 13.527 best 13.527@260 lr 3.0e-04 128s
+[3857767   230s]    ep 120 train 13.506 val 13.510 best 13.505@119 lr 3.0e-04 55s
+[3857970   230s]    ep  60 train 10.428 val 11.843 best 11.827@40 lr 5.0e-04 228s
+[3858072   230s]    ep  60 train 11.649 val 11.799 best 11.799@60 lr 2.0e-03 228s
+[3858277   230s]    ep  60 train 11.141 val 11.747 best 11.734@57 lr 2.0e-03 228s
+[3858377   230s]    ep 440 train 13.162 val 12.367 best 12.367@435 lr 3.1e-05 228s
+[3858592   230s]    ep  60 train 11.129 val 11.776 best 11.749@57 lr 2.0e-03 228s
+[3858486   233s]    ep  40 train 12.426 val 12.193 best 12.193@40 lr 2.0e-03 146s
+[3858174   235s]    ep 280 train 11.815 val 11.719 best 11.713@276 lr 2.5e-04 138s
+[3858796   234s]    ep 280 train 13.791 val 13.524 best 13.519@275 lr 1.5e-04 136s
+[3857665   237s]    ep 180 train 12.409 val 11.977 best 11.977@180 lr 5.0e-04 87s
+[3857767   238s]    ep 140 train 13.406 val 13.461 best 13.461@140 lr 3.0e-04 63s
+[3858377   239s]    ep 460 train 13.183 val 12.365 best 12.365@458 lr 1.6e-05 237s
+[3858174   244s]    ep 300 train 11.741 val 11.710 best 11.708@299 lr 1.3e-04 147s
+[3858796   242s]    ep 300 train 13.772 val 13.510 best 13.503@299 lr 1.5e-04 145s
+[3857665   246s]    ep 200 train 12.352 val 11.952 best 11.952@200 lr 5.0e-04 96s
+[3857767   246s]    ep 160 train 13.319 val 13.441 best 13.439@157 lr 3.0e-04 71s
+[3858377   248s]    ep 480 train 13.190 val 12.365 best 12.364@472 lr 1.6e-05 246s
+[3858174   253s]    ep 320 train 11.730 val 11.704 best 11.701@308 lr 6.3e-05 156s
+[3858796   251s]    ep 320 train 13.754 val 13.503 best 13.498@317 lr 1.5e-04 153s
+[3857767   254s]    ep 180 train 13.232 val 13.435 best 13.427@167 lr 1.5e-04 79s
+[3857665   255s]    ep 220 train 12.263 val 11.931 best 11.931@220 lr 5.0e-04 105s
+[3858377   257s]    ep 500 train 13.141 val 12.364 best 12.364@491 lr 7.8e-06 255s
+[3857970   259s]    done val 11.8272 @ep 40 of 71 params 107305 256.8s
+[3857970   259s] worker finished
+[3858796   259s]    ep 340 train 13.747 val 13.497 best 13.489@339 lr 1.5e-04 162s
+[3857767   262s]    ep 200 train 13.181 val 13.426 best 13.423@188 lr 7.5e-05 86s
+[3858174   261s]    ep 340 train 11.718 val 11.699 best 11.699@338 lr 3.1e-05 165s
+[3857665   264s]    ep 240 train 12.288 val 11.912 best 11.908@234 lr 5.0e-04 114s
+[3858377   265s]    ep 520 train 13.161 val 12.363 best 12.363@511 lr 7.8e-06 263s
+[3857767   270s]    ep 220 train 13.162 val 13.427 best 13.420@212 lr 7.5e-05 94s
+[3858796   267s]    ep 360 train 13.736 val 13.487 best 13.482@356 lr 1.5e-04 170s
+[3858174   270s]    ep 360 train 11.745 val 11.696 best 11.693@352 lr 3.1e-05 173s
+[3857665   273s]    ep 260 train 12.177 val 11.884 best 11.881@258 lr 2.5e-04 123s
+[3858377   274s]    ep 540 train 13.146 val 12.362 best 12.362@538 lr 3.9e-06 272s
+[3857869   277s]    ep  40 train 12.247 val 12.165 best 12.165@40 lr 2.0e-03 130s
+[3857767   277s]    ep 240 train 13.151 val 13.423 best 13.420@212 lr 1.9e-05 102s
+[3857767   278s]    done val 13.4201 @ep 212 of 243 params 202329 102.4s
+[3857767   278s] worker finished
+[3858796   275s]    ep 380 train 13.729 val 13.479 best 13.475@377 lr 1.5e-04 178s
+[3858174   278s]    ep 380 train 11.700 val 11.697 best 11.693@352 lr 7.8e-06 182s
+[3858174   279s]    done val 11.6932 @ep 352 of 383 params 362713 182.6s
+[3858174   279s] worker finished
+[3857665   282s]    ep 280 train 12.134 val 11.864 best 11.864@278 lr 2.5e-04 132s
+[3858377   282s]    ep 560 train 13.172 val 12.362 best 12.362@559 lr 2.0e-06 280s
+[3858072   283s]    ep  80 train 11.389 val 11.775 best 11.758@77 lr 1.0e-03 281s
+[3858277   283s]    ep  80 train 10.874 val 11.712 best 11.700@74 lr 1.0e-03 281s
+[3858592   283s]    ep  80 train 10.871 val 11.746 best 11.737@61 lr 1.0e-03 281s
+[3858796   283s]    ep 400 train 13.728 val 13.472 best 13.470@399 lr 1.5e-04 185s
+[3858486   284s]    ep  60 train 12.177 val 12.056 best 12.048@58 lr 2.0e-03 197s
+[3857665   290s]    ep 300 train 12.072 val 11.857 best 11.851@299 lr 1.3e-04 140s
+[3858377   290s]    ep 580 train 13.151 val 12.362 best 12.362@580 lr 9.8e-07 288s
+[3858796   290s]    ep 420 train 13.720 val 13.465 best 13.462@417 lr 1.5e-04 193s
+[3857665   299s]    ep 320 train 12.087 val 11.848 best 11.843@316 lr 1.3e-04 149s
+[3858377   298s]    ep 600 train 13.164 val 12.362 best 12.362@586 lr 4.9e-07 296s
+[3858796   297s]    ep 440 train 13.692 val 13.463 best 13.461@438 lr 7.5e-05 200s
+[3858377   304s]    done val 12.3618 @ep 586 of 617 params 107673 302.3s
+[3858377   304s] worker finished
+[3858796   304s]    ep 460 train 13.675 val 13.460 best 13.459@452 lr 3.7e-05 207s
+[3857665   307s]    ep 340 train 12.036 val 11.837 best 11.833@337 lr 1.3e-04 157s
+[3857869   310s]    ep  60 train 11.951 val 12.011 best 12.011@60 lr 2.0e-03 163s
+[3858796   311s]    ep 480 train 13.658 val 13.459 best 13.457@464 lr 1.9e-05 214s
+[3858072   315s]    ep 100 train 11.329 val 11.767 best 11.749@91 lr 1.0e-03 313s
+[3857665   316s]    ep 360 train 12.061 val 11.832 best 11.830@349 lr 6.3e-05 165s
+[3858277   315s]    ep 100 train 10.694 val 11.726 best 11.700@74 lr 2.5e-04 313s
+[3858592   314s]    ep 100 train 10.738 val 11.780 best 11.734@81 lr 5.0e-04 313s
+[3858486   316s]    ep  80 train 12.038 val 11.966 best 11.966@79 lr 2.0e-03 228s
+[3858796   316s]    done val 13.4569 @ep 464 of 495 params 80985 218.7s
+[3858796   316s] worker finished
+[3858277   320s]    done val 11.7003 @ep 74 of 105 params 107305 317.8s
+[3858277   320s] worker finished
+[3857665   323s]    done val 11.8296 @ep 349 of 380 params 379225 173.0s
+[3857665   323s] worker finished
+[3858592   325s]    done val 11.7342 @ep 81 of 112 params 107305 323.4s
+[3858592   325s] worker finished
+[3857869   331s]    ep  80 train 11.821 val 11.943 best 11.943@80 lr 2.0e-03 183s
+[3858072   332s]    ep 120 train 11.233 val 11.763 best 11.749@91 lr 2.5e-04 330s
+[3858072   333s]    done val 11.7491 @ep 91 of 122 params 107305 330.7s
+[3858072   333s] worker finished
+[3858486   332s]    ep 100 train 11.916 val 11.912 best 11.912@100 lr 2.0e-03 245s
+[3857869   343s]    ep 100 train 11.683 val 11.902 best 11.897@97 lr 2.0e-03 196s
+[3858486   345s]    ep 120 train 11.863 val 11.894 best 11.873@114 lr 2.0e-03 258s
+[3857869   355s]    ep 120 train 11.610 val 11.913 best 11.874@113 lr 2.0e-03 208s
+[3858486   358s]    ep 140 train 11.704 val 11.849 best 11.849@140 lr 1.0e-03 270s
+[3857869   368s]    ep 140 train 11.443 val 11.877 best 11.857@138 lr 1.0e-03 221s
+[3858486   370s]    ep 160 train 11.684 val 11.845 best 11.823@153 lr 1.0e-03 283s
+[3857869   380s]    ep 160 train 11.372 val 11.853 best 11.850@155 lr 5.0e-04 233s
+[3858486   383s]    ep 180 train 11.629 val 11.810 best 11.810@180 lr 5.0e-04 296s
+[3857869   392s]    ep 180 train 11.316 val 11.871 best 11.850@155 lr 1.3e-04 245s
+[3857869   395s]    done val 11.8502 @ep 155 of 186 params 94113 248.2s
+[3857869   395s] worker finished
+[3858486   395s]    ep 200 train 11.624 val 11.814 best 11.799@193 lr 5.0e-04 308s
+[3858486   407s]    ep 220 train 11.581 val 11.808 best 11.799@193 lr 1.3e-04 319s
+[3858486   408s]    done val 11.7994 @ep 193 of 224 params 39177 321.1s
+[3858486   408s] worker finished
+120

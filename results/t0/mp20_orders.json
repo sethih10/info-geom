@@ -1,0 +1,30 @@
+{
+ "A: type with each site (independent)": {
+  "test_nll_bits": 15.26835218387188,
+  "note": "closed form, from mp20_indep_check.json"
+ },
+ "B: all two-body": {
+  "lam": 0.5,
+  "val_bits": 14.259764818368767,
+  "test_nll_bits": 14.359984312483313,
+  "test_sem": 0.0857257064336624,
+  "sweeps": 150,
+  "n_marginal_cells": 32307
+ },
+ "C: type with each site pair": {
+  "lam": 0.7,
+  "val_bits": 14.324606557195569,
+  "test_nll_bits": 14.422429443713412,
+  "test_sem": 0.07796679187159176,
+  "sweeps": 20,
+  "n_marginal_cells": 760416
+ },
+ "D: all three-body": {
+  "lam": 0.9,
+  "val_bits": 15.075194451912731,
+  "test_nll_bits": 15.226204533182138,
+  "test_sem": 0.08221076174764984,
+  "sweeps": 150,
+  "n_marginal_cells": 1465385
+ }
+}

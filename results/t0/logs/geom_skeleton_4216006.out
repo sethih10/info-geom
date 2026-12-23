@@ -1,0 +1,80 @@
+NVIDIA GH200 120GB, 97871 MiB
+==> results/t0/logs/geom_skeleton_4216006_shard0.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard10.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard11.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard1.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard2.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard3.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard4.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard5.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard6.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard7.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard8.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4216006_shard9.out <==
+11:10:56 data on device 8s; train atoms 5862016 bonds 6333176
+11:10:56 stage 1 of this process finished; 0 settings not finished here
+0 %, 14 MiB
+seconds used so far: 14
+11:11:00 device cuda NVIDIA GH200 120GB job 4216006
+11:11:04 molecules 314222 unique (skeleton, elements) 294889 {'train': 235972, 'val': 29249, 'test': 29668} states ['B', 'C', 'N', 'O', 'F', 'Si', 'P', 'S', 'Cl', 'Br', 'I', 'Bi'] + reserved; Q = 13
+11:11:07 data on device 6s; train atoms 5862016 bonds 6333176
+11:11:07 cached indep_lr0.001_wd0_ep40_h256.pt: stopping epoch 35, full validation 10.3387
+11:11:07 cached indep_lr0.001_wd0.01_ep40_h256.pt: stopping epoch 39, full validation 10.3173
+11:11:07 cached indep_lr0.0003_wd0_ep40_h256.pt: stopping epoch 40, full validation 10.2947
+11:11:07 cached indep_lr0.0003_wd0.01_ep40_h256.pt: stopping epoch 40, full validation 10.2833
+11:11:07 cached pair_lr0.001_wd0_ep40_h256.pt: stopping epoch 23, full validation 9.4388
+11:11:07 cached pair_lr0.001_wd0.01_ep40_h256.pt: stopping epoch 25, full validation 9.3396
+11:11:07 cached pair_lr0.0003_wd0_ep40_h256.pt: stopping epoch 36, full validation 9.0191
+11:11:07 cached pair_lr0.0003_wd0.01_ep40_h256.pt: stopping epoch 36, full validation 9.0727
+11:11:07 cached ar_lr0.001_wd0_ep40_h256.pt: stopping epoch 40, full validation 4.5563
+11:11:07 cached ar_lr0.001_wd0.01_ep40_h256.pt: stopping epoch 40, full validation 4.5322
+11:11:07 cached ar_lr0.0003_wd0_ep40_h256.pt: stopping epoch 40, full validation 4.5820
+11:11:07 cached ar_lr0.0003_wd0.01_ep40_h256.pt: stopping epoch 40, full validation 4.5894
+11:11:08 indep {"selected": {"lr": 0.0003, "wd": 0.01, "stopping_epoch": 40, "val_full_bits": 10.283307050029855, "val_subset_bits": 10.345925532337189}, "params": 733714, "train_seconds_selected_setting": 1941.7084860801697, "train_seconds_whole_grid": 7766.1105625629425, "eval_seconds": 0.35713982582092285, "nll_bits": {"all": {"mean": 10.323287771950918, "se": 0.04092950221707936, "n": 29668, "bits_per_heavy_atom": 0.4152082426060654, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 9.78317844817093, "se": 0.04793738233738812, "n": 21449, "bits_per_heavy_atom": 0.39362624257834605, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 11.73280290587925, "se": 0.0764451194317351, "n": 8219, "bits_per_heavy_atom": 0.471457451273206, "mean_heavy_atoms": 24.886239201849374}}, "sample_valence_ok_share": 0.9983483888364568, "sample_valence_ok_share_by_orbit": {"orbit_eq_1": 0.9983216000745956, "orbit_gt_1": 0.9984182990631464}, "sample_identical_to_observed_share": 0.03296481057031145, "sample_reserved_state_atoms": 0}
+11:11:10 pair {"selected": {"lr": 0.0003, "wd": 0.0, "stopping_epoch": 36, "val_full_bits": 9.01912331208885, "val_subset_bits": 8.994095019473223}, "params": 908475, "train_seconds_selected_setting": 1965.3446152210236, "train_seconds_whole_grid": 7861.4168174266815, "eval_seconds": 2.2473528385162354, "nll_bits": {"all": {"mean": 9.049412481357132, "se": 0.04013506063410324, "n": 29668, "bits_per_heavy_atom": 0.363972286349585, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 8.358365031955527, "se": 0.04616395367695338, "n": 21449, "bits_per_heavy_atom": 0.336298866371185, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 10.85282855900831, "se": 0.07699522011221191, "n": 8219, "bits_per_heavy_atom": 0.43609757468705046, "mean_heavy_atoms": 24.886239201849374}}, "sample_valence_ok_share": 0.9971349602265067, "sample_valence_ok_share_by_orbit": {"orbit_eq_1": 0.9969695556902419, "orbit_gt_1": 0.9975666139433021}, "sample_identical_to_observed_share": 0.0544357556963732, "sample_reserved_state_atoms": 0, "pseudo_likelihood_bits": {"all": {"mean": 7.4322414160914265, "se": 0.036873966954090606, "n": 29668, "bits_per_heavy_atom": 0.2989287875306561, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 6.936676643210012, "se": 0.043670075007349624, "n": 21449, "bits_per_heavy_atom": 0.2790972256627109, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 8.725509309209018, "se": 0.06668986706425493, "n": 8219, "bits_per_heavy_atom": 0.3506158258159231, "mean_heavy_atoms": 24.886239201849374}}, "too_wide_for_exact_evaluation": 0, "induced_width_histogram": {"1": 76, "2": 29245, "3": 346, "4": 1}, "sampling": "exact ancestral sampling through the elimination order"}
+11:11:17 ar {"selected": {"lr": 0.001, "wd": 0.01, "stopping_epoch": 40, "val_full_bits": 4.532238164573857, "val_subset_bits": 4.50164654816268}, "params": 737298, "train_seconds_selected_setting": 3206.3604073524475, "train_seconds_whole_grid": 12826.459170103073, "eval_seconds": 6.575864553451538, "nll_bits": {"all": {"mean": 4.523647968557119, "se": 0.028178061841808492, "n": 29668, "bits_per_heavy_atom": 0.1819435788951316, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 4.43404879236991, "se": 0.03282032028104187, "n": 21449, "bits_per_heavy_atom": 0.17840397931982263, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 4.757473583600242, "se": 0.054779906457990905, "n": 8219, "bits_per_heavy_atom": 0.19116884415571717, "mean_heavy_atoms": 24.886239201849374}}, "sample_valence_ok_share": 0.9981124443845221, "sample_valence_ok_share_by_orbit": {"orbit_eq_1": 0.9979486223133945, "orbit_gt_1": 0.9985399683659812}, "sample_identical_to_observed_share": 0.2082715383578266, "sample_reserved_state_atoms": 0}
+11:11:24 orbit level {"cap_distinct_members": 64, "n_eval": 29668, "n_covered": 29667, "n_not_covered": 1, "n_covered_orbit_eq_1": 21449, "n_covered_orbit_gt_1": 8218, "assignments_evaluated": 40676, "enumerated_orbit_size_differs_from_stored": 0, "mean_log2_orbit": {"all": {"mean": 0.32100886423922526, "se": 0.0032370590400757817, "n": 29667}, "orbit_eq_1": {"mean": 0.0, "se": 0.0, "n": 21449}, "orbit_gt_1": {"mean": 1.15884278113715, "se": 0.004290697374171871, "n": 8218}}, "models": {"indep": {"orbit_level_bits": {"all": {"mean": 10.001010538978633, "se": 0.04056444067210144, "n": 29667}, "orbit_eq_1": {"mean": 9.78317851654693, "se": 0.047937382584188414, "n": 21449}, "orbit_gt_1": {"mean": 10.569552647659293, "se": 0.07573721253431064, "n": 8218}}, "plain_nll_bits_same_subset": {"all": {"mean": 10.322019397881377, "se": 0.04091122223024918, "n": 29667}, "orbit_eq_1": {"mean": 9.78317851654693, "se": 0.047937382584188414, "n": 21449}, "orbit_gt_1": {"mean": 11.728395409531728, "se": 0.07632724311325138, "n": 8218}}, "plain_minus_orbit_level_bits": {"all": {"mean": 0.3210088589027425, "se": 0.003237059009376664, "n": 29667}, "orbit_eq_1": {"mean": 0.0, "se": 0.0, "n": 21449}, "orbit_gt_1": {"mean": 1.1588427618724337, "se": 0.00429069753011825, "n": 8218}}, "max_abs_diff_from_plain_minus_log2_orbit": 1.8837344782696164e-05, "max_abs_diff_plain_here_vs_main_evaluation": 3.150421806452641e-05}, "pair": {"orbit_level_bits": {"all": {"mean": 8.727351187206558, "se": 0.03960981775085514, "n": 29667}, "orbit_eq_1": {"mean": 8.35836496843849, "se": 0.04616395318774335, "n": 21449}, "orbit_gt_1": {"mean": 9.690406116186391, "se": 0.07598555780125447, "n": 8218}}, "plain_nll_bits_same_subset": {"all": {"mean": 9.048360046286135, "se": 0.040122612686674566, "n": 29667}, "orbit_eq_1": {"mean": 8.35836496843849, "se": 0.04616395318774335, "n": 21449}, "orbit_gt_1": {"mean": 10.849248878697193, "se": 0.07692131912890786, "n": 8218}}, "plain_minus_orbit_level_bits": {"all": {"mean": 0.3210088590795756, "se": 0.003237058986855633, "n": 29667}, "orbit_eq_1": {"mean": 0.0, "se": 0.0, "n": 21449}, "orbit_gt_1": {"mean": 1.158842762510802, "se": 0.004290697293504026, "n": 8218}}, "max_abs_diff_from_plain_minus_log2_orbit": 1.9132562982804302e-05, "max_abs_diff_plain_here_vs_main_evaluation": 4.5091607006497725e-05}, "ar": {"orbit_level_bits": {"all": {"mean": 4.509910162908264, "se": 0.02801074390515669, "n": 29667}, "orbit_eq_1": {"mean": 4.434048793934318, "se": 0.032820320478965395, "n": 21449}, "orbit_gt_1": {"mean": 4.707908520552721, "se": 0.05367444043863569, "n": 8218}}, "plain_nll_bits_same_subset": {"all": {"mean": 4.523457965777384, "se": 0.028178371189033283, "n": 29667}, "orbit_eq_1": {"mean": 4.434048793934318, "se": 0.032820320478965395, "n": 21449}, "orbit_gt_1": {"mean": 4.756816121881289, "se": 0.054782626856843736, "n": 8218}}, "plain_minus_orbit_level_bits": {"all": {"mean": 0.013547802869119616, "se": 0.0017771238234823568, "n": 29667}, "orbit_eq_1": {"mean": 0.0, "se": 0.0, "n": 21449}, "orbit_gt_1": {"mean": 0.04890760132856798, "se": 0.006399280472616715, "n": 8218}}, "max_abs_diff_from_plain_minus_log2_orbit": 24.604281510014165, "max_abs_diff_plain_here_vs_main_evaluation": 3.0376968773282442e-05}}, "paired_orbit_level_bits_indep_minus_pair": {"all": {"mean": 1.273659351772077, "se": 0.022323644839063687, "n": 29667}, "orbit_eq_1": {"mean": 1.4248135481084374, "se": 0.02581260646886959, "n": 21449}, "orbit_gt_1": {"mean": 0.8791465314729043, "se": 0.043928093647513294, "n": 8218}}, "paired_orbit_level_bits_ar_minus_pair": {"all": {"mean": -4.217441024298294, "se": 0.031098560970880332, "n": 29667}, "orbit_eq_1": {"mean": -3.924316174504173, "se": 0.03622372305274784, "n": 21449}, "orbit_gt_1": {"mean": -4.982497595633669, "se": 0.059724143783531886, "n": 8218}}, "paired_orbit_level_bits_indep_minus_ar": {"all": {"mean": 5.491100376070372, "se": 0.032639572117478005, "n": 29667}, "orbit_eq_1": {"mean": 5.34912972261261, "se": 0.039060171093740256, "n": 21449}, "orbit_gt_1": {"mean": 5.861644127106574, "se": 0.05888775613939807, "n": 8218}}}
+11:11:24 {"case": "path of 4 atoms", "atoms": 4, "bonds": 3, "states": 3, "joint_states": 81, "induced_width": 1, "logZ_elimination": 8.126332203951756, "logZ_brute_force": 8.126332203951756, "abs_diff": 0.0, "abs_diff_other_order": 0.0}
+11:11:24 {"case": "ring of 5 atoms", "atoms": 5, "bonds": 5, "states": 4, "joint_states": 1024, "induced_width": 2, "logZ_elimination": 25.470104386121566, "logZ_brute_force": 25.470104386121566, "abs_diff": 0.0, "abs_diff_other_order": 3.552713678800501e-15}
+11:11:24 {"case": "two fused 4-rings plus one substituent (7 atoms)", "atoms": 7, "bonds": 8, "states": 4, "joint_states": 16384, "induced_width": 2, "logZ_elimination": 22.831430529754897, "logZ_brute_force": 22.831430529754904, "abs_diff": 7.105427357601002e-15, "abs_diff_other_order": 3.552713678800501e-15}
+11:11:24 {"case": "naphthalene skeleton (10 atoms, two fused 6-rings)", "atoms": 10, "bonds": 11, "states": 3, "joint_states": 59049, "induced_width": 2, "logZ_elimination": 28.933572186846277, "logZ_brute_force": 28.933572186846273, "abs_diff": 3.552713678800501e-15, "abs_diff_other_order": 7.105427357601002e-15}
+11:11:24 {"case": "tetrahedron K4 (width 3)", "atoms": 4, "bonds": 6, "states": 5, "joint_states": 625, "induced_width": 3, "logZ_elimination": 19.188784209854543, "logZ_brute_force": 19.188784209854543, "abs_diff": 0.0, "abs_diff_other_order": 0.0}
+11:11:24 {"case": "norbornane skeleton (7 atoms, bridged)", "atoms": 7, "bonds": 8, "states": 4, "joint_states": 16384, "induced_width": 2, "logZ_elimination": 18.94957893028398, "logZ_brute_force": 18.94957893028398, "abs_diff": 0.0, "abs_diff_other_order": 0.0}
+11:11:24 {"case": "5-ring plus substituent, 13 states (6 atoms)", "atoms": 6, "bonds": 6, "states": 13, "joint_states": 4826809, "induced_width": 2, "logZ_elimination": 33.882876312192415, "logZ_brute_force": 33.882876312192415, "abs_diff": 0.0, "abs_diff_other_order": 0.0}
+11:11:24 {"case": "two separate pieces (ring of 3 and a pair)", "atoms": 5, "bonds": 4, "states": 4, "joint_states": 1024, "induced_width": 2, "logZ_elimination": 14.465972213287056, "logZ_brute_force": 14.465972213287056, "abs_diff": 0.0, "abs_diff_other_order": 0.0}
+11:11:30 {"case": "two fused 4-rings plus substituent, 2 states, 128 joint states", "samples": 100000, "sum_p": 0.9999999999999989, "total_variation_sampler_vs_exact": 0.0069643760323495636, "total_variation_of_direct_draws_from_exact_same_n": 0.005388843206677018}
+11:11:31 checks {"elimination_vs_brute_force_on_selected_pair_model": [{"mol": 32548, "atoms": 4, "bonds": 4, "rings": 1, "joint_states": 28561, "induced_width": 2, "logZ_elimination": 14.03589433399605, "logZ_brute_force": 14.03589433399605, "abs_diff": 0.0}, {"mol": 87286, "atoms": 4, "bonds": 3, "rings": 0, "joint_states": 28561, "induced_width": 1, "logZ_elimination": 11.312813863105918, "logZ_brute_force": 11.31281386310592, "abs_diff": 1.7763568394002505e-15}, {"mol": 249684, "atoms": 4, "bonds": 3, "rings": 0, "joint_states": 28561, "induced_width": 1, "logZ_elimination": 11.312813863105918, "logZ_brute_force": 11.31281386310592, "abs_diff": 1.7763568394002505e-15}, {"mol": 307917, "atoms": 4, "bonds": 3, "rings": 0, "joint_states": 28561, "induced_width": 1, "logZ_elimination": 11.312813863105918, "logZ_brute_force": 11.31281386310592, "abs_diff": 1.7763568394002505e-15}, {"mol": 4385, "atoms": 6, "bonds": 5, "rings": 0, "joint_states": 4826809, "induced_width": 1, "logZ_elimination": 17.061856472578075, "logZ_brute_force": 17.061856472578075, "abs_diff": 0.0}], "max_abs_change_in_bits_under_random_atom_renumbering_50_molecules": {"indep": 9.769962616701378e-15, "pair": 8.215650382226158e-14}, "below_uniform": {"indep": true, "pair": true, "ar": true}}
+11:11:31 wrote /scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/results/t0/geom_skeleton.json

@@ -1,0 +1,549 @@
+{
+ "n_configurations": 15920,
+ "lattice_counts": {
+  "bcc": {
+   "AgCu": 631,
+   "AlFe": 630,
+   "AlMg": 630,
+   "AlNi": 631,
+   "AlTi": 630,
+   "CoNi": 630,
+   "CuFe": 629,
+   "CuNi": 629,
+   "FeV": 630,
+   "NbNi": 630
+  },
+  "fcc": {
+   "AgCu": 631,
+   "AlFe": 631,
+   "AlMg": 630,
+   "AlNi": 629,
+   "AlTi": 630,
+   "CoNi": 631,
+   "CuFe": 629,
+   "CuNi": 629,
+   "FeV": 630,
+   "NbNi": 630
+  },
+  "hcp": {
+   "AgCu": 333,
+   "AlFe": 331,
+   "AlMg": 332,
+   "AlNi": 333,
+   "AlTi": 332,
+   "CoNi": 332,
+   "CuFe": 331,
+   "CuNi": 331,
+   "FeV": 333,
+   "NbNi": 332
+  }
+ },
+ "cells": {
+  "AgCu_fcc": {
+   "A": "Ag",
+   "B": "Cu",
+   "n_dataset": 631,
+   "pure_borrowed": [],
+   "n_pure_Ag": 1,
+   "n_pure_Cu": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AgCu_bcc": {
+   "A": "Ag",
+   "B": "Cu",
+   "n_dataset": 631,
+   "pure_borrowed": [],
+   "n_pure_Ag": 1,
+   "n_pure_Cu": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AgCu_hcp": {
+   "A": "Ag",
+   "B": "Cu",
+   "n_dataset": 333,
+   "pure_borrowed": [],
+   "n_pure_Ag": 1,
+   "n_pure_Cu": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlFe_fcc": {
+   "A": "Al",
+   "B": "Fe",
+   "n_dataset": 631,
+   "pure_borrowed": [],
+   "n_pure_Al": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlFe_bcc": {
+   "A": "Al",
+   "B": "Fe",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlNi-632"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlFe_hcp": {
+   "A": "Al",
+   "B": "Fe",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AlNi-1263",
+    "FeV-1263"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlMg_fcc": {
+   "A": "Al",
+   "B": "Mg",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlFe-1"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Mg": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlMg_bcc": {
+   "A": "Al",
+   "B": "Mg",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlNi-632"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Mg": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlMg_hcp": {
+   "A": "Al",
+   "B": "Mg",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AlNi-1263"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Mg": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlNi_fcc": {
+   "A": "Al",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlFe-1",
+    "CoNi-2"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlNi_bcc": {
+   "A": "Al",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [],
+   "n_pure_Al": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlNi_hcp": {
+   "A": "Al",
+   "B": "Ni",
+   "n_dataset": 333,
+   "pure_borrowed": [],
+   "n_pure_Al": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlTi_fcc": {
+   "A": "Al",
+   "B": "Ti",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlFe-1"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Ti": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlTi_bcc": {
+   "A": "Al",
+   "B": "Ti",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlNi-632"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Ti": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "AlTi_hcp": {
+   "A": "Al",
+   "B": "Ti",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AlNi-1263"
+   ],
+   "n_pure_Al": 1,
+   "n_pure_Ti": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "CoNi_fcc": {
+   "A": "Co",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [],
+   "n_pure_Co": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CoNi_bcc": {
+   "A": "Co",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlNi-633"
+   ],
+   "n_pure_Co": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CoNi_hcp": {
+   "A": "Co",
+   "B": "Ni",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AlNi-1265"
+   ],
+   "n_pure_Co": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuFe_fcc": {
+   "A": "Cu",
+   "B": "Fe",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AgCu-2",
+    "AlFe-2"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuFe_bcc": {
+   "A": "Cu",
+   "B": "Fe",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AgCu-633",
+    "AlFe-633"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuFe_hcp": {
+   "A": "Cu",
+   "B": "Fe",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AgCu-1265",
+    "FeV-1263"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Fe": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuNi_fcc": {
+   "A": "Cu",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AgCu-2",
+    "CoNi-2"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuNi_bcc": {
+   "A": "Cu",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AgCu-633",
+    "AlNi-633"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "CuNi_hcp": {
+   "A": "Cu",
+   "B": "Ni",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AgCu-1265",
+    "AlNi-1265"
+   ],
+   "n_pure_Cu": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "FeV_fcc": {
+   "A": "Fe",
+   "B": "V",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlFe-2"
+   ],
+   "n_pure_Fe": 1,
+   "n_pure_V": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "FeV_bcc": {
+   "A": "Fe",
+   "B": "V",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlFe-633"
+   ],
+   "n_pure_Fe": 1,
+   "n_pure_V": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "FeV_hcp": {
+   "A": "Fe",
+   "B": "V",
+   "n_dataset": 333,
+   "pure_borrowed": [],
+   "n_pure_Fe": 1,
+   "n_pure_V": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  },
+  "NbNi_fcc": {
+   "A": "Nb",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "CoNi-2"
+   ],
+   "n_pure_Nb": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "NbNi_bcc": {
+   "A": "Nb",
+   "B": "Ni",
+   "n_dataset": 631,
+   "pure_borrowed": [
+    "AlNi-633"
+   ],
+   "n_pure_Nb": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 192,
+   "n_orbits": 16,
+   "n_matched": 16,
+   "problems": [],
+   "status": "ok"
+  },
+  "NbNi_hcp": {
+   "A": "Nb",
+   "B": "Ni",
+   "n_dataset": 333,
+   "pure_borrowed": [
+    "AlNi-1265"
+   ],
+   "n_pure_Nb": 1,
+   "n_pure_Ni": 1,
+   "n_sites": 8,
+   "group_order": 48,
+   "n_orbits": 22,
+   "n_matched": 22,
+   "problems": [],
+   "status": "ok"
+  }
+ },
+ "pure_references": {
+  "Ag_bcc": "AgCu-632",
+  "Al_bcc": "AlNi-632",
+  "Co_bcc": "CoNi-632",
+  "Cu_bcc": "AgCu-633",
+  "Fe_bcc": "AlFe-633",
+  "Mg_bcc": "AlMg-633",
+  "Nb_bcc": "NbNi-632",
+  "Ni_bcc": "AlNi-633",
+  "Ti_bcc": "AlTi-633",
+  "V_bcc": "FeV-633",
+  "Ag_fcc": "AgCu-1",
+  "Al_fcc": "AlFe-1",
+  "Co_fcc": "CoNi-1",
+  "Cu_fcc": "AgCu-2",
+  "Fe_fcc": "AlFe-2",
+  "Mg_fcc": "AlMg-2",
+  "Nb_fcc": "NbNi-1",
+  "Ni_fcc": "CoNi-2",
+  "Ti_fcc": "AlTi-2",
+  "V_fcc": "FeV-2",
+  "Ag_hcp": "AgCu-1263",
+  "Al_hcp": "AlNi-1263",
+  "Co_hcp": "CoNi-1263",
+  "Cu_hcp": "AgCu-1265",
+  "Fe_hcp": "FeV-1263",
+  "Mg_hcp": "AlMg-1265",
+  "Nb_hcp": "NbNi-1263",
+  "Ni_hcp": "AlNi-1265",
+  "Ti_hcp": "AlTi-1265",
+  "V_hcp": "FeV-1265"
+ },
+ "n_ok": 30,
+ "seconds": 84.55818891525269
+}

@@ -1,0 +1,321 @@
+NVIDIA GH200 120GB, 97871 MiB
+[a seed 2]    ep   0 train 17.758 val 17.174 best 17.174@0 lr 3.0e-04 1s
+[a seed 0]    ep   0 train 17.784 val 17.150 best 17.150@0 lr 3.0e-04 1s
+[a seed 1]    ep   0 train 17.800 val 17.219 best 17.219@0 lr 3.0e-04 1s
+[c seed 2]    ep   0 train 17.724 val 17.171 best 17.171@0 lr 5.0e-04 1s
+[c seed 1]    ep   0 train 17.760 val 17.246 best 17.246@0 lr 5.0e-04 1s
+[c seed 0]    ep   0 train 17.752 val 17.187 best 17.187@0 lr 5.0e-04 1s
+[b seed 0]    ep   0 train 17.794 val 16.864 best 16.864@0 lr 2.0e-03 4s
+[b seed 2]    ep   0 train 17.782 val 16.854 best 16.854@0 lr 2.0e-03 4s
+[b seed 1]    ep   0 train 17.778 val 16.747 best 16.747@0 lr 2.0e-03 4s
+[a seed 2]    ep  20 train 14.389 val 14.080 best 14.080@20 lr 3.0e-04 10s
+[a seed 0]    ep  20 train 14.419 val 14.094 best 14.094@20 lr 3.0e-04 10s
+[a seed 1]    ep  20 train 14.399 val 14.086 best 14.086@20 lr 3.0e-04 10s
+[c seed 1]    ep  20 train 14.013 val 13.244 best 13.244@20 lr 5.0e-04 10s
+[c seed 2]    ep  20 train 14.026 val 13.249 best 13.249@20 lr 5.0e-04 10s
+[c seed 0]    ep  20 train 13.971 val 13.194 best 13.194@20 lr 5.0e-04 10s
+[a seed 1]    ep  40 train 13.762 val 13.674 best 13.674@40 lr 3.0e-04 18s
+[a seed 0]    ep  40 train 13.777 val 13.682 best 13.682@40 lr 3.0e-04 18s
+[a seed 2]    ep  40 train 13.800 val 13.666 best 13.666@40 lr 3.0e-04 18s
+[c seed 0]    ep  40 train 13.232 val 12.565 best 12.565@40 lr 5.0e-04 18s
+[c seed 2]    ep  40 train 13.214 val 12.614 best 12.614@40 lr 5.0e-04 18s
+[c seed 1]    ep  40 train 13.248 val 12.619 best 12.619@40 lr 5.0e-04 18s
+[a seed 0]    ep  60 train 13.450 val 13.522 best 13.522@60 lr 3.0e-04 27s
+[a seed 2]    ep  60 train 13.457 val 13.509 best 13.509@60 lr 3.0e-04 27s
+[a seed 1]    ep  60 train 13.453 val 13.525 best 13.525@60 lr 3.0e-04 27s
+[c seed 1]    ep  60 train 12.865 val 12.349 best 12.336@59 lr 5.0e-04 27s
+[c seed 0]    ep  60 train 12.879 val 12.310 best 12.310@60 lr 5.0e-04 27s
+[c seed 2]    ep  60 train 12.854 val 12.317 best 12.317@60 lr 5.0e-04 27s
+[a seed 2]    ep  80 train 13.232 val 13.452 best 13.445@78 lr 3.0e-04 35s[a seed 1]    ep  80 train 13.236 val 13.455 best 13.455@80 lr 3.0e-04 35s
+
+[a seed 0]    ep  80 train 13.245 val 13.454 best 13.450@79 lr 3.0e-04 35s
+[c seed 2]    ep  80 train 12.637 val 12.154 best 12.154@79 lr 5.0e-04 36s
+[c seed 1]    ep  80 train 12.615 val 12.171 best 12.171@80 lr 5.0e-04 36s
+[c seed 0]    ep  80 train 12.647 val 12.148 best 12.144@79 lr 5.0e-04 36s
+[a seed 0]    ep 100 train 13.075 val 13.413 best 13.404@99 lr 3.0e-04 44s
+[a seed 2]    ep 100 train 13.097 val 13.424 best 13.419@95 lr 3.0e-04 44s
+[a seed 1]    ep 100 train 13.088 val 13.414 best 13.414@100 lr 3.0e-04 44s
+[c seed 2]    ep 100 train 12.468 val 12.052 best 12.045@99 lr 5.0e-04 44s
+[c seed 1]    ep 100 train 12.466 val 12.048 best 12.048@100 lr 5.0e-04 44s
+[c seed 0]    ep 100 train 12.463 val 12.032 best 12.032@100 lr 5.0e-04 45s
+[a seed 1]    ep 120 train 12.921 val 13.411 best 13.411@120 lr 1.5e-04 52s
+[a seed 2]    ep 120 train 12.975 val 13.411 best 13.395@119 lr 3.0e-04 52s
+[a seed 0]    ep 120 train 12.966 val 13.399 best 13.389@119 lr 3.0e-04 52s
+[c seed 2]    ep 120 train 12.327 val 11.976 best 11.976@120 lr 5.0e-04 53s
+[c seed 1]    ep 120 train 12.335 val 11.984 best 11.984@120 lr 5.0e-04 53s
+[c seed 0]    ep 120 train 12.337 val 11.942 best 11.942@120 lr 5.0e-04 54s
+[a seed 0]    ep 140 train 12.827 val 13.379 best 13.379@140 lr 1.5e-04 61s
+[a seed 2]    ep 140 train 12.834 val 13.408 best 13.395@119 lr 7.5e-05 61s
+[a seed 1]    ep 140 train 12.851 val 13.421 best 13.409@125 lr 7.5e-05 61s
+[c seed 2]    ep 140 train 12.228 val 11.915 best 11.914@138 lr 5.0e-04 62s
+[c seed 1]    ep 140 train 12.218 val 11.944 best 11.935@137 lr 5.0e-04 62s
+[c seed 0]    ep 140 train 12.242 val 11.902 best 11.900@138 lr 5.0e-04 62s
+[a seed 2] val 13.3955 @ep 119 of 150 (grid run of this setting: 13.3793) params 268377
+[b seed 0]    ep  20 train 11.978 val 12.059 best 12.059@20 lr 2.0e-03 65s
+[b seed 1]    ep  20 train 12.010 val 12.174 best 12.173@19 lr 2.0e-03 65s
+[b seed 2]    ep  20 train 11.992 val 12.064 best 12.064@20 lr 2.0e-03 65s
+[a seed 1] val 13.4089 @ep 125 of 156 (grid run of this setting: 13.3793) params 268377
+[a seed 0]    ep 160 train 12.755 val 13.389 best 13.379@140 lr 3.7e-05 68s
+[c seed 2]    ep 160 train 12.129 val 11.889 best 11.879@159 lr 5.0e-04 70s
+[c seed 1]    ep 160 train 12.157 val 11.894 best 11.891@157 lr 5.0e-04 70s
+[c seed 0]    ep 160 train 12.206 val 11.867 best 11.865@155 lr 5.0e-04 71s
+[a seed 0] val 13.3793 @ep 140 of 171 (grid run of this setting: 13.3793) params 268377
+[c seed 2]    ep 180 train 12.076 val 11.848 best 11.845@175 lr 5.0e-04 77s
+[c seed 1]    ep 180 train 12.056 val 11.865 best 11.847@179 lr 5.0e-04 78s
+[c seed 0]    ep 180 train 12.108 val 11.820 best 11.820@180 lr 5.0e-04 78s
+[c seed 2]    ep 200 train 11.977 val 11.809 best 11.809@200 lr 2.5e-04 85s
+[c seed 1]    ep 200 train 12.029 val 11.847 best 11.820@198 lr 5.0e-04 85s
+[c seed 0]    ep 200 train 12.043 val 11.795 best 11.789@197 lr 5.0e-04 85s
+[c seed 2]    ep 220 train 11.917 val 11.801 best 11.795@217 lr 2.5e-04 92s
+[c seed 1]    ep 220 train 11.979 val 11.815 best 11.806@214 lr 5.0e-04 92s
+[c seed 0]    ep 220 train 12.008 val 11.775 best 11.762@217 lr 5.0e-04 93s
+[b seed 0]    ep  40 train 11.391 val 11.790 best 11.790@40 lr 2.0e-03 95s
+[b seed 2]    ep  40 train 11.430 val 11.851 best 11.848@39 lr 2.0e-03 95s
+[b seed 1]    ep  40 train 11.453 val 11.940 best 11.903@39 lr 2.0e-03 95s
+[c seed 1]    ep 240 train 11.904 val 11.795 best 11.793@239 lr 2.5e-04 99s
+[c seed 2]    ep 240 train 11.892 val 11.786 best 11.781@239 lr 1.3e-04 100s
+[c seed 0]    ep 240 train 11.958 val 11.750 best 11.750@240 lr 5.0e-04 100s
+[c seed 1]    ep 260 train 11.842 val 11.789 best 11.779@250 lr 1.3e-04 107s
+[c seed 2]    ep 260 train 11.872 val 11.777 best 11.775@253 lr 1.3e-04 107s
+[c seed 0]    ep 260 train 11.862 val 11.732 best 11.732@249 lr 2.5e-04 107s
+[c seed 1]    ep 280 train 11.809 val 11.779 best 11.777@279 lr 1.3e-04 114s
+[c seed 2]    ep 280 train 11.819 val 11.775 best 11.770@278 lr 1.3e-04 114s
+[c seed 0]    ep 280 train 11.815 val 11.719 best 11.713@276 lr 2.5e-04 115s
+[c seed 1]    ep 300 train 11.771 val 11.771 best 11.769@299 lr 6.3e-05 121s
+[c seed 2]    ep 300 train 11.803 val 11.764 best 11.764@300 lr 1.3e-04 121s
+[b seed 0]    ep  60 train 11.141 val 11.747 best 11.734@57 lr 2.0e-03 122s
+[b seed 2]    ep  60 train 11.163 val 11.829 best 11.789@54 lr 2.0e-03 122s
+[c seed 0]    ep 300 train 11.741 val 11.710 best 11.708@299 lr 1.3e-04 122s
+[b seed 1]    ep  60 train 11.206 val 11.828 best 11.815@59 lr 2.0e-03 123s
+[c seed 1]    ep 320 train 11.771 val 11.768 best 11.766@310 lr 3.1e-05 128s
+[c seed 2]    ep 320 train 11.825 val 11.762 best 11.760@319 lr 1.3e-04 129s
+[c seed 0]    ep 320 train 11.730 val 11.704 best 11.701@308 lr 6.3e-05 129s
+[c seed 1]    ep 340 train 11.761 val 11.763 best 11.760@338 lr 3.1e-05 136s
+[c seed 2]    ep 340 train 11.775 val 11.762 best 11.758@324 lr 6.3e-05 136s
+[c seed 0]    ep 340 train 11.718 val 11.699 best 11.699@338 lr 3.1e-05 137s
+[c seed 1]    ep 360 train 11.761 val 11.761 best 11.760@338 lr 7.8e-06 143s
+[c seed 2]    ep 360 train 11.785 val 11.759 best 11.757@358 lr 3.1e-05 143s
+[c seed 0]    ep 360 train 11.745 val 11.696 best 11.693@352 lr 3.1e-05 144s
+[c seed 1] val 11.7596 @ep 338 of 369 (grid run of this setting: 11.6932) params 362713
+[b seed 0]    ep  80 train 10.874 val 11.712 best 11.700@74 lr 1.0e-03 149s
+[b seed 2]    ep  80 train 10.878 val 11.770 best 11.745@78 lr 1.0e-03 149s
+[b seed 1]    ep  80 train 11.045 val 11.813 best 11.773@77 lr 2.0e-03 150s
+[c seed 2]    ep 380 train 11.779 val 11.758 best 11.754@372 lr 3.1e-05 150s
+[c seed 0]    ep 380 train 11.700 val 11.697 best 11.693@352 lr 7.8e-06 151s
+[c seed 0] val 11.6932 @ep 352 of 383 (grid run of this setting: 11.6932) params 362713
+[c seed 2]    ep 400 train 11.782 val 11.754 best 11.753@390 lr 7.8e-06 157s
+[c seed 2]    ep 420 train 11.770 val 11.754 best 11.753@390 lr 2.0e-06 164s
+[c seed 2] val 11.7531 @ep 390 of 421 (grid run of this setting: 11.6932) params 362713
+[b seed 0]    ep 100 train 10.694 val 11.726 best 11.700@74 lr 2.5e-04 165s
+[b seed 2]    ep 100 train 10.758 val 11.764 best 11.740@86 lr 5.0e-04 166s
+[b seed 1]    ep 100 train 10.825 val 11.746 best 11.740@88 lr 1.0e-03 166s
+[b seed 0] val 11.7003 @ep 74 of 105 (grid run of this setting: 11.7003) params 107305
+[b seed 2] val 11.7404 @ep 86 of 117 (grid run of this setting: 11.7003) params 107305
+[b seed 1]    ep 120 train 10.657 val 11.758 best 11.736@106 lr 5.0e-04 178s
+[b seed 1] val 11.7356 @ep 106 of 137 (grid run of this setting: 11.7003) params 107305
+test done 1 s {'a': {'mean': 13.733898080029642, 'se': 0.07167089677086225, 'n': 4005}, 'b': {'mean': 12.026059978765572, 'se': 0.06691103656364174, 'n': 4005}, 'c': {'mean': 11.879932834673786, 'se': 0.0598126691698297, 'n': 4005}} {'rule': 'd = score(c) - score(b), paired, novel test compounds with at most three sites, seed 0; pairwise wins if d >= 0.2 and d - 2se > 0; one-after-another wins if d <= -0.2 and d + 2se < 0; otherwise tie', 'd': -0.14612714409178565, 'se': 0.03679949712054213, 'outcome': 'tie'}
+checks (b) done 3 s {'b_swap_interchangeable_sites': {'max_abs_diff_log_p_nats_whole_tables_of_check_types': 7.105427357601002e-15, 'n_types_with_interchangeable_sites': 239, 'n_pairs_of_assignments': 25536, 'max_abs_diff_log_p_nats': 7.105427357601002e-15, 'max_abs_diff_p': 1.1934897514720433e-15}, 'b_score_identity_max_abs_diff_bits': {'val': 5.329070518200751e-15, 'test': 7.105427357601002e-15}, 'orbit_bits_minus_plain_minus_log2_orbit_size_max_abs_bits_test': {'a': 3.552713678800501e-15, 'b': 7.105427357601002e-15, 'c': 5.425254938916783}, 'params': {'a': 268377, 'b': 107305, 'c': 362713}} 0.0
+precision type 1 {'a': (1, 18), 'b': (8, 65), 'c': (7, 73)} 3 s
+precision type 5 {'a': (1, 22), 'b': (9, 73), 'c': (8, 83)} 3 s
+precision type 6 {'a': (1, 24), 'b': (18, 120), 'c': (16, 126)} 4 s
+precision type 8 {'a': (6, 94), 'b': (27, 213), 'c': (25, 212)} 4 s
+precision type 9 {'a': (8, 103), 'b': (31, 238), 'c': (31, 236)} 4 s
+precision type 12 {'a': (9, 107), 'b': (36, 248), 'c': (33, 248)} 4 s
+precision type 14 {'a': (9, 111), 'b': (41, 272), 'c': (39, 278)} 4 s
+precision type 17 {'a': (9, 113), 'b': (41, 279), 'c': (41, 284)} 5 s
+precision type 24 {'a': (13, 137), 'b': (44, 321), 'c': (46, 328)} 5 s
+precision type 26 {'a': (15, 151), 'b': (51, 366), 'c': (55, 370)} 5 s
+precision type 28 {'a': (15, 152), 'b': (53, 373), 'c': (57, 379)} 5 s
+precision type 33 {'a': (15, 152), 'b': (61, 440), 'c': (65, 437)} 5 s
+precision type 34 {'a': (21, 194), 'b': (71, 491), 'c': (74, 486)} 5 s
+precision type 38 {'a': (21, 219), 'b': (78, 535), 'c': (83, 535)} 5 s
+precision type 41 {'a': (21, 226), 'b': (82, 545), 'c': (85, 548)} 6 s
+precision type 59 {'a': (24, 255), 'b': (84, 570), 'c': (86, 579)} 6 s
+precision type 64 {'a': (29, 280), 'b': (91, 602), 'c': (91, 608)} 6 s
+precision type 67 {'a': (29, 287), 'b': (99, 647), 'c': (98, 650)} 6 s
+precision type 71 {'a': (29, 295), 'b': (106, 681), 'c': (107, 682)} 6 s
+precision type 75 {'a': (33, 317), 'b': (113, 728), 'c': (113, 731)} 6 s
+precision type 80 {'a': (40, 357), 'b': (120, 782), 'c': (117, 772)} 6 s
+precision type 85 {'a': (42, 369), 'b': (121, 794), 'c': (119, 784)} 6 s
+precision type 89 {'a': (43, 385), 'b': (128, 823), 'c': (124, 808)} 6 s
+precision type 92 {'a': (46, 402), 'b': (132, 840), 'c': (126, 828)} 7 s
+precision type 107 {'a': (47, 405), 'b': (138, 879), 'c': (135, 859)} 7 s
+precision type 112 {'a': (47, 413), 'b': (148, 922), 'c': (142, 904)} 7 s
+precision type 120 {'a': (47, 416), 'b': (148, 938), 'c': (144, 912)} 7 s
+precision type 121 {'a': (47, 416), 'b': (153, 964), 'c': (147, 944)} 7 s
+precision type 140 {'a': (49, 423), 'b': (155, 983), 'c': (149, 953)} 7 s
+precision type 150 {'a': (51, 437), 'b': (162, 1000), 'c': (153, 969)} 7 s
+precision type 154 {'a': (51, 438), 'b': (167, 1029), 'c': (154, 995)} 8 s
+precision type 171 {'a': (51, 449), 'b': (173, 1051), 'c': (158, 1014)} 8 s
+precision type 174 {'a': (52, 452), 'b': (175, 1065), 'c': (160, 1028)} 8 s
+precision type 197 {'a': (53, 460), 'b': (177, 1094), 'c': (164, 1052)} 8 s
+precision type 201 {'a': (53, 474), 'b': (179, 1130), 'c': (167, 1084)} 8 s
+precision type 215 {'a': (55, 479), 'b': (184, 1146), 'c': (172, 1095)} 8 s
+precision type 240 {'a': (56, 488), 'b': (188, 1173), 'c': (176, 1117)} 8 s
+precision type 261 {'a': (59, 516), 'b': (195, 1202), 'c': (182, 1146)} 8 s
+precision type 282 {'a': (59, 516), 'b': (202, 1224), 'c': (185, 1159)} 9 s
+precision type 311 {'a': (63, 532), 'b': (207, 1244), 'c': (185, 1175)} 9 s
+precision type 378 {'a': (63, 541), 'b': (213, 1269), 'c': (190, 1196)} 9 s
+precision type 44 {'a': (63, 541), 'b': (213, 1269), 'c': (190, 1196)} 9 s
+precision type 18 {'a': (63, 541), 'b': (213, 1269), 'c': (190, 1196)} 9 s
+precision type 61 {'a': (63, 541), 'b': (213, 1269), 'c': (190, 1196)} 9 s
+precision type 10 {'a': (63, 541), 'b': (213, 1269), 'c': (190, 1196)} 9 s
+{
+ "selected": {
+  "a": {
+   "name": "a_s5_01",
+   "cfg": {
+    "width": 128,
+    "depth": 3,
+    "dropout": 0.1,
+    "wd": 0.5,
+    "lr": 0.0003
+   },
+   "val_orbit_bits_grid_run": 13.379349908843416,
+   "n_settings": 36,
+   "n_settings_not_converged": 0
+  },
+  "b": {
+   "name": "b_s5_02",
+   "cfg": {
+    "width": 64,
+    "depth": 3,
+    "dropout": 0.2,
+    "wd": 0.05,
+    "lr": 0.002,
+    "d": 16
+   },
+   "val_orbit_bits_grid_run": 11.700280236858928,
+   "n_settings": 42,
+   "n_settings_not_converged": 0
+  },
+  "c": {
+   "name": "c_s5_04",
+   "cfg": {
+    "width": 128,
+    "depth": 3,
+    "dropout": 0.4,
+    "wd": 0.05,
+    "lr": 0.0005,
+    "variant": "shuffle",
+    "net": "mlp",
+    "dec_depth": 2
+   },
+   "val_orbit_bits_grid_run": 11.693207352989718,
+   "n_settings": 42,
+   "n_settings_not_converged": 0,
+   "best_val_by_variant": {
+    "canon": 11.758373066516134,
+    "canon_mask": 11.872389872306792,
+    "shuffle": 11.693207352989718
+   },
+   "best_val_by_net": {
+    "tf": 11.894856781391931,
+    "mlp": 11.693207352989718
+   }
+  }
+ },
+ "test_primary_over_seeds": {
+  "a": {
+   "values": [
+    13.733898080029642,
+    13.740269947861178,
+    13.717491041458779
+   ],
+   "mean": 13.730553023116533,
+   "sd": 0.011752093368258621
+  },
+  "b": {
+   "values": [
+    12.026059978765572,
+    12.0560840905187,
+    11.983694146679646
+   ],
+   "mean": 12.021946071987974,
+   "sd": 0.036369893648269584
+  },
+  "c": {
+   "values": [
+    11.879932834673786,
+    11.955553592701921,
+    11.919011332957849
+   ],
+   "mean": 11.918165920111186,
+   "sd": 0.03781746690814207
+  }
+ },
+ "paired_differences_primary": {
+  "seed0": {
+   "c_minus_b": {
+    "mean": -0.14612714409178565,
+    "se": 0.03679949712054213,
+    "n": 4005
+   },
+   "a_minus_b": {
+    "mean": 1.7078381012640713,
+    "se": 0.04553689220545959,
+    "n": 4005
+   },
+   "a_minus_c": {
+    "mean": 1.8539652453558568,
+    "se": 0.03964510653355443,
+    "n": 4005
+   }
+  },
+  "seed1": {
+   "c_minus_b": {
+    "mean": -0.10053049781677936,
+    "se": 0.03655165358055007,
+    "n": 4005
+   },
+   "a_minus_b": {
+    "mean": 1.684185857342478,
+    "se": 0.045388459962923795,
+    "n": 4005
+   },
+   "a_minus_c": {
+    "mean": 1.784716355159257,
+    "se": 0.03885650346137102,
+    "n": 4005
+   }
+  },
+  "seed2": {
+   "c_minus_b": {
+    "mean": -0.06468281372179607,
+    "se": 0.03608719242051674,
+    "n": 4005
+   },
+   "a_minus_b": {
+    "mean": 1.733796894779136,
+    "se": 0.045371063248670844,
+    "n": 4005
+   },
+   "a_minus_c": {
+    "mean": 1.798479708500932,
+    "se": 0.03819934665654115,
+    "n": 4005
+   }
+  },
+  "mean_of_seeds_per_compound": {
+   "c_minus_b": {
+    "mean": -0.10378015187678706,
+    "se": 0.029015784050259848,
+    "n": 4005
+   },
+   "a_minus_b": {
+    "mean": 1.7086069511285618,
+    "se": 0.04043480446533368,
+    "n": 4005
+   }
+  }
+ },
+ "decision": {
+  "rule": "d = score(c) - score(b), paired, novel test compounds with at most three sites, seed 0; pairwise wins if d >= 0.2 and d - 2se > 0; one-after-another wins if d <= -0.2 and d + 2se < 0; otherwise tie",
+  "d": -0.14612714409178565,
+  "se": 0.03679949712054213,
+  "outcome": "tie"
+ }
+}
+precision {'a': (0.15365853658536585, 0.13195121951219513), 'b': (0.5195121951219512, 0.3095121951219512), 'c': (0.4634146341463415, 0.2917073170731707)} chance 0.003970412901564436
+sums {'a': 1.3322676295501878e-15, 'b': 2.220446049250313e-15, 'c': 6.661338147750939e-16}
+wrote /scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/results/t1/A_results.json 9 s

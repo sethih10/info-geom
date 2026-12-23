@@ -1,0 +1,7 @@
+[09:26:53] stage pointgroup | torch 2.13.0+cu130 | cuda False
+[09:27:08] point groups 2000/10000  5s
+[09:27:14] point groups 4000/10000  11s
+[09:27:21] point groups 6000/10000  18s
+[09:27:29] point groups 8000/10000  27s
+[09:27:36] point groups 10000/10000  34s
+[09:27:36] point groups: {'C1': 8490, 'Cs': 1431, 'C2v': 42, 'C2': 22, 'C3v': 9, 'D*h': 1, 'D3h': 1, 'C2h': 1, 'Ci': 1, 'D3d': 1, 'C3h': 1} share not C1 0.1510

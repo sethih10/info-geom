@@ -1,0 +1,59 @@
+job 4211310 on rg1101 at Mon Dec 21 09:36:11 AM EET 2026
+NVIDIA GH200 120GB, 97871 MiB
+[09:36:15] stage gnn | torch 2.13.0+cu130 | cuda True
+Downloading https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/molnet_publish/qm9.zip
+Extracting /scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/data/qm9/raw/qm9.zip
+Downloading https://ndownloader.figshare.com/files/3195404
+[09:36:27] gnn cfg B {'hidden': 256, 'layers': 6, 'nrbf': 64, 'cutoff': 5.0, 'batch': 128, 'lr': 0.0003} epochs 50 budget 630.0
+[09:36:37] gnn-B ep 1/50 loss 0.16381 | val bits/mol 0.0488 (heavy 0.0453) acc heavy 0.99921 mol-all-correct 0.9938 | best 0.0488@1 | 10s
+[09:36:46] gnn-B ep 2/50 loss 0.00199 | val bits/mol 0.0533 (heavy 0.0510) acc heavy 0.99866 mol-all-correct 0.9886 | best 0.0488@1 | 19s
+[09:36:56] gnn-B ep 3/50 loss 0.00051 | val bits/mol 0.0088 (heavy 0.0065) acc heavy 0.99989 mol-all-correct 0.9992 | best 0.0088@3 | 29s
+[09:37:05] gnn-B ep 4/50 loss 0.00025 | val bits/mol 0.0073 (heavy 0.0048) acc heavy 0.99990 mol-all-correct 0.9991 | best 0.0073@4 | 38s
+[09:37:15] gnn-B ep 5/50 loss 0.00051 | val bits/mol 0.0077 (heavy 0.0051) acc heavy 0.99986 mol-all-correct 0.9989 | best 0.0073@4 | 48s
+[09:37:24] gnn-B ep 6/50 loss 0.00017 | val bits/mol 0.0092 (heavy 0.0068) acc heavy 0.99990 mol-all-correct 0.9991 | best 0.0073@4 | 58s
+[09:37:34] gnn-B ep 7/50 loss 0.00035 | val bits/mol 0.0119 (heavy 0.0086) acc heavy 0.99977 mol-all-correct 0.9980 | best 0.0073@4 | 67s
+[09:37:43] gnn-B ep 8/50 loss 0.00039 | val bits/mol 0.0073 (heavy 0.0050) acc heavy 0.99990 mol-all-correct 0.9991 | best 0.0073@4 | 77s
+[09:37:53] gnn-B ep 9/50 loss 0.00008 | val bits/mol 0.0057 (heavy 0.0026) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0057@9 | 86s
+[09:38:02] gnn-B ep 10/50 loss 0.00009 | val bits/mol 0.0100 (heavy 0.0069) acc heavy 0.99986 mol-all-correct 0.9988 | best 0.0057@9 | 96s
+[09:38:12] gnn-B ep 11/50 loss 0.00011 | val bits/mol 0.0051 (heavy 0.0016) acc heavy 0.99998 mol-all-correct 0.9999 | best 0.0051@11 | 105s
+[09:38:21] gnn-B ep 12/50 loss 0.00006 | val bits/mol 0.0127 (heavy 0.0097) acc heavy 0.99979 mol-all-correct 0.9982 | best 0.0051@11 | 115s
+[09:38:31] gnn-B ep 13/50 loss 0.00006 | val bits/mol 0.0183 (heavy 0.0162) acc heavy 0.99968 mol-all-correct 0.9972 | best 0.0051@11 | 124s
+[09:38:40] gnn-B ep 14/50 loss 0.00001 | val bits/mol 0.0074 (heavy 0.0052) acc heavy 0.99991 mol-all-correct 0.9992 | best 0.0051@11 | 134s
+[09:38:50] gnn-B ep 15/50 loss 0.00001 | val bits/mol 0.0036 (heavy 0.0019) acc heavy 0.99998 mol-all-correct 0.9999 | best 0.0036@15 | 143s
+[09:38:59] gnn-B ep 16/50 loss 0.00049 | val bits/mol 0.0050 (heavy 0.0008) acc heavy 0.99998 mol-all-correct 0.9999 | best 0.0036@15 | 153s
+[09:39:09] gnn-B ep 17/50 loss 0.00005 | val bits/mol 0.0045 (heavy 0.0033) acc heavy 0.99992 mol-all-correct 0.9993 | best 0.0036@15 | 162s
+[09:39:18] gnn-B ep 18/50 loss 0.00001 | val bits/mol 0.0021 (heavy 0.0013) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 172s
+[09:39:28] gnn-B ep 19/50 loss 0.00008 | val bits/mol 0.0031 (heavy 0.0014) acc heavy 0.99998 mol-all-correct 0.9998 | best 0.0021@18 | 181s
+[09:39:38] gnn-B ep 20/50 loss 0.00000 | val bits/mol 0.0040 (heavy 0.0019) acc heavy 0.99995 mol-all-correct 0.9996 | best 0.0021@18 | 191s
+[09:39:47] gnn-B ep 21/50 loss 0.00000 | val bits/mol 0.0037 (heavy 0.0015) acc heavy 0.99995 mol-all-correct 0.9996 | best 0.0021@18 | 200s
+[09:39:57] gnn-B ep 22/50 loss 0.00000 | val bits/mol 0.0038 (heavy 0.0015) acc heavy 0.99995 mol-all-correct 0.9996 | best 0.0021@18 | 210s
+[09:40:06] gnn-B ep 23/50 loss 0.00000 | val bits/mol 0.0039 (heavy 0.0016) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 219s
+[09:40:16] gnn-B ep 24/50 loss 0.00000 | val bits/mol 0.0039 (heavy 0.0016) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 229s
+[09:40:25] gnn-B ep 25/50 loss 0.00000 | val bits/mol 0.0042 (heavy 0.0019) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 238s
+[09:40:35] gnn-B ep 26/50 loss 0.00000 | val bits/mol 0.0042 (heavy 0.0018) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 248s
+[09:40:44] gnn-B ep 27/50 loss 0.00000 | val bits/mol 0.0044 (heavy 0.0020) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 257s
+[09:40:54] gnn-B ep 28/50 loss 0.00000 | val bits/mol 0.0043 (heavy 0.0019) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 267s
+[09:41:03] gnn-B ep 29/50 loss 0.00000 | val bits/mol 0.0047 (heavy 0.0022) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 276s
+[09:41:13] gnn-B ep 30/50 loss 0.00000 | val bits/mol 0.0047 (heavy 0.0021) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 286s
+[09:41:22] gnn-B ep 31/50 loss 0.00000 | val bits/mol 0.0047 (heavy 0.0021) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 295s
+[09:41:32] gnn-B ep 32/50 loss 0.00000 | val bits/mol 0.0047 (heavy 0.0021) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 305s
+[09:41:41] gnn-B ep 33/50 loss 0.00000 | val bits/mol 0.0047 (heavy 0.0020) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 314s
+[09:41:51] gnn-B ep 34/50 loss 0.00000 | val bits/mol 0.0049 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 324s
+[09:42:00] gnn-B ep 35/50 loss 0.00000 | val bits/mol 0.0048 (heavy 0.0022) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 333s
+[09:42:10] gnn-B ep 36/50 loss 0.00000 | val bits/mol 0.0049 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 343s
+[09:42:19] gnn-B ep 37/50 loss 0.00000 | val bits/mol 0.0049 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 352s
+[09:42:29] gnn-B ep 38/50 loss 0.00000 | val bits/mol 0.0049 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 362s
+[09:42:38] gnn-B ep 39/50 loss 0.00000 | val bits/mol 0.0048 (heavy 0.0022) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 371s
+[09:42:48] gnn-B ep 40/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 381s
+[09:42:57] gnn-B ep 41/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 391s
+[09:43:07] gnn-B ep 42/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 400s
+[09:43:16] gnn-B ep 43/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 410s
+[09:43:26] gnn-B ep 44/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 419s
+[09:43:35] gnn-B ep 45/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 429s
+[09:43:45] gnn-B ep 46/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 438s
+[09:43:54] gnn-B ep 47/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 448s
+[09:44:04] gnn-B ep 48/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 457s
+[09:44:13] gnn-B ep 49/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 467s
+[09:44:23] gnn-B ep 50/50 loss 0.00000 | val bits/mol 0.0050 (heavy 0.0023) acc heavy 0.99996 mol-all-correct 0.9996 | best 0.0021@18 | 476s
+[09:44:23] gnn cfg B done: best val bits/mol 0.0021 at epoch 18
+finished at Mon Dec 21 09:44:24 AM EET 2026

@@ -1,0 +1,114 @@
+{
+ "what": "T1-A, extra check of the exact normalisation of the pairwise model (b), added because the evaluation script reported a",
+ "four_site_model_one_type": {
+  "type": 56,
+  "group": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "n_states": 62742241,
+  "logZ_elimination": 29.18590884180791,
+  "logZ_direct_sum": 29.18590884180791,
+  "ulp": 3.552713678800501e-15,
+  "elimination_minus_direct_sum_in_ulps": 0.0,
+  "change_after_raising_one_pair_entry_by_0p001": {
+   "elimination": 1.570964633756944e-05,
+   "direct_sum": 1.570964633756944e-05,
+   "difference": 0.0
+  },
+  "negative_control_last_one_body_table_zeroed_in_elimination_only": 0.04173982144147459
+ },
+ "device": "cpu (the evaluation job ran on the GPU; the tables come from a float32 network, so log Z differs between devices in about the eighth digit)",
+ "types": [
+  {
+   "type": 1,
+   "sg": 225,
+   "group": [
+    0,
+    1,
+    2
+   ],
+   "n_states": 704969,
+   "logZ_elimination": 19.11473817120143,
+   "logZ_enumeration": 19.11473817120143,
+   "logZ_exactly_rounded_sum": 19.11473817120143,
+   "ulp": 3.552713678800501e-15,
+   "elimination_minus_enumeration_in_ulps": 0.0,
+   "elimination_minus_exact_sum_in_ulps": 0.0,
+   "change_after_raising_one_pair_entry_by_0p001": {
+    "elimination": 4.610079717082272e-06,
+    "enumeration": 4.610079717082272e-06,
+    "difference": 0.0
+   },
+   "negative_control_last_one_body_table_zeroed_in_elimination_only": -0.5372919677855847
+  },
+  {
+   "type": 6,
+   "sg": 164,
+   "group": [
+    0,
+    1,
+    1
+   ],
+   "n_states": 704969,
+   "logZ_elimination": 19.549096618849198,
+   "logZ_enumeration": 19.549096618849198,
+   "logZ_exactly_rounded_sum": 19.549096618849198,
+   "ulp": 3.552713678800501e-15,
+   "elimination_minus_enumeration_in_ulps": 0.0,
+   "elimination_minus_exact_sum_in_ulps": 0.0,
+   "change_after_raising_one_pair_entry_by_0p001": {
+    "elimination": 1.7679629440436884e-05,
+    "enumeration": 1.7679629440436884e-05,
+    "difference": 0.0
+   },
+   "negative_control_last_one_body_table_zeroed_in_elimination_only": -0.3632186711343621
+  },
+  {
+   "type": 10,
+   "sg": 148,
+   "group": [
+    0,
+    0,
+    1
+   ],
+   "n_states": 704969,
+   "logZ_elimination": 19.93557770622549,
+   "logZ_enumeration": 19.93557770622549,
+   "logZ_exactly_rounded_sum": 19.93557770622549,
+   "ulp": 3.552713678800501e-15,
+   "elimination_minus_enumeration_in_ulps": 0.0,
+   "elimination_minus_exact_sum_in_ulps": 0.0,
+   "change_after_raising_one_pair_entry_by_0p001": {
+    "elimination": 7.245674975564498e-06,
+    "enumeration": 7.245674972011784e-06,
+    "difference": 3.552713678800501e-15
+   },
+   "negative_control_last_one_body_table_zeroed_in_elimination_only": -4.393136014988585
+  },
+  {
+   "type": 12,
+   "sg": 63,
+   "group": [
+    0,
+    0,
+    0
+   ],
+   "n_states": 704969,
+   "logZ_elimination": 20.335580492360418,
+   "logZ_enumeration": 20.335580492360418,
+   "logZ_exactly_rounded_sum": 20.335580492360418,
+   "ulp": 3.552713678800501e-15,
+   "elimination_minus_enumeration_in_ulps": 0.0,
+   "elimination_minus_exact_sum_in_ulps": 0.0,
+   "change_after_raising_one_pair_entry_by_0p001": {
+    "elimination": 2.6389316918340455e-05,
+    "enumeration": 2.6389316918340455e-05,
+    "difference": 0.0
+   },
+   "negative_control_last_one_body_table_zeroed_in_elimination_only": -0.43413415437931135
+  }
+ ]
+}

@@ -1,0 +1,731 @@
+{
+ "description": "sorted distances to the 16 nearest atoms (clipped/padded at 10 A), standardised; MLP with 3 hidden layers",
+ "grid": [
+  {
+   "cfg": {
+    "counts": false,
+    "width": 256
+   },
+   "best_epoch": 23,
+   "val_bits_per_mol_all": 0.07532224625701023,
+   "val_bits_per_mol_heavy": 0.06238587347973685,
+   "val_acc_heavy_atoms": 0.9988647103309631,
+   "val_bits_per_mol_all_by_epoch": [
+    0.7454139461699484,
+    0.447325287150604,
+    0.2948664580176463,
+    0.2369374488937083,
+    0.34400115764026873,
+    0.24532821221607862,
+    0.3140274575107764,
+    0.24926630676181044,
+    0.21748147446190993,
+    0.24219720689528285,
+    0.18664829242139927,
+    0.1335282144722866,
+    0.19147755740250572,
+    0.11864075767350252,
+    0.12536085153551982,
+    0.10073262551051927,
+    0.0855562612758351,
+    0.11542270073866549,
+    0.08093388714352394,
+    0.09995898924280404,
+    0.09772119035348842,
+    0.08454165890624472,
+    0.07532224625701023,
+    0.08031114257281052,
+    0.07620429809173698,
+    0.07714606542655013,
+    0.07639548400038397,
+    0.07628284198938882,
+    0.07597049151503907,
+    0.0761530190016343
+   ]
+  },
+  {
+   "cfg": {
+    "counts": false,
+    "width": 512
+   },
+   "best_epoch": 17,
+   "val_bits_per_mol_all": 0.07835233975268135,
+   "val_bits_per_mol_heavy": 0.06884611991591919,
+   "val_acc_heavy_atoms": 0.9988887310028076,
+   "val_bits_per_mol_all_by_epoch": [
+    0.6100632881302938,
+    0.30946549570028464,
+    0.22614845018489907,
+    0.26864038643531335,
+    0.2036256577798608,
+    0.1797310063285073,
+    0.16891744006761555,
+    0.1393892080387635,
+    0.10462560021373392,
+    0.13021184428159754,
+    0.11922721431260468,
+    0.12088434682681994,
+    0.1153377274104152,
+    0.135602623844018,
+    0.10823730299739037,
+    0.08955114964972552,
+    0.07835233975268135,
+    0.09697358724870411,
+    0.0961671925242852,
+    0.0931925533553835,
+    0.0952227927740058,
+    0.10045993917397714,
+    0.09418238995781147,
+    0.09617234195485055,
+    0.09635883002528177,
+    0.10088273853347997,
+    0.09597302754360235,
+    0.09674742033116425,
+    0.09777599710666565,
+    0.09759729453898208
+   ]
+  },
+  {
+   "cfg": {
+    "counts": true,
+    "width": 256
+   },
+   "best_epoch": 11,
+   "val_bits_per_mol_all": 0.15648075174482526,
+   "val_bits_per_mol_heavy": 0.15410725568415173,
+   "val_acc_heavy_atoms": 0.9966581463813782,
+   "val_bits_per_mol_all_by_epoch": [
+    0.4987225087207783,
+    0.36233073222198064,
+    0.20065550573158095,
+    0.24573965566826003,
+    0.19975543196125697,
+    0.18570633420046248,
+    0.31194867258642245,
+    0.16929097009964367,
+    0.19182137832309046,
+    0.17266311589837427,
+    0.15648075174482526,
+    0.16805843056735578,
+    0.17839825876059617,
+    0.22073925218138893,
+    0.20393239582367503,
+    0.22960826333410944,
+    0.23735283788122322,
+    0.22879866244352243,
+    0.21843644367902226,
+    0.2212011828051513,
+    0.2308309599543484,
+    0.21947740133634297,
+    0.20336108444126308,
+    0.20360348039071502,
+    0.18861890985286392,
+    0.18960131944627864,
+    0.19151157462010135,
+    0.18950841146754932,
+    0.18931089049763855,
+    0.19015104850336656
+   ]
+  },
+  {
+   "cfg": {
+    "counts": true,
+    "width": 512
+   },
+   "best_epoch": 21,
+   "val_bits_per_mol_all": 0.09241382584005024,
+   "val_bits_per_mol_heavy": 0.0822765431565581,
+   "val_acc_heavy_atoms": 0.9987767934799194,
+   "val_bits_per_mol_all_by_epoch": [
+    0.3043505699613961,
+    0.273268323336802,
+    0.2603476685844841,
+    0.23480588955573795,
+    0.23643934418666662,
+    0.20751236566469985,
+    0.23890932280572924,
+    0.1590405444258282,
+    0.1402758121368512,
+    0.19892254332732748,
+    0.13761616777817043,
+    0.11740843442112772,
+    0.11853309514534305,
+    0.14203368787834764,
+    0.12334062571084246,
+    0.10697887187727778,
+    0.0994139517577679,
+    0.10887335227149945,
+    0.10163662192073462,
+    0.09758736115062261,
+    0.09241382584005024,
+    0.11087601180089572,
+    0.09534034154269991,
+    0.10327149710310754,
+    0.09900389801055293,
+    0.10502736106016936,
+    0.10031027026000529,
+    0.09935721313042488,
+    0.09971914614951365,
+    0.10007711528363894
+   ]
+  }
+ ],
+ "selected": {
+  "cfg": {
+   "counts": false,
+   "width": 256
+  },
+  "epoch": 23,
+  "temperature": 1.3498588075760032,
+  "epochs": 30,
+  "batch": 4096,
+  "lr": 0.001,
+  "optimiser": "AdamW, one-cycle"
+ },
+ "val_selected_temperature_scaled": {
+  "n_molecules": 14266,
+  "n_atoms": 255574,
+  "n_heavy_atoms": 125081,
+  "acc_all_atoms": 0.9994091987609863,
+  "acc_heavy_atoms": 0.9988647103309631,
+  "bits_per_mol_all": 0.06888634323830005,
+  "bits_per_mol_all_se": 0.012443175845876946,
+  "bits_per_mol_heavy": 0.059270173648872576,
+  "bits_per_mol_heavy_se": 0.008921017435383715,
+  "bits_per_mol_all_median": 0.0003633207400863124,
+  "bits_per_mol_all_max": 110.86871076573296,
+  "bits_per_atom_all": 0.003845197761265186,
+  "bits_per_heavy_atom": 0.006760005894378971,
+  "share_mol_all_atoms_correct": 0.9901163605775971,
+  "share_mol_all_heavy_correct": 0.9901864573110893,
+  "confusion_HCNOF_true_rows_pred_cols": [
+   [
+    130484,
+    0,
+    9,
+    0,
+    0
+   ],
+   [
+    0,
+    89775,
+    25,
+    0,
+    0
+   ],
+   [
+    0,
+    110,
+    14369,
+    2,
+    0
+   ],
+   [
+    0,
+    1,
+    4,
+    20367,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    428
+   ]
+  ],
+  "confusion_CNOF_true_rows_pred_cols": [
+   [
+    89775,
+    25,
+    0,
+    0
+   ],
+   [
+    110,
+    14369,
+    2,
+    0
+   ],
+   [
+    1,
+    4,
+    20367,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    428
+   ]
+  ],
+  "heavy_atoms_predicted_as_H": 0,
+  "H_atoms_predicted_as_heavy": 9
+ },
+ "test": {
+  "n_molecules": 11418,
+  "n_atoms": 206638,
+  "n_heavy_atoms": 98899,
+  "acc_all_atoms": 0.9993031024932861,
+  "acc_heavy_atoms": 0.9985540509223938,
+  "bits_per_mol_all": 0.06433232675193644,
+  "bits_per_mol_all_se": 0.006699054445796655,
+  "bits_per_mol_heavy": 0.06343379490599034,
+  "bits_per_mol_heavy_se": 0.006456527667302055,
+  "bits_per_mol_all_median": 0.00019768262246673877,
+  "bits_per_mol_all_max": 29.111980414725533,
+  "bits_per_atom_all": 0.0035547503695042065,
+  "bits_per_heavy_atom": 0.007323502464500122,
+  "share_mol_all_atoms_correct": 0.9880889823086355,
+  "share_mol_all_heavy_correct": 0.9880889823086355,
+  "confusion_HCNOF_true_rows_pred_cols": [
+   [
+    107738,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    73712,
+    37,
+    0,
+    0
+   ],
+   [
+    0,
+    97,
+    9282,
+    5,
+    0
+   ],
+   [
+    0,
+    0,
+    4,
+    15511,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    251
+   ]
+  ],
+  "confusion_CNOF_true_rows_pred_cols": [
+   [
+    73712,
+    37,
+    0,
+    0
+   ],
+   [
+    97,
+    9282,
+    5,
+    0
+   ],
+   [
+    0,
+    4,
+    15511,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    251
+   ]
+  ],
+  "heavy_atoms_predicted_as_H": 0,
+  "H_atoms_predicted_as_heavy": 1
+ },
+ "test_without_temperature": {
+  "n_molecules": 11418,
+  "n_atoms": 206638,
+  "n_heavy_atoms": 98899,
+  "acc_all_atoms": 0.9993031024932861,
+  "acc_heavy_atoms": 0.9985540509223938,
+  "bits_per_mol_all": 0.07284975601922297,
+  "bits_per_mol_all_se": 0.008866739146136948,
+  "bits_per_mol_heavy": 0.07165732136368369,
+  "bits_per_mol_heavy_se": 0.008533458592774958,
+  "bits_per_mol_all_median": 6.677529864773235e-06,
+  "bits_per_mol_all_max": 39.284060251588244,
+  "bits_per_atom_all": 0.004025389880987466,
+  "bits_per_heavy_atom": 0.008272917778041644,
+  "share_mol_all_atoms_correct": 0.9880889823086355,
+  "share_mol_all_heavy_correct": 0.9880889823086355,
+  "confusion_HCNOF_true_rows_pred_cols": [
+   [
+    107738,
+    0,
+    1,
+    0,
+    0
+   ],
+   [
+    0,
+    73712,
+    37,
+    0,
+    0
+   ],
+   [
+    0,
+    97,
+    9282,
+    5,
+    0
+   ],
+   [
+    0,
+    0,
+    4,
+    15511,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    251
+   ]
+  ],
+  "confusion_CNOF_true_rows_pred_cols": [
+   [
+    73712,
+    37,
+    0,
+    0
+   ],
+   [
+    97,
+    9282,
+    5,
+    0
+   ],
+   [
+    0,
+    4,
+    15511,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    251
+   ]
+  ],
+  "heavy_atoms_predicted_as_H": 0,
+  "H_atoms_predicted_as_heavy": 1
+ },
+ "confused": {
+  "n_misclassified_heavy_atoms": 143,
+  "n_molecules_with_a_misclassified_heavy_atom": 136,
+  "most_common_confused_environments": [
+   {
+    "environment": "true N -> predicted C | bonded to C,C,C",
+    "count": 55
+   },
+   {
+    "environment": "true N -> predicted C | bonded to C,C,N",
+    "count": 29
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,C,N",
+    "count": 18
+   },
+   {
+    "environment": "true N -> predicted C | bonded to C,N",
+    "count": 11
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,C",
+    "count": 9
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,N,N",
+    "count": 5
+   },
+   {
+    "environment": "true N -> predicted O | bonded to C,N",
+    "count": 3
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,N",
+    "count": 2
+   },
+   {
+    "environment": "true O -> predicted N | bonded to C,H",
+    "count": 2
+   },
+   {
+    "environment": "true N -> predicted C | bonded to N,O",
+    "count": 2
+   },
+   {
+    "environment": "true O -> predicted N | bonded to C,C",
+    "count": 2
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,C,C",
+    "count": 2
+   },
+   {
+    "environment": "true C -> predicted N | bonded to C,O,O",
+    "count": 1
+   },
+   {
+    "environment": "true N -> predicted O | bonded to C,C",
+    "count": 1
+   },
+   {
+    "environment": "true N -> predicted O | bonded to C,C,C",
+    "count": 1
+   }
+  ],
+  "random_examples": [
+   {
+    "molecule": "gdb_24",
+    "dataset_index": 23,
+    "atom": 0,
+    "true": "C",
+    "predicted": "N",
+    "p_true": 3.7358042923827083e-06,
+    "p_predicted": 0.9999962640126921,
+    "bonded_neighbours": [
+     "C",
+     "C"
+    ],
+    "bond_lengths_angstrom": [
+     1.367,
+     1.204
+    ],
+    "molecule_elements": "C3H1N1"
+   },
+   {
+    "molecule": "gdb_27",
+    "dataset_index": 26,
+    "atom": 2,
+    "true": "C",
+    "predicted": "N",
+    "p_true": 2.0267154858848703e-05,
+    "p_predicted": 0.9999796497550455,
+    "bonded_neighbours": [
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.47,
+     1.157
+    ],
+    "molecule_elements": "C2H1N1O1"
+   },
+   {
+    "molecule": "gdb_490",
+    "dataset_index": 480,
+    "atom": 2,
+    "true": "C",
+    "predicted": "N",
+    "p_true": 0.28689709149760473,
+    "p_predicted": 0.7131025776624017,
+    "bonded_neighbours": [
+     "C",
+     "C"
+    ],
+    "bond_lengths_angstrom": [
+     1.44,
+     1.214
+    ],
+    "molecule_elements": "C5H2O1"
+   },
+   {
+    "molecule": "gdb_21429",
+    "dataset_index": 21039,
+    "atom": 6,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.46902883917514926,
+    "p_predicted": 0.5309626205060053,
+    "bonded_neighbours": [
+     "N",
+     "O"
+    ],
+    "bond_lengths_angstrom": [
+     1.504,
+     1.21
+    ],
+    "molecule_elements": "C2H1N3O3"
+   },
+   {
+    "molecule": "gdb_21826",
+    "dataset_index": 21385,
+    "atom": 3,
+    "true": "C",
+    "predicted": "N",
+    "p_true": 0.3601370090583757,
+    "p_predicted": 0.6398603750558816,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.396,
+     1.364,
+     1.423
+    ],
+    "molecule_elements": "C4H4N2O2"
+   },
+   {
+    "molecule": "gdb_24001",
+    "dataset_index": 23484,
+    "atom": 8,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.4779239932428388,
+    "p_predicted": 0.5220739996543913,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "C"
+    ],
+    "bond_lengths_angstrom": [
+     1.385,
+     1.343,
+     1.478
+    ],
+    "molecule_elements": "C7H6N2"
+   },
+   {
+    "molecule": "gdb_28831",
+    "dataset_index": 28043,
+    "atom": 1,
+    "true": "C",
+    "predicted": "N",
+    "p_true": 0.24812793788277032,
+    "p_predicted": 0.7518705241350293,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.38,
+     1.37,
+     1.461
+    ],
+    "molecule_elements": "C6H6N2O1"
+   },
+   {
+    "molecule": "gdb_31763",
+    "dataset_index": 30798,
+    "atom": 4,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.07857129133584238,
+    "p_predicted": 0.9214267958742727,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "C"
+    ],
+    "bond_lengths_angstrom": [
+     1.391,
+     1.483,
+     1.349
+    ],
+    "molecule_elements": "C6H9N3"
+   },
+   {
+    "molecule": "gdb_50357",
+    "dataset_index": 49192,
+    "atom": 2,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.22708447357955025,
+    "p_predicted": 0.7729089164547808,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "C"
+    ],
+    "bond_lengths_angstrom": [
+     1.361,
+     1.489,
+     1.418
+    ],
+    "molecule_elements": "C7H9N1O1"
+   },
+   {
+    "molecule": "gdb_123669",
+    "dataset_index": 121425,
+    "atom": 6,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.0001097943506949607,
+    "p_predicted": 0.999860828080186,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.559,
+     1.386,
+     1.403
+    ],
+    "molecule_elements": "C6H7N3"
+   },
+   {
+    "molecule": "gdb_123713",
+    "dataset_index": 121466,
+    "atom": 6,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.00047529009418210077,
+    "p_predicted": 0.9992836465652427,
+    "bonded_neighbours": [
+     "C",
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.56,
+     1.39,
+     1.404
+    ],
+    "molecule_elements": "C6H6N2O1"
+   },
+   {
+    "molecule": "gdb_129055",
+    "dataset_index": 126524,
+    "atom": 8,
+    "true": "N",
+    "predicted": "C",
+    "p_true": 0.47394996978660825,
+    "p_predicted": 0.5260488796819593,
+    "bonded_neighbours": [
+     "C",
+     "N"
+    ],
+    "bond_lengths_angstrom": [
+     1.439,
+     1.216
+    ],
+    "molecule_elements": "C3H2N4O2"
+   }
+  ]
+ },
+ "device": "cuda",
+ "seconds": 71.65667176246643
+}

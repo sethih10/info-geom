@@ -1,0 +1,104 @@
+NVIDIA GH200 120GB, 97871 MiB
+[four a]    ep   0 train 20.198 val 18.938 best 18.938@0 lr 3.0e-04 1s
+[four c]    ep   0 train 20.105 val 18.684 best 18.684@0 lr 5.0e-04 1s
+[four b]    ep   0 train 19.927 val 18.237 best 18.237@0 lr 2.0e-03 2s
+[four a]    ep  20 train 15.854 val 15.292 best 15.292@20 lr 3.0e-04 10s
+[four c]    ep  20 train 15.177 val 14.059 best 14.059@20 lr 5.0e-04 11s
+[four a]    ep  40 train 15.127 val 14.762 best 14.762@40 lr 3.0e-04 19s
+[four c]    ep  40 train 14.439 val 13.403 best 13.399@39 lr 5.0e-04 21s
+[four a]    ep  60 train 14.750 val 14.561 best 14.561@60 lr 3.0e-04 27s
+[four c]    ep  60 train 14.079 val 13.117 best 13.098@59 lr 5.0e-04 31s
+[four a]    ep  80 train 14.469 val 14.432 best 14.425@79 lr 3.0e-04 36s
+[four b]    ep  20 train 13.145 val 12.776 best 12.776@20 lr 2.0e-03 38s
+[four c]    ep  80 train 13.841 val 12.909 best 12.909@80 lr 5.0e-04 41s
+[four a]    ep 100 train 14.275 val 14.355 best 14.355@100 lr 3.0e-04 45s
+[four c]    ep 100 train 13.684 val 12.787 best 12.787@100 lr 5.0e-04 51s
+[four a]    ep 120 train 14.074 val 14.337 best 14.336@116 lr 1.5e-04 54s
+[four c]    ep 120 train 13.568 val 12.702 best 12.702@120 lr 5.0e-04 61s
+[four a]    ep 140 train 13.983 val 14.328 best 14.322@130 lr 3.7e-05 63s
+[four c]    ep 140 train 13.442 val 12.606 best 12.606@140 lr 5.0e-04 71s
+[four a]    ep 160 train 13.932 val 14.327 best 14.322@130 lr 9.4e-06 72s
+[four a] val 14.3217 @ep 130 of 161 hit_deadline False params 268377
+[four b]    ep  40 train 12.565 val 12.426 best 12.426@40 lr 2.0e-03 74s
+[four c]    ep 160 train 13.360 val 12.553 best 12.548@157 lr 5.0e-04 82s
+[four c]    ep 180 train 13.314 val 12.504 best 12.504@180 lr 5.0e-04 92s
+[four b]    ep  60 train 12.285 val 12.336 best 12.296@58 lr 2.0e-03 101s
+[four c]    ep 200 train 13.240 val 12.465 best 12.441@194 lr 5.0e-04 103s
+[four c]    ep 220 train 13.095 val 12.402 best 12.400@219 lr 2.5e-04 113s
+[four c]    ep 240 train 13.061 val 12.403 best 12.393@234 lr 2.5e-04 124s
+[four b]    ep  80 train 12.151 val 12.268 best 12.259@78 lr 2.0e-03 129s
+[four c]    ep 260 train 13.043 val 12.369 best 12.369@259 lr 2.5e-04 134s
+[four c]    ep 280 train 13.039 val 12.363 best 12.355@272 lr 2.5e-04 145s
+[four c]    ep 300 train 12.948 val 12.341 best 12.341@300 lr 1.3e-04 155s
+[four b]    ep 100 train 12.013 val 12.220 best 12.218@98 lr 2.0e-03 156s
+[four c]    ep 320 train 12.929 val 12.331 best 12.327@315 lr 1.3e-04 166s
+[four c]    ep 340 train 12.941 val 12.321 best 12.319@325 lr 6.3e-05 176s
+[four b]    ep 120 train 11.942 val 12.223 best 12.189@110 lr 1.0e-03 183s
+[four c]    ep 360 train 12.923 val 12.317 best 12.313@354 lr 6.3e-05 187s
+[four c]    ep 380 train 12.898 val 12.311 best 12.308@378 lr 3.1e-05 197s
+[four c]    ep 400 train 12.899 val 12.306 best 12.306@392 lr 1.6e-05 208s
+[four b]    ep 140 train 11.626 val 12.159 best 12.143@138 lr 5.0e-04 211s
+[four c]    ep 420 train 12.894 val 12.305 best 12.304@415 lr 7.8e-06 218s
+[four c]    ep 440 train 12.896 val 12.304 best 12.304@432 lr 3.9e-06 229s
+[four b]    ep 160 train 11.546 val 12.142 best 12.135@152 lr 2.5e-04 238s
+[four c]    ep 460 train 12.873 val 12.304 best 12.304@432 lr 9.8e-07 239s
+[four c] val 12.3036 @ep 432 of 463 hit_deadline False params 395737
+[four b]    ep 180 train 11.512 val 12.150 best 12.135@152 lr 6.3e-05 262s
+[four b] val 12.1355 @ep 152 of 183 hit_deadline False params 107305
+test {"a": {"novel_4sites": {"mean": 16.52745853644424, "se": 0.14447516207119523, "n": 1918}, "all_test_4sites": {"mean": 16.50895142627731, "se": 0.1437951017806196, "n": 1933}, "novel_le3": {"mean": 13.743200394308237, "se": 0.06922837968656347, "n": 4005}, "novel_le4": {"mean": 14.64480551276457, "se": 0.0683058458021659, "n": 5923}, "novel_4sites_orbit_size_1": {"mean": 16.15696011179159, "se": 0.19202914771501967, "n": 1139}, "novel_4sites_orbit_size_gt1": {"mean": 17.069175745275267, "se": 0.21709680910060827, "n": 779}}, "b": {"novel_4sites": {"mean": 13.278678107650402, "se": 0.13989299340414596, "n": 1918}, "all_test_4sites": {"mean": 13.252202754191359, "se": 0.1391161774960541, "n": 1933}, "novel_le3": {"mean": 11.96529487232276, "se": 0.06364658228593936, "n": 4005}, "novel_le4": {"mean": 12.390597767031258, "se": 0.06298548463869161, "n": 5923}, "novel_4sites_orbit_size_1": {"mean": 13.28127621309178, "se": 0.1793656976652347, "n": 1139}, "novel_4sites_orbit_size_gt1": {"mean": 13.274879337306713, "se": 0.2234271213507488, "n": 779}}, "c": {"novel_4sites": {"mean": 13.326058955417935, "se": 0.11326338504224526, "n": 1918}, "all_test_4sites": {"mean": 13.317638610332633, "se": 0.11253646797151372, "n": 1933}, "novel_le3": {"mean": 12.073726256686813, "se": 0.054505044601795706, "n": 4005}, "novel_le4": {"mean": 12.479259620888449, "se": 0.05254445813521983, "n": 5923}, "novel_4sites_orbit_size_1": {"mean": 13.313984497612529, "se": 0.15644101451133086, "n": 1139}, "novel_4sites_orbit_size_gt1": {"mean": 13.343713393723913, "se": 0.15963953063615852, "n": 779}}} {"novel_4sites": {"c_minus_b": {"mean": 0.04738084776753154, "se": 0.07847497213735057, "n": 1918}, "a_minus_b": {"mean": 3.2487804287938373, "se": 0.09504412415167708, "n": 1918}}, "all_test_4sites": {"c_minus_b": {"mean": 0.0654358561412756, "se": 0.07811851518991045, "n": 1933}, "a_minus_b": {"mean": 3.2567486720859535, "se": 0.09467824341295705, "n": 1933}}, "novel_le3": {"c_minus_b": {"mean": 0.10843138436405238, "se": 0.034375849302594415, "n": 4005}, "a_minus_b": {"mean": 1.7779055219854767, "se": 0.043163566322283964, "n": 4005}}, "novel_le4": {"c_minus_b": {"mean": 0.08866185385719319, "se": 0.03443727129693307, "n": 5923}, "a_minus_b": {"mean": 2.2542077457333134, "se": 0.04334369169111862, "n": 5923}}, "novel_4sites_orbit_size_1": {"c_minus_b": {"mean": 0.03270828452074655, "se": 0.09716470826658506, "n": 1139}, "a_minus_b": {"mean": 2.8756838986998057, "se": 0.12183583197946518, "n": 1139}}, "novel_4sites_orbit_size_gt1": {"c_minus_b": {"mean": 0.0688340564171954, "se": 0.13102827223395333, "n": 779}, "a_minus_b": {"mean": 3.794296407968552, "se": 0.14970685962436864, "n": 779}}}
+{
+ "b_logZ": [
+  {
+   "type": 0,
+   "group": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "logZ_elimination": 35.16530445767754,
+   "logZ_direct_sum": 35.16530445767754,
+   "abs_diff": 0.0,
+   "max_abs_diff_log_p_under_swaps": 0.0
+  },
+  {
+   "type": 56,
+   "group": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "logZ_elimination": 29.18590704953556,
+   "logZ_direct_sum": 29.18590704953556,
+   "abs_diff": 0.0,
+   "max_abs_diff_log_p_under_swaps": 7.105427357601002e-15
+  },
+  {
+   "type": 37,
+   "group": [
+    0,
+    1,
+    1,
+    1
+   ],
+   "logZ_elimination": 26.949061183294702,
+   "logZ_direct_sum": 26.949061183294702,
+   "abs_diff": 0.0,
+   "max_abs_diff_log_p_under_swaps": 7.105427357601002e-15
+  }
+ ],
+ "b_score_identity_max_abs_diff_bits_test": 7.105427357601002e-15,
+ "c_sum_of_probabilities_one_four_site_type": {
+  "type": 56,
+  "group": [
+   0,
+   0,
+   1,
+   1
+  ],
+  "n_states": 62742241,
+  "sum": 1.0
+ }
+}
+wrote /scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/results/t1/A_results_4.json

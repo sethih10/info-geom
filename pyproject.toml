@@ -1,0 +1,33 @@
+[project]
+name = "mbo"
+version = "0.0.1"
+description = "Symmetric many-body (log-linear) models for order on crystals"
+requires-python = ">=3.11"
+# Versions pinned to those used for the trial run of 2026-12-21 (Roihu, aarch64).
+dependencies = [
+  "numpy==2.5.2",
+  "scipy==1.18.1",
+  "matplotlib==3.11.1",
+  "pymatgen==2026.10.24",
+  "spglib==2.8.0",
+  "rdkit==2026.09.3",
+  "igraph==1.0.0",
+  "torch==2.13.0",
+  "pytest==9.1.1",
+]
+
+[project.optional-dependencies]
+# T2 (2026-12-23): pretrained interatomic potential and parquet reading.
+t2 = [
+  "mace-torch==0.3.17",
+  "ase==3.30.0",
+  "e3nn==0.4.4",
+  "pyarrow==25.0.1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

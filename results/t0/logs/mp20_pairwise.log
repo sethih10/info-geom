@@ -1,0 +1,24 @@
+[V1] types 32; unique compounds train 5406, novel val 1810, novel test 1871
+  indep        test 15.466 bits/compound (val 15.320, wd 0.0001, step 600, 3s)
+/usr/lib64/python3.12/functools.py:998: UserWarning: No Pauling electronegativity for Ar. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/lib64/python3.12/functools.py:998: UserWarning: No Pauling electronegativity for Ne. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+/usr/lib64/python3.12/functools.py:998: UserWarning: No Pauling electronegativity for He. Setting to NaN. This has no physical meaning, and is mainly done to avoid errors caused by the code expecting a float.
+  val = self.func(instance)
+    charge-balanceable samples 172/1000
+  pair         test 13.074 bits/compound (val 12.922, wd 0.001, step 80, 132s)
+    charge-balanceable samples 254/1000
+  ar_bilinear  test 13.679 bits/compound (val 13.576, wd 0.001, step 80, 35s)
+  ar_mlp       test 13.610 bits/compound (val 13.517, wd 0.001, step 80, 46s)
+    charge-balanceable samples 205/1000
+  data: charge-balanceable 0.247
+[V2] types 32; unique compounds train 5404, novel val 1810, novel test 1869
+  indep        test 15.352 bits/compound (val 15.267, wd 0.0001, step 600, 2s)
+    charge-balanceable samples 179/1000
+  pair         test 12.829 bits/compound (val 12.687, wd 0.001, step 100, 133s)
+    charge-balanceable samples 244/1000
+  ar_bilinear  test 13.597 bits/compound (val 13.443, wd 0.001, step 100, 31s)
+  ar_mlp       test 13.558 bits/compound (val 13.411, wd 0.001, step 120, 40s)
+    charge-balanceable samples 204/1000
+  data: charge-balanceable 0.275

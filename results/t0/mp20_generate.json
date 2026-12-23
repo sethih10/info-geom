@@ -1,0 +1,232 @@
+{
+ "models": {
+  "indep": {
+   "test_nll_bits": 15.466478216181175,
+   "precision_at_10": 0.171875,
+   "precision_at_100": 0.1121875,
+   "hits_at_10": 55,
+   "hits_at_100": 359,
+   "mass_on_heldout": 0.03001690978226179,
+   "mass_on_train": 0.05025476289119979
+  },
+  "ar_mlp": {
+   "test_nll_bits": 13.665704289306188,
+   "precision_at_10": 0.346875,
+   "precision_at_100": 0.1865625,
+   "hits_at_10": 111,
+   "hits_at_100": 597,
+   "mass_on_heldout": 0.08190099083003588,
+   "mass_on_train": 0.18018383407616057
+  },
+  "pair": {
+   "test_nll_bits": 13.107747166487409,
+   "precision_at_10": 0.45625,
+   "precision_at_100": 0.235,
+   "hits_at_10": 146,
+   "hits_at_100": 752,
+   "mass_on_heldout": 0.11610270676465007,
+   "mass_on_train": 0.2671520811272785
+  }
+ },
+ "examples": {
+  "(221, (('a', 1), ('b', 1), ('c', 3)))": [
+   {
+    "elements": [
+     "Sn",
+     "N",
+     "Ca"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Ba",
+     "Mn",
+     "O"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Al",
+     "N",
+     "Mn"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Eu",
+     "Ti",
+     "O"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Al",
+     "N",
+     "Sc"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Ba",
+     "Tc",
+     "O"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "In",
+     "C",
+     "Sc"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Ho",
+     "B",
+     "Rh"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Cs",
+     "Pb",
+     "F"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Yb",
+     "Ti",
+     "O"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Al",
+     "C",
+     "Lu"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Sn",
+     "O",
+     "Ca"
+    ],
+    "in_heldout": true
+   }
+  ],
+  "(225, (('a', 1), ('b', 1), ('c', 2)))": [
+   {
+    "elements": [
+     "Zn",
+     "Hf",
+     "Rh"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Zn",
+     "Mn",
+     "Rh"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Yb",
+     "Cd",
+     "Au"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Zr",
+     "Mg",
+     "Rh"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Li",
+     "Al",
+     "Sc"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Sc",
+     "Mg",
+     "Rh"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Sn",
+     "Li",
+     "Au"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Zn",
+     "Cu",
+     "Pm"
+    ],
+    "in_heldout": false
+   },
+   {
+    "elements": [
+     "Rh",
+     "Ir",
+     "Sc"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Li",
+     "Ir",
+     "Dy"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Pd",
+     "Cu",
+     "Sc"
+    ],
+    "in_heldout": true
+   },
+   {
+    "elements": [
+     "Ru",
+     "Os",
+     "Hf"
+    ],
+    "in_heldout": true
+   }
+  ]
+ },
+ "n_types": 32,
+ "n_heldout": 3681,
+ "chance_precision": 0.00016317206855904302
+}

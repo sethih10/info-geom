@@ -1,0 +1,14 @@
+job 4212047 on rg1101 at Mon Dec 21 09:44:28 AM EET 2026
+NVIDIA GH200 120GB, 97871 MiB
+[09:44:31] stage mlp | torch 2.13.0+cu130 | cuda True
+[09:44:55] mlp cfg 0 {'counts': False, 'width': 256}: best val bits/mol 0.0753 at epoch 23 (acc heavy 0.9989)  [17s]
+[09:45:13] mlp cfg 1 {'counts': False, 'width': 512}: best val bits/mol 0.0784 at epoch 17 (acc heavy 0.9989)  [35s]
+[09:45:31] mlp cfg 2 {'counts': True, 'width': 256}: best val bits/mol 0.1565 at epoch 11 (acc heavy 0.9967)  [53s]
+[09:45:49] mlp cfg 3 {'counts': True, 'width': 512}: best val bits/mol 0.0924 at epoch 21 (acc heavy 0.9988)  [71s]
+[09:45:49] mlp selected {'counts': False, 'width': 256} T=1.350
+[09:45:49] mlp TEST: bits/mol all 0.0643 +- 0.0067 | heavy 0.0634 +- 0.0065 | acc all 0.99930 heavy 0.99855 | mol all-correct 0.9881
+[09:45:53] stage gnn_test | torch 2.13.0+cu130 | cuda True
+[09:45:53] validation bits/mol: {'A': 0.004728476043750217, 'B': 0.002071197878123465} -> selected B
+[09:46:02] gnn selected B T=1.191
+[09:46:02] gnn TEST: bits/mol all 0.0057 +- 0.0019 | heavy 0.0056 +- 0.0019 | acc all 0.99994 heavy 0.99987 | mol all-correct 0.9989
+finished at Mon Dec 21 09:46:03 AM EET 2026

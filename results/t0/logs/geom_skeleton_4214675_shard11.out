@@ -1,0 +1,6 @@
+10:24:05 device cuda NVIDIA GH200 120GB job 4214675
+10:24:09 molecules 314222 unique (skeleton, elements) 294889 {'train': 235972, 'val': 29249, 'test': 29668} states ['B', 'C', 'N', 'O', 'F', 'Si', 'P', 'S', 'Cl', 'Br', 'I', 'Bi'] + reserved; Q = 13
+10:24:13 data on device 8s; train atoms 5862016 bonds 6333176
+10:24:15 ar lr=0.0003 wd=0.01: continuing after epoch 5
+10:34:13 ar lr=0.0003 wd=0.01 epoch 10/40 val-subset 6.2329 bits/mol best 6.2329 at 10  1196s
+10:34:13 ar lr=0.0003 wd=0.01: time budget reached after epoch 10; repeat the command to continue

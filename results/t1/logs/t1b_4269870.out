@@ -1,0 +1,62 @@
+### t1b_e2e --K 12 --orders 2 --settings 3 --budget-min 7
+== e2e_K12_order2_p0_wd0.0001_ep80_bs256_seed0
+  ep   0 train 17.385 bits  val novel 17.132  (best 17.132 at 0)  3s
+  ep  10 train 13.143 bits  val novel 13.535  (best 13.535 at 10)  34s
+  ep  20 train 11.708 bits  val novel 12.887  (best 12.887 at 20)  65s
+  ep  30 train 10.898 bits  val novel 12.883  (best 12.812 at 25)  96s
+  ep  40 train 10.339 bits  val novel 12.983  (best 12.812 at 25)  127s
+  ep  50 train 9.947 bits  val novel 13.167  (best 12.812 at 25)  158s
+  ep  60 train 9.661 bits  val novel 13.321  (best 12.812 at 25)  189s
+  ep  70 train 9.510 bits  val novel 13.413  (best 12.812 at 25)  219s
+  ep  79 train 9.475 bits  val novel 13.431  (best 12.812 at 25)  247s
+   val novel 12.8117 at epoch 25 (248s); job elapsed 4.2 min
+done
+### t1b_e2e --K 12 --orders 1 --settings 0 --budget-min 7 --test
+== e2e_K12_order1_p0.1_wd0.0001_ep80_bs256_seed0
+  ep   0 train 17.386 bits  val novel 17.137  (best 17.137 at 0)  4s
+  ep  10 train 13.368 bits  val novel 13.607  (best 13.607 at 10)  37s
+  ep  20 train 12.156 bits  val novel 13.005  (best 13.005 at 20)  70s
+  ep  30 train 11.525 bits  val novel 12.889  (best 12.877 at 27)  102s
+  ep  40 train 11.095 bits  val novel 12.923  (best 12.875 at 33)  135s
+  ep  50 train 10.817 bits  val novel 13.011  (best 12.875 at 33)  168s
+  ep  60 train 10.653 bits  val novel 13.054  (best 12.875 at 33)  201s
+  ep  70 train 10.575 bits  val novel 13.080  (best 12.875 at 33)  234s
+  ep  79 train 10.543 bits  val novel 13.082  (best 12.875 at 33)  264s
+   val novel 12.8752 at epoch 33 (265s); job elapsed 4.4 min
+order 1 seed 0: test novel {'n': 4005, 'mean': 13.09224750563715, 'se': 0.06992495855543664}  val novel 12.8752
+order 2 seed 0: test novel {'n': 4005, 'mean': 13.077047074051224, 'se': 0.06903734730999304}  val novel 12.8117
+written B_e2e.json
+done
+### t1b_final --tags K12_w128_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed0 K12_w128_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed1 K12_w128_p0.1_e0.1_wd0.0001_ep150_d64_s2x0.1-0.0001_0.4-0.1_w2256_st2000_seed2 --e2e results/t1/B_e2e.json
+seed 0 indep_bits      test novel 12.9318 +- 0.0610  all 12.9092  (val novel 12.7076)
+seed 0 two_body        test novel 12.7842 +- 0.0587  all 12.7602  (val novel 12.5872)
+seed 0 three_body      test novel 12.7486 +- 0.0591  all 12.7234  (val novel 12.5486)
+seed 0 ar_bits         test novel 12.7506 +- 0.0585  all 12.7271  (val novel 12.5603)
+seed 0 pooled_order1   test novel 12.9344 +- 0.0573  all 12.9131  (val novel 12.7235)
+seed 0 pooled_order2   test novel 12.8493 +- 0.0554  all 12.8266  (val novel 12.6580)
+seed 0 pooled_order3   test novel 12.8396 +- 0.0554  all 12.8170  (val novel 12.6516)
+seed 0 uniform_prior   test novel 12.9267 +- 0.0567  all 12.9053  (val novel 12.7206)
+precision indep_bits: @10 0.2683 @100 0.1829 chance 0.003970 heldout 5336 sum err 2.98e-07 (1s)
+precision two_body: @10 0.3024 @100 0.2010 chance 0.003970 heldout 5336 sum err 2.95e-07 (1s)
+precision three_body: @10 0.3146 @100 0.2032 chance 0.003970 heldout 5336 sum err 3.37e-07 (2s)
+precision ar_bits: @10 0.3024 @100 0.2027 chance 0.003970 heldout 5336 sum err 1.62e-07 (2s)
+I1 {'order1': 11.973746006682621, 'order2': 10.614926361225741, 'order3': 10.440191821504444, 'share_order2': 0.8860591028278559}
+I2 readable 0/12; max nmi per bit [0.11, 0.031, 0.028, 0.011, 0.103, 0.076, 0.017, 0.035, 0.07, 0.04, 0.018, 0.03]; H [0.998, 0.997, 1.0, 1.0, 0.997, 1.0, 0.997, 0.995, 0.993, 1.0, 0.999, 1.0]
+sanity {"logZ_max_abs_diff_feature_matrix_vs_dense_numpy": {"indep_bits": 0.0, "two_body": 0.0, "three_body": 0.0}, "logZ_order1_max_abs_diff_vs_closed_form": 3.552713678800501e-15, "code_probabilities_sum_minus_1_max_abs": {"indep_bits": 3.3368717633486256e-07, "two_body": 3.387525855380602e-07, "three_body": 3.0436001752232045e-07, "ar_bits": 1.8661402034769736e-07}, "pooled_code_probabilities_sum_minus_1": {"1": -4.440892098500626e-16, "2": 2.220446049250313e-16, "3": -1.1102230246251565e-16}, "p_s_given_type_sum_minus_1_two_site_types": {"18": {"indep_bits": -2.2411118505427652e-07, "two_body": -1.3819677735504854e-07, "three_body": -1.9535052153685228e-07, "ar_bits": -7.802326018602201e-08}, "24": {"indep_bits": 1.2087510881109154e-07, "two_body": -7.454177031185338e-08, "three_body": -1.0869321698248058e-07, "ar_bits": -1.1021310319936362e-07}, "29": {"indep_bits": -7.683118830037472e-08, "two_body": -1.7035960087063984e-07, "three_body": -7.237939136928162e-08, "ar_bits": -9.905696263246e-10}, "38": {"indep_bits": -1.6518275192112242e-07, "two_body": -1.3970122447748423e-07, "three_body": -2.9637142684446616e-07, "ar_bits": -7.042739302853818e-08}}, "contraction_vs_per_compound_score_max_abs_diff_bits": 3.572238147953044e-06, "contraction_vs_per_compound_score_records": {"types": 13, "records": 738, "records_with_orbit_above_1": 535}, "precision_tables_max_abs_sum_minus_1": {"indep_bits": 2.9815754698514496e-07, "two_body": 2.9472896412308103e-07, "three_body": 3.3746358707453794e-07, "ar_bits": 1.6221980492225896e-07, "uniform_prior": 5.391732438297936e-08}}
+seed 1 indep_bits      test novel 12.9861 +- 0.0611  all 12.9603  (val novel 12.7064)
+seed 1 two_body        test novel 12.8440 +- 0.0593  all 12.8183  (val novel 12.6173)
+seed 1 three_body      test novel 12.8239 +- 0.0600  all 12.7962  (val novel 12.5837)
+seed 1 ar_bits         test novel 12.8152 +- 0.0590  all 12.7890  (val novel 12.5934)
+seed 1 pooled_order1   test novel 12.9850 +- 0.0581  all 12.9607  (val novel 12.7319)
+seed 1 pooled_order2   test novel 12.9036 +- 0.0564  all 12.8784  (val novel 12.6793)
+seed 1 pooled_order3   test novel 12.8955 +- 0.0564  all 12.8700  (val novel 12.6756)
+seed 1 uniform_prior   test novel 12.9825 +- 0.0579  all 12.9582  (val novel 12.7317)
+seed 2 indep_bits      test novel 12.9397 +- 0.0591  all 12.9167  (val novel 12.7453)
+seed 2 two_body        test novel 12.7907 +- 0.0586  all 12.7663  (val novel 12.6346)
+seed 2 three_body      test novel 12.7452 +- 0.0590  all 12.7201  (val novel 12.6088)
+seed 2 ar_bits         test novel 12.7699 +- 0.0583  all 12.7454  (val novel 12.6124)
+seed 2 pooled_order1   test novel 12.9328 +- 0.0575  all 12.9107  (val novel 12.7500)
+seed 2 pooled_order2   test novel 12.8474 +- 0.0557  all 12.8249  (val novel 12.6923)
+seed 2 pooled_order3   test novel 12.8387 +- 0.0555  all 12.8158  (val novel 12.6869)
+seed 2 uniform_prior   test novel 12.9279 +- 0.0572  all 12.9054  (val novel 12.7469)
+written B_results.json, B_per_compound.npz

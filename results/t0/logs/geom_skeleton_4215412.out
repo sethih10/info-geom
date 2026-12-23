@@ -1,0 +1,50 @@
+NVIDIA GH200 120GB, 97871 MiB
+==> results/t0/logs/geom_skeleton_4215412_shard0.out <==
+10:48:06 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard10.out <==
+10:55:49 ar lr=0.0003 wd=0.0 epoch 25/40 val-subset 4.9474 bits/mol best 4.9474 at 25  2342s
+10:59:40 ar lr=0.0003 wd=0.0: time budget reached after epoch 29; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4215412_shard11.out <==
+10:55:49 ar lr=0.0003 wd=0.01 epoch 25/40 val-subset 4.9461 bits/mol best 4.9461 at 25  2342s
+10:59:40 ar lr=0.0003 wd=0.01: time budget reached after epoch 29; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4215412_shard1.out <==
+10:48:06 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard2.out <==
+10:48:05 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard3.out <==
+10:48:05 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard4.out <==
+10:48:06 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard5.out <==
+10:48:06 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard6.out <==
+10:48:06 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard7.out <==
+10:48:05 data on device 8s; train atoms 5862016 bonds 6333176
+10:48:06 stage 1 of this process finished; 4 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4215412_shard8.out <==
+10:55:49 ar lr=0.001 wd=0.0 epoch 25/40 val-subset 4.8875 bits/mol best 4.8875 at 25  2343s
+10:59:40 ar lr=0.001 wd=0.0: time budget reached after epoch 29; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4215412_shard9.out <==
+10:55:49 ar lr=0.001 wd=0.01 epoch 25/40 val-subset 4.9212 bits/mol best 4.9212 at 25  2342s
+10:59:40 ar lr=0.001 wd=0.01: time budget reached after epoch 29; repeat the command to continue
+0 %, 2 MiB
+seconds used so far: 709

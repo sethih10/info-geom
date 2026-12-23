@@ -1,0 +1,50 @@
+NVIDIA GH200 120GB, 97871 MiB
+==> results/t0/logs/geom_skeleton_4214408_shard0.out <==
+10:23:46 indep lr=0.001 wd=0.0 epoch 15/40 val-subset 10.9721 bits/mol best 10.9721 at 15  703s
+10:23:46 indep lr=0.001 wd=0.0: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard10.out <==
+10:22:01 ar lr=0.0003 wd=0.0 epoch 5/40 val-subset 7.1397 bits/mol best 7.1397 at 5  598s
+10:22:01 ar lr=0.0003 wd=0.0: time budget reached after epoch 5; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard11.out <==
+10:22:01 ar lr=0.0003 wd=0.01 epoch 5/40 val-subset 7.1620 bits/mol best 7.1620 at 5  598s
+10:22:01 ar lr=0.0003 wd=0.01: time budget reached after epoch 5; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard1.out <==
+10:23:46 indep lr=0.001 wd=0.01 epoch 15/40 val-subset 11.0018 bits/mol best 11.0018 at 15  703s
+10:23:46 indep lr=0.001 wd=0.01: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard2.out <==
+10:23:46 indep lr=0.0003 wd=0.0 epoch 15/40 val-subset 11.0771 bits/mol best 11.0771 at 15  703s
+10:23:46 indep lr=0.0003 wd=0.0: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard3.out <==
+10:23:46 indep lr=0.0003 wd=0.01 epoch 15/40 val-subset 11.0806 bits/mol best 11.0806 at 15  703s
+10:23:46 indep lr=0.0003 wd=0.01: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard4.out <==
+10:23:53 pair lr=0.001 wd=0.0 epoch 15/40 val-subset 9.6263 bits/mol (pseudo-likelihood 8.1084) best 9.6263 at 15  710s
+10:23:53 pair lr=0.001 wd=0.0: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard5.out <==
+10:23:53 pair lr=0.001 wd=0.01 epoch 15/40 val-subset 9.6871 bits/mol (pseudo-likelihood 8.1608) best 9.6858 at 14  710s
+10:23:53 pair lr=0.001 wd=0.01: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard6.out <==
+10:23:53 pair lr=0.0003 wd=0.0 epoch 15/40 val-subset 9.7736 bits/mol (pseudo-likelihood 8.2320) best 9.6469 at 14  710s
+10:23:53 pair lr=0.0003 wd=0.0: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard7.out <==
+10:23:52 pair lr=0.0003 wd=0.01 epoch 15/40 val-subset 9.8159 bits/mol (pseudo-likelihood 8.2785) best 9.6751 at 14  709s
+10:23:52 pair lr=0.0003 wd=0.01: time budget reached after epoch 15; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard8.out <==
+10:22:01 ar lr=0.001 wd=0.0 epoch 5/40 val-subset 6.9502 bits/mol best 6.9502 at 5  598s
+10:22:01 ar lr=0.001 wd=0.0: time budget reached after epoch 5; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214408_shard9.out <==
+10:22:01 ar lr=0.001 wd=0.01 epoch 5/40 val-subset 7.0048 bits/mol best 7.0048 at 5  598s
+10:22:01 ar lr=0.001 wd=0.01: time budget reached after epoch 5; repeat the command to continue
+0 %, 3 MiB
+seconds used so far: 725

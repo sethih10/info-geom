@@ -1,0 +1,70 @@
+{
+ "experiment": "T0-l authors' code",
+ "commit": "2b316b6afe950cb47047cacb0b28a8c81d3da37e",
+ "setting": "as_t0k",
+ "bandwidth": "Scott x spread",
+ "k": 5,
+ "eps": 1e-05,
+ "basis_order": 2,
+ "basis_size": 149,
+ "n_train": 10000,
+ "n_gen": 5000,
+ "seconds": 178.01730728149414,
+ "procs": 64,
+ "encode": {
+  "iterations_median": 97.0,
+  "not_converged_share": 0.0,
+  "final_kl_median": 0.5140122318975826,
+  "seconds": 29.235201358795166
+ },
+ "bp": {
+  "iterations_median": 502.0,
+  "iterations_max": 1000,
+  "not_converged_share": 0.002
+ },
+ "result": {
+  "n": 5000,
+  "valid": 0.1216,
+  "unique_of_valid": 0.4720394736842105,
+  "novel_of_unique": 0.43902439024390244,
+  "valid_unique_novel": 0.0252,
+  "copy_of_training_molecule": 0.0098,
+  "copy_of_a_neighbour": 0.0074
+ },
+ "neighbour_average_decoded": {
+  "n": 5000,
+  "valid": 0.1488,
+  "unique_of_valid": 0.40053763440860213,
+  "novel_of_unique": 0.436241610738255,
+  "valid_unique_novel": 0.026,
+  "copy_of_training_molecule": 0.0118,
+  "copy_of_a_neighbour": 0.0092
+ },
+ "same_molecule_as_neighbour_average": 0.9474,
+ "mean_abs_diff_from_neighbour_average": 0.1701205439805757,
+ "latent_codes_shared_by_different_molecules": null,
+ "examples_valid": [
+  "N#CC1CC23CC2NC13",
+  "CC(C)COCCO",
+  "C#CC(C)(C)CC",
+  "NC1C2CC(=O)CC1N2",
+  "CCCC(C)C",
+  "CC1CCCC1CN",
+  "C#CC(C)CC(C)CC",
+  "CC1OC2(C)CC12C=O",
+  "CCCC(C)C",
+  "C=CC(=C)C(=C)ON=C"
+ ],
+ "examples_valid_novel": [
+  "N#CC1CC23CC2NC13",
+  "NC1C2CC(=O)CC1N2",
+  "CC1CCCC1CN",
+  "C=CC(=C)C(=C)ON=C",
+  "CCC1CN(C)CCO1",
+  "N#CCCNCCCN",
+  "CCC1NC(=O)C1NC",
+  "CC1(O)C(C=O)C12CN2",
+  "CCC1C(C)CN1C",
+  "CC1CN2C3CC3C12"
+ ]
+}

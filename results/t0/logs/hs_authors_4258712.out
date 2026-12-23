@@ -1,0 +1,4 @@
+k2: 5000 samples in 82s (1.0 CPU-s each); BP iterations median 139 max 902; not converged 0.000
+{"n": 5000, "valid": 0.0548, "unique_of_valid": 0.7628, "novel_of_unique": 0.4402, "valid_unique_novel": 0.0184, "copy_of_training_molecule": 0.0122, "copy_of_a_neighbour": 0.011}
+neighbour average: {"n": 5000, "valid": 0.4664, "unique_of_valid": 0.5935, "novel_of_unique": 0.0253, "valid_unique_novel": 0.007, "copy_of_training_molecule": 0.4436, "copy_of_a_neighbour": 0.4424}
+same molecule as neighbour average: 0.5448

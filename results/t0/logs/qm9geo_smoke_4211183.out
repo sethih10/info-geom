@@ -1,0 +1,10 @@
+job 4211183 on rg2101 at Mon Dec 21 09:26:52 AM EET 2026
+NVIDIA GH200 120GB, 97871 MiB
+[09:26:56] stage smoke | torch 2.13.0+cu130 | cuda True
+[09:26:56] NVIDIA GH200 120GB
+[09:27:07] gnn-A smoke: 300 steps in 3.7s = 12.29 ms/step; steps per epoch 822 -> 10.1 s/epoch
+[09:27:07] gnn-A ep 1/1 loss 0.49688 | val bits/mol 0.8513 (heavy 0.8014) acc heavy 0.98953 mol-all-correct 0.9280 | best 0.8513@1 | 4s
+[09:27:10] gnn-B smoke: 300 steps in 3.4s = 11.38 ms/step; steps per epoch 822 -> 9.4 s/epoch
+[09:27:11] gnn-B ep 1/1 loss 0.43217 | val bits/mol 0.7071 (heavy 0.6685) acc heavy 0.99097 mol-all-correct 0.9386 | best 0.7071@1 | 4s
+[09:27:11] mlp feature shape (2000, 29, 24) first atom [1.09, 1.09, 1.09, 1.09, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 10.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0, 4.0]
+finished at Mon Dec 21 09:27:12 AM EET 2026

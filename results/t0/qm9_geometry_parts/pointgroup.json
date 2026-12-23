@@ -1,0 +1,35 @@
+{
+ "n_sampled": 10000,
+ "n_failed": 0,
+ "sample": "uniform without replacement from all 130831 molecules, numpy default_rng(0)",
+ "tool": "pymatgen PointGroupAnalyzer, molecule with its elements, default tolerances (tolerance=0.3, eigen_tolerance=0.01, matrix_tolerance=0.1)",
+ "share_not_C1": 0.151,
+ "share_not_C1_se": 0.0035804887934470626,
+ "counts": {
+  "C1": 8490,
+  "Cs": 1431,
+  "C2v": 42,
+  "C2": 22,
+  "C3v": 9,
+  "D*h": 1,
+  "D3h": 1,
+  "C2h": 1,
+  "Ci": 1,
+  "D3d": 1,
+  "C3h": 1
+ },
+ "shares": {
+  "C1": 0.849,
+  "Cs": 0.1431,
+  "C2v": 0.0042,
+  "C2": 0.0022,
+  "C3v": 0.0009,
+  "D*h": 0.0001,
+  "D3h": 0.0001,
+  "C2h": 0.0001,
+  "Ci": 0.0001,
+  "D3d": 0.0001,
+  "C3h": 0.0001
+ },
+ "seconds": 34.05959892272949
+}

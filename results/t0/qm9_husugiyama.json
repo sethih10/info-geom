@@ -1,0 +1,138 @@
+{
+ "params": {
+  "N_TRAIN": 10000,
+  "N_GEN": 10000,
+  "EPS": 0.01,
+  "seed": 0
+ },
+ "runs": {
+  "bandwidth 1.0 x Scott, k = 5": {
+   "n": 10000,
+   "valid": 0.0012,
+   "unique_of_valid": 1.0,
+   "novel_of_unique": 0.8333333333333334,
+   "valid_unique_novel": 0.001,
+   "copy_of_training_molecule": 0.0,
+   "copy_of_a_neighbour": 0.0,
+   "ipf_mismatch": 0.00012090775537959564,
+   "scott_factor": 0.9412049672680668
+  },
+  "bandwidth 0.3 x Scott, k = 5": {
+   "n": 10000,
+   "valid": 0.1086,
+   "unique_of_valid": 0.9622467771639043,
+   "novel_of_unique": 0.5722488038277512,
+   "valid_unique_novel": 0.0598,
+   "copy_of_training_molecule": 0.0107,
+   "copy_of_a_neighbour": 0.0083,
+   "ipf_mismatch": 8.74632360332167e-06,
+   "scott_factor": 0.9412049672680668
+  },
+  "bandwidth 0.1 x Scott, k = 5": {
+   "n": 10000,
+   "valid": 0.2892,
+   "unique_of_valid": 0.8108575380359613,
+   "novel_of_unique": 0.4780383795309168,
+   "valid_unique_novel": 0.1121,
+   "copy_of_training_molecule": 0.059,
+   "copy_of_a_neighbour": 0.051,
+   "ipf_mismatch": 3.268507475957805e-07,
+   "scott_factor": 0.9412049672680668
+  },
+  "bandwidth 0.3 x Scott, k = 1": {
+   "n": 10000,
+   "valid": 0.615,
+   "unique_of_valid": 0.8466666666666667,
+   "novel_of_unique": 0.22104858843864028,
+   "valid_unique_novel": 0.1151,
+   "copy_of_training_molecule": 0.4247,
+   "copy_of_a_neighbour": 0.4171,
+   "ipf_mismatch": 1.4477157753114978e-05,
+   "scott_factor": 0.9412049672680668
+  },
+  "bandwidth 0.3 x Scott, k = 20": {
+   "n": 10000,
+   "valid": 0.0287,
+   "unique_of_valid": 0.9930313588850174,
+   "novel_of_unique": 0.5754385964912281,
+   "valid_unique_novel": 0.0164,
+   "copy_of_training_molecule": 0.002,
+   "copy_of_a_neighbour": 0.001,
+   "ipf_mismatch": 5.593159031504896e-06,
+   "scott_factor": 0.9412049672680668
+  },
+  "bandwidth 0.0 x Scott, k = 5": {
+   "n": 10000,
+   "valid": 0.3244,
+   "unique_of_valid": 0.4716399506781751,
+   "novel_of_unique": 0.434640522875817,
+   "valid_unique_novel": 0.0665,
+   "copy_of_training_molecule": 0.0698,
+   "copy_of_a_neighbour": 0.0612,
+   "ipf_mismatch": 3.7196237062664395e-10,
+   "scott_factor": 0.9412049672680668
+  }
+ },
+ "sanity": {
+  "pairwise_marginal_mismatch": 9.502641729053352e-13,
+  "tables_built": 128056,
+  "qm9_decoded_valid_share": 0.9777269913093991,
+  "own_code_own_threebody_max_abs_error": 1.0500168443061675e-11,
+  "own_code_own_threebody_same_molecule": 1.0,
+  "share_with_identical_code_of_another_molecule": 0.7108,
+  "median_distance_to_nearest_other_code": 2.384185791015625e-07,
+  "k1_same_molecule": 0.49,
+  "k5_same_molecule": 0.031,
+  "k5_valid": 0.33
+ },
+ "reference": {
+  "training tables decoded": {
+   "n": 10000,
+   "valid": 0.999,
+   "unique_of_valid": 0.9990990990990991,
+   "novel_of_unique": 1.0,
+   "valid_unique_novel": 0.9981
+  },
+  "mixing two training tables": {
+   "n": 10000,
+   "valid": 0.9991,
+   "unique_of_valid": 0.6295666099489541,
+   "novel_of_unique": 0.0,
+   "valid_unique_novel": 0.0,
+   "copy_of_training_molecule": 0.9991
+  },
+  "kernel density in data space": {
+   "n": 10000,
+   "valid": 0.7227,
+   "unique_of_valid": 0.8801715788017158,
+   "novel_of_unique": 0.3290363150448043,
+   "valid_unique_novel": 0.2093,
+   "copy_of_training_molecule": 0.4344
+  }
+ },
+ "examples_valid_novel_primary": [
+  "CNC1CC2N1C21CN1",
+  "CCNCC(C)CC",
+  "CC1C2=CC1(C)CC2",
+  "CN1C(CN)C1(C)CN",
+  "CC1(C)CC23C(=O)N2C13",
+  "C#CC12C3(C)N4C1(C)C432",
+  "CNN1CCC1(C)NC",
+  "C=CC(C)(C)C",
+  "CC12CCC3CC31C2",
+  "CC1N2CCC12C"
+ ],
+ "examples_valid_primary": [
+  "CNC1CC2N1C21CN1",
+  "CCNCC(C)CC",
+  "CC1C2=CC1(C)CC2",
+  "CN1C(CN)C1(C)CN",
+  "CC1(C)CC23C(=O)N2C13",
+  "C#CC12C3(C)N4C1(C)C432",
+  "CNN1CCC1(C)NC",
+  "CC(O)C1CC(C)C1C",
+  "C=CC(C)(C)C",
+  "CCC(C)C(C)C(C)O"
+ ],
+ "seconds": 141.50517630577087
+}

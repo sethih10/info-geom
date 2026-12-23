@@ -1,0 +1,554 @@
+{
+ "best_epoch": 16,
+ "best_val": {
+  "n_molecules": 14266,
+  "n_atoms": 255574,
+  "n_heavy_atoms": 125081,
+  "acc_all_atoms": 0.9999882578849792,
+  "acc_heavy_atoms": 0.9999920129776001,
+  "bits_per_mol_all": 0.004728476043750217,
+  "bits_per_mol_all_se": 0.004303141911314973,
+  "bits_per_mol_heavy": 0.0016210430096921522,
+  "bits_per_mol_heavy_se": 0.0012039522534246605,
+  "bits_per_mol_all_median": 7.343069322936742e-07,
+  "bits_per_mol_all_max": 61.36341389861026,
+  "bits_per_atom_all": 0.00026394092998560333,
+  "bits_per_heavy_atom": 0.00018488659009976117,
+  "share_mol_all_atoms_correct": 0.9999299032665078,
+  "share_mol_all_heavy_correct": 0.9999299032665078,
+  "confusion_HCNOF_true_rows_pred_cols": [
+   [
+    130491,
+    0,
+    0,
+    2,
+    0
+   ],
+   [
+    0,
+    89800,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    14481,
+    0,
+    0
+   ],
+   [
+    1,
+    0,
+    0,
+    20371,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    0,
+    428
+   ]
+  ],
+  "confusion_CNOF_true_rows_pred_cols": [
+   [
+    89800,
+    0,
+    0,
+    0
+   ],
+   [
+    0,
+    14481,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    20371,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    428
+   ]
+  ],
+  "heavy_atoms_predicted_as_H": 1,
+  "H_atoms_predicted_as_heavy": 2
+ },
+ "history": [
+  {
+   "epoch": 1,
+   "train_loss_nats_per_atom": 0.18858053630538052,
+   "val_bits_per_mol_all": 0.06824658383529421,
+   "val_bits_per_mol_heavy": 0.06302728253537582,
+   "val_acc_heavy_atoms": 0.9989206790924072,
+   "val_share_mol_all_atoms_correct": 0.9910276181129959,
+   "seconds": 9.259186267852783
+  },
+  {
+   "epoch": 2,
+   "train_loss_nats_per_atom": 0.0023955832821229706,
+   "val_bits_per_mol_all": 0.028739623863182354,
+   "val_bits_per_mol_heavy": 0.025676280904786616,
+   "val_acc_heavy_atoms": 0.9996402263641357,
+   "val_share_mol_all_atoms_correct": 0.9970559371933267,
+   "seconds": 18.152965784072876
+  },
+  {
+   "epoch": 3,
+   "train_loss_nats_per_atom": 0.0006966779653927969,
+   "val_bits_per_mol_all": 0.011463166020973576,
+   "val_bits_per_mol_heavy": 0.008830800054801049,
+   "val_acc_heavy_atoms": 0.9998800754547119,
+   "val_share_mol_all_atoms_correct": 0.9990887424646011,
+   "seconds": 27.013577222824097
+  },
+  {
+   "epoch": 4,
+   "train_loss_nats_per_atom": 0.0001917071015213878,
+   "val_bits_per_mol_all": 0.013267822592051493,
+   "val_bits_per_mol_heavy": 0.011143385940633743,
+   "val_acc_heavy_atoms": 0.9997841119766235,
+   "val_share_mol_all_atoms_correct": 0.9981073881957101,
+   "seconds": 35.88848090171814
+  },
+  {
+   "epoch": 5,
+   "train_loss_nats_per_atom": 0.0004419867031281362,
+   "val_bits_per_mol_all": 0.015736243555033502,
+   "val_bits_per_mol_heavy": 0.012512317086530524,
+   "val_acc_heavy_atoms": 0.9998161196708679,
+   "val_share_mol_all_atoms_correct": 0.9984578718631711,
+   "seconds": 44.73890924453735
+  },
+  {
+   "epoch": 6,
+   "train_loss_nats_per_atom": 0.00021650325504651846,
+   "val_bits_per_mol_all": 0.008264348350405269,
+   "val_bits_per_mol_heavy": 0.005277803341648769,
+   "val_acc_heavy_atoms": 0.9999200701713562,
+   "val_share_mol_all_atoms_correct": 0.9992990326650778,
+   "seconds": 53.5980908870697
+  },
+  {
+   "epoch": 7,
+   "train_loss_nats_per_atom": 0.000328264751822323,
+   "val_bits_per_mol_all": 0.011165574031346194,
+   "val_bits_per_mol_heavy": 0.0077201222835741245,
+   "val_acc_heavy_atoms": 0.999872088432312,
+   "val_share_mol_all_atoms_correct": 0.9988784522641245,
+   "seconds": 62.46326494216919
+  },
+  {
+   "epoch": 8,
+   "train_loss_nats_per_atom": 0.0001112348284948439,
+   "val_bits_per_mol_all": 0.007467919313085978,
+   "val_bits_per_mol_heavy": 0.0037610442080139982,
+   "val_acc_heavy_atoms": 0.999936044216156,
+   "val_share_mol_all_atoms_correct": 0.9994392261320623,
+   "seconds": 71.3459370136261
+  },
+  {
+   "epoch": 9,
+   "train_loss_nats_per_atom": 7.314397817026475e-05,
+   "val_bits_per_mol_all": 0.010309090555777863,
+   "val_bits_per_mol_heavy": 0.006433648640382429,
+   "val_acc_heavy_atoms": 0.9998800754547119,
+   "val_share_mol_all_atoms_correct": 0.9989485489976168,
+   "seconds": 80.3141257762909
+  },
+  {
+   "epoch": 10,
+   "train_loss_nats_per_atom": 0.000454622841897724,
+   "val_bits_per_mol_all": 0.007803444824055494,
+   "val_bits_per_mol_heavy": 0.004332738804588571,
+   "val_acc_heavy_atoms": 0.9999200701713562,
+   "val_share_mol_all_atoms_correct": 0.9992990326650778,
+   "seconds": 89.16251301765442
+  },
+  {
+   "epoch": 11,
+   "train_loss_nats_per_atom": 0.00012532540173992857,
+   "val_bits_per_mol_all": 0.008933659016663346,
+   "val_bits_per_mol_heavy": 0.005454409444593099,
+   "val_acc_heavy_atoms": 0.999936044216156,
+   "val_share_mol_all_atoms_correct": 0.9994392261320623,
+   "seconds": 98.03077459335327
+  },
+  {
+   "epoch": 12,
+   "train_loss_nats_per_atom": 0.00015671285950033694,
+   "val_bits_per_mol_all": 0.010419882734951121,
+   "val_bits_per_mol_heavy": 0.00600178095359445,
+   "val_acc_heavy_atoms": 0.9998641014099121,
+   "val_share_mol_all_atoms_correct": 0.9987382587971401,
+   "seconds": 106.90625882148743
+  },
+  {
+   "epoch": 13,
+   "train_loss_nats_per_atom": 5.5817006739289354e-05,
+   "val_bits_per_mol_all": 0.008614291829333397,
+   "val_bits_per_mol_heavy": 0.00407698453631908,
+   "val_acc_heavy_atoms": 0.9999520182609558,
+   "val_share_mol_all_atoms_correct": 0.9995794195990467,
+   "seconds": 115.76929712295532
+  },
+  {
+   "epoch": 14,
+   "train_loss_nats_per_atom": 4.8569405645166093e-05,
+   "val_bits_per_mol_all": 0.007570108287760798,
+   "val_bits_per_mol_heavy": 0.004067582017690124,
+   "val_acc_heavy_atoms": 0.9999520182609558,
+   "val_share_mol_all_atoms_correct": 0.9995093228655545,
+   "seconds": 124.62853002548218
+  },
+  {
+   "epoch": 15,
+   "train_loss_nats_per_atom": 5.405959904525304e-05,
+   "val_bits_per_mol_all": 0.014187647458722091,
+   "val_bits_per_mol_heavy": 0.007896066663815707,
+   "val_acc_heavy_atoms": 0.9998001456260681,
+   "val_share_mol_all_atoms_correct": 0.9982475816626946,
+   "seconds": 133.47151279449463
+  },
+  {
+   "epoch": 16,
+   "train_loss_nats_per_atom": 3.719714758892009e-05,
+   "val_bits_per_mol_all": 0.004728476043750217,
+   "val_bits_per_mol_heavy": 0.0016210430096921522,
+   "val_acc_heavy_atoms": 0.9999920129776001,
+   "val_share_mol_all_atoms_correct": 0.9999299032665078,
+   "seconds": 142.33110904693604
+  },
+  {
+   "epoch": 17,
+   "train_loss_nats_per_atom": 2.9385859483532784e-05,
+   "val_bits_per_mol_all": 0.007565067969280984,
+   "val_bits_per_mol_heavy": 0.0034366019207757305,
+   "val_acc_heavy_atoms": 0.9999600052833557,
+   "val_share_mol_all_atoms_correct": 0.999649516332539,
+   "seconds": 151.19486284255981
+  },
+  {
+   "epoch": 18,
+   "train_loss_nats_per_atom": 1.1968109114413039e-05,
+   "val_bits_per_mol_all": 0.007513101457980726,
+   "val_bits_per_mol_heavy": 0.0031387848300591784,
+   "val_acc_heavy_atoms": 0.999936044216156,
+   "val_share_mol_all_atoms_correct": 0.9994392261320623,
+   "seconds": 160.05649948120117
+  },
+  {
+   "epoch": 19,
+   "train_loss_nats_per_atom": 2.309638638313813e-05,
+   "val_bits_per_mol_all": 0.009683557858081606,
+   "val_bits_per_mol_heavy": 0.003532348495653212,
+   "val_acc_heavy_atoms": 0.9998880624771118,
+   "val_share_mol_all_atoms_correct": 0.9990186457311089,
+   "seconds": 168.91092538833618
+  },
+  {
+   "epoch": 20,
+   "train_loss_nats_per_atom": 5.5429352133984366e-05,
+   "val_bits_per_mol_all": 0.005876532694117708,
+   "val_bits_per_mol_heavy": 0.0018494178404939042,
+   "val_acc_heavy_atoms": 0.9999760389328003,
+   "val_share_mol_all_atoms_correct": 0.9997897097995233,
+   "seconds": 177.76162457466125
+  },
+  {
+   "epoch": 21,
+   "train_loss_nats_per_atom": 0.00015273528457940115,
+   "val_bits_per_mol_all": 0.008028039042882629,
+   "val_bits_per_mol_heavy": 0.0018743058341769891,
+   "val_acc_heavy_atoms": 0.9999600052833557,
+   "val_share_mol_all_atoms_correct": 0.999649516332539,
+   "seconds": 186.62311577796936
+  },
+  {
+   "epoch": 22,
+   "train_loss_nats_per_atom": 7.046918986342021e-06,
+   "val_bits_per_mol_all": 0.008119544974536565,
+   "val_bits_per_mol_heavy": 0.002572268073199801,
+   "val_acc_heavy_atoms": 0.9999679923057556,
+   "val_share_mol_all_atoms_correct": 0.9997196130660311,
+   "seconds": 195.47463655471802
+  },
+  {
+   "epoch": 23,
+   "train_loss_nats_per_atom": 0.00021360021275891185,
+   "val_bits_per_mol_all": 0.010763889514725069,
+   "val_bits_per_mol_heavy": 0.0025095792144533753,
+   "val_acc_heavy_atoms": 0.9999760389328003,
+   "val_share_mol_all_atoms_correct": 0.9997897097995233,
+   "seconds": 204.34008526802063
+  },
+  {
+   "epoch": 24,
+   "train_loss_nats_per_atom": 4.5850468877173256e-07,
+   "val_bits_per_mol_all": 0.012937314184996234,
+   "val_bits_per_mol_heavy": 0.003368160026741124,
+   "val_acc_heavy_atoms": 0.9999679923057556,
+   "val_share_mol_all_atoms_correct": 0.9997196130660311,
+   "seconds": 213.21335291862488
+  },
+  {
+   "epoch": 25,
+   "train_loss_nats_per_atom": 3.3158811088268896e-06,
+   "val_bits_per_mol_all": 0.009922586147218863,
+   "val_bits_per_mol_heavy": 0.002606312541372844,
+   "val_acc_heavy_atoms": 0.9999679923057556,
+   "val_share_mol_all_atoms_correct": 0.9997196130660311,
+   "seconds": 222.11104726791382
+  },
+  {
+   "epoch": 26,
+   "train_loss_nats_per_atom": 4.2529838277793885e-06,
+   "val_bits_per_mol_all": 0.013173091402427253,
+   "val_bits_per_mol_heavy": 0.0031601781825329593,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 230.9845838546753
+  },
+  {
+   "epoch": 27,
+   "train_loss_nats_per_atom": 1.4073941434489257e-07,
+   "val_bits_per_mol_all": 0.013425253500987106,
+   "val_bits_per_mol_heavy": 0.003221390473376624,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 239.8360116481781
+  },
+  {
+   "epoch": 28,
+   "train_loss_nats_per_atom": 1.923269860233912e-07,
+   "val_bits_per_mol_all": 0.013764308524267039,
+   "val_bits_per_mol_heavy": 0.0033536740134859277,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 248.67276191711426
+  },
+  {
+   "epoch": 29,
+   "train_loss_nats_per_atom": 2.939395270518119e-07,
+   "val_bits_per_mol_all": 0.014018898340533765,
+   "val_bits_per_mol_heavy": 0.0034288453454366656,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 257.518835067749
+  },
+  {
+   "epoch": 30,
+   "train_loss_nats_per_atom": 8.689703947256329e-08,
+   "val_bits_per_mol_all": 0.014227905039906702,
+   "val_bits_per_mol_heavy": 0.0035064582432722635,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 266.3856122493744
+  },
+  {
+   "epoch": 31,
+   "train_loss_nats_per_atom": 2.8981800681560088e-08,
+   "val_bits_per_mol_all": 0.014431104487245222,
+   "val_bits_per_mol_heavy": 0.003563084998063803,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 275.26264929771423
+  },
+  {
+   "epoch": 32,
+   "train_loss_nats_per_atom": 6.284384113750803e-08,
+   "val_bits_per_mol_all": 0.014650402517567994,
+   "val_bits_per_mol_heavy": 0.003625784368859202,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 284.12873554229736
+  },
+  {
+   "epoch": 33,
+   "train_loss_nats_per_atom": 2.1047853682176765e-08,
+   "val_bits_per_mol_all": 0.01485055688016467,
+   "val_bits_per_mol_heavy": 0.0036796097748703874,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 293.00261521339417
+  },
+  {
+   "epoch": 34,
+   "train_loss_nats_per_atom": 1.1389614890111588e-08,
+   "val_bits_per_mol_all": 0.015037711127086064,
+   "val_bits_per_mol_heavy": 0.0037412418547349514,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 301.8536639213562
+  },
+  {
+   "epoch": 35,
+   "train_loss_nats_per_atom": 2.9252927537820278e-08,
+   "val_bits_per_mol_all": 0.015197132017242885,
+   "val_bits_per_mol_heavy": 0.0037801443140712473,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 310.7054531574249
+  },
+  {
+   "epoch": 36,
+   "train_loss_nats_per_atom": 1.322936005188069e-08,
+   "val_bits_per_mol_all": 0.015406000544123864,
+   "val_bits_per_mol_heavy": 0.003848402648659685,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 319.5402956008911
+  },
+  {
+   "epoch": 37,
+   "train_loss_nats_per_atom": 1.7957105769670616e-08,
+   "val_bits_per_mol_all": 0.015592921912306984,
+   "val_bits_per_mol_heavy": 0.003898520077212784,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 328.3852553367615
+  },
+  {
+   "epoch": 38,
+   "train_loss_nats_per_atom": 3.5689877934952374e-08,
+   "val_bits_per_mol_all": 0.015710770635321225,
+   "val_bits_per_mol_heavy": 0.003927424028812514,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 337.2224850654602
+  },
+  {
+   "epoch": 39,
+   "train_loss_nats_per_atom": 3.6166241504866e-09,
+   "val_bits_per_mol_all": 0.01587544303712389,
+   "val_bits_per_mol_heavy": 0.003984270793867648,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 346.0700192451477
+  },
+  {
+   "epoch": 40,
+   "train_loss_nats_per_atom": 1.013629738824684e-08,
+   "val_bits_per_mol_all": 0.015996612300303855,
+   "val_bits_per_mol_heavy": 0.0040305745599775265,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 354.8510537147522
+  },
+  {
+   "epoch": 41,
+   "train_loss_nats_per_atom": 1.3505520784642792e-09,
+   "val_bits_per_mol_all": 0.01610435379536227,
+   "val_bits_per_mol_heavy": 0.004056945876892673,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 363.79572224617004
+  },
+  {
+   "epoch": 42,
+   "train_loss_nats_per_atom": 2.7053872388854705e-09,
+   "val_bits_per_mol_all": 0.016212330556897064,
+   "val_bits_per_mol_heavy": 0.004098597452499082,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 372.6400306224823
+  },
+  {
+   "epoch": 43,
+   "train_loss_nats_per_atom": 2.863955350651537e-09,
+   "val_bits_per_mol_all": 0.01630520864890038,
+   "val_bits_per_mol_heavy": 0.0041276305844639505,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 381.454873085022
+  },
+  {
+   "epoch": 44,
+   "train_loss_nats_per_atom": 4.523212587161667e-09,
+   "val_bits_per_mol_all": 0.016370163807606225,
+   "val_bits_per_mol_heavy": 0.004146016892241423,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 390.28731536865234
+  },
+  {
+   "epoch": 45,
+   "train_loss_nats_per_atom": 3.665764404699179e-09,
+   "val_bits_per_mol_all": 0.016415669735058962,
+   "val_bits_per_mol_heavy": 0.004159312891932234,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 399.1093707084656
+  },
+  {
+   "epoch": 46,
+   "train_loss_nats_per_atom": 2.3928804866898478e-09,
+   "val_bits_per_mol_all": 0.016448043186604765,
+   "val_bits_per_mol_heavy": 0.004168394025826942,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 407.95646595954895
+  },
+  {
+   "epoch": 47,
+   "train_loss_nats_per_atom": 1.816246852567871e-09,
+   "val_bits_per_mol_all": 0.01646787384781647,
+   "val_bits_per_mol_heavy": 0.00417409906019939,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 416.81807947158813
+  },
+  {
+   "epoch": 48,
+   "train_loss_nats_per_atom": 2.260214045744208e-09,
+   "val_bits_per_mol_all": 0.016483326715927667,
+   "val_bits_per_mol_heavy": 0.004178427385548746,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 425.6825134754181
+  },
+  {
+   "epoch": 49,
+   "train_loss_nats_per_atom": 6.2162407469743e-10,
+   "val_bits_per_mol_all": 0.016483664407992496,
+   "val_bits_per_mol_heavy": 0.004178932201068968,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 434.5424704551697
+  },
+  {
+   "epoch": 50,
+   "train_loss_nats_per_atom": 1.8810116034218005e-09,
+   "val_bits_per_mol_all": 0.01648400271759927,
+   "val_bits_per_mol_heavy": 0.00417890531963745,
+   "val_acc_heavy_atoms": 0.9999840259552002,
+   "val_share_mol_all_atoms_correct": 0.9998598065330155,
+   "seconds": 443.4158687591553
+  }
+ ],
+ "stopped_early_by_time_budget": false,
+ "epochs_planned": 50,
+ "epochs_run": 50,
+ "seconds": 443.4160053730011,
+ "n_parameters": 464261,
+ "cfg_name": "A",
+ "cfg": {
+  "hidden": 128,
+  "layers": 6,
+  "nrbf": 64,
+  "cutoff": 5.0,
+  "batch": 128,
+  "lr": 0.0005
+ },
+ "device": "NVIDIA GH200 120GB",
+ "warmup_steps": 500,
+ "optimiser": "AdamW, linear warm-up then cosine decay to zero, gradient-norm clip 10"
+}

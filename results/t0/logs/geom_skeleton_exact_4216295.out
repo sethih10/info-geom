@@ -1,0 +1,60 @@
+NVIDIA GH200 120GB, 97871 MiB
+11:11:38 device cuda job 4216295
+11:11:44 start from pseudo-likelihood model lr=0.0003 wd=0.0 (full validation 9.0191 bits/mol); exact-likelihood training: lr=0.0003 wd=0.0 epochs=8
+11:11:50 elimination orders of the training molecules ready 12s
+11:11:51 epoch 0 (pseudo-likelihood model): val-subset 8.9941 bits/mol
+11:11:51   epoch 1 step 0/922 train exact 7.6060 bits/mol 0s
+11:11:57   epoch 1 step 200/922 train exact 8.5941 bits/mol 6s
+11:12:02   epoch 1 step 400/922 train exact 8.5456 bits/mol 11s
+11:12:08   epoch 1 step 600/922 train exact 8.5376 bits/mol 17s
+11:12:13   epoch 1 step 800/922 train exact 8.5171 bits/mol 22s
+11:12:17 epoch 1/8 train exact 8.5099 val-subset 8.9521 bits/mol (best 8.9521 at 1) 26s
+11:12:17   epoch 2 step 0/922 train exact 8.0865 bits/mol 0s
+11:12:22   epoch 2 step 200/922 train exact 8.2740 bits/mol 5s
+11:12:28   epoch 2 step 400/922 train exact 8.2749 bits/mol 11s
+11:12:33   epoch 2 step 600/922 train exact 8.2857 bits/mol 17s
+11:12:39   epoch 2 step 800/922 train exact 8.2798 bits/mol 22s
+11:12:43 epoch 2/8 train exact 8.2709 val-subset 8.8857 bits/mol (best 8.8857 at 2) 26s
+11:12:43   epoch 3 step 0/922 train exact 7.5758 bits/mol 0s
+11:12:48   epoch 3 step 200/922 train exact 8.0628 bits/mol 6s
+11:12:54   epoch 3 step 400/922 train exact 8.1097 bits/mol 11s
+11:12:59   epoch 3 step 600/922 train exact 8.1021 bits/mol 17s
+11:13:05   epoch 3 step 800/922 train exact 8.0938 bits/mol 22s
+11:13:08 epoch 3/8 train exact 8.0866 val-subset 8.6795 bits/mol (best 8.6795 at 3) 26s
+11:13:08   epoch 4 step 0/922 train exact 7.7322 bits/mol 0s
+11:13:14   epoch 4 step 200/922 train exact 7.8390 bits/mol 6s
+11:13:19   epoch 4 step 400/922 train exact 7.8801 bits/mol 11s
+11:13:25   epoch 4 step 600/922 train exact 7.8859 bits/mol 17s
+11:13:31   epoch 4 step 800/922 train exact 7.8767 bits/mol 22s
+11:13:34 epoch 4/8 train exact 7.8692 val-subset 8.5410 bits/mol (best 8.5410 at 4) 26s
+11:13:34   epoch 5 step 0/922 train exact 7.5521 bits/mol 0s
+11:13:40   epoch 5 step 200/922 train exact 7.6538 bits/mol 6s
+11:13:45   epoch 5 step 400/922 train exact 7.6398 bits/mol 11s
+11:13:51   epoch 5 step 600/922 train exact 7.6523 bits/mol 17s
+11:13:56   epoch 5 step 800/922 train exact 7.6479 bits/mol 22s
+11:14:00 epoch 5/8 train exact 7.6424 val-subset 8.3933 bits/mol (best 8.3933 at 5) 26s
+11:14:00   epoch 6 step 0/922 train exact 7.3468 bits/mol 0s
+11:14:05   epoch 6 step 200/922 train exact 7.4338 bits/mol 6s
+11:14:11   epoch 6 step 400/922 train exact 7.4479 bits/mol 11s
+11:14:16   epoch 6 step 600/922 train exact 7.4455 bits/mol 17s
+11:14:22   epoch 6 step 800/922 train exact 7.4368 bits/mol 22s
+11:14:25 epoch 6/8 train exact 7.4252 val-subset 8.2646 bits/mol (best 8.2646 at 6) 26s
+11:14:26   epoch 7 step 0/922 train exact 7.6451 bits/mol 0s
+11:14:31   epoch 7 step 200/922 train exact 7.2734 bits/mol 6s
+11:14:37   epoch 7 step 400/922 train exact 7.2669 bits/mol 11s
+11:14:42   epoch 7 step 600/922 train exact 7.2489 bits/mol 17s
+11:14:48   epoch 7 step 800/922 train exact 7.2542 bits/mol 22s
+11:14:51 epoch 7/8 train exact 7.2493 val-subset 8.1894 bits/mol (best 8.1894 at 7) 26s
+11:14:51   epoch 8 step 0/922 train exact 6.8214 bits/mol 0s
+11:14:57   epoch 8 step 200/922 train exact 7.1580 bits/mol 6s
+11:15:02   epoch 8 step 400/922 train exact 7.1623 bits/mol 11s
+11:15:08   epoch 8 step 600/922 train exact 7.1464 bits/mol 17s
+11:15:13   epoch 8 step 800/922 train exact 7.1441 bits/mol 22s
+11:15:17 epoch 8/8 train exact 7.1475 val-subset 8.1735 bits/mol (best 8.1735 at 8) 26s
+11:15:22 {"case": "ring of 5 atoms", "atoms": 5, "bonds": 5, "states": 4, "induced_width": 2, "max_abs_diff_one_body": 6.106226635438361e-16, "max_abs_diff_pair": 5.551115123125783e-16, "logZ_abs_diff": 1.7763568394002505e-15}
+11:15:22 {"case": "two fused 4-rings plus one substituent (7 atoms)", "atoms": 7, "bonds": 8, "states": 4, "induced_width": 2, "max_abs_diff_one_body": 1.3322676295501878e-15, "max_abs_diff_pair": 1.7763568394002505e-15, "logZ_abs_diff": 0.0}
+11:15:22 {"case": "tetrahedron K4 (width 3)", "atoms": 4, "bonds": 6, "states": 5, "induced_width": 3, "max_abs_diff_one_body": 2.3314683517128287e-15, "max_abs_diff_pair": 2.4424906541753444e-15, "logZ_abs_diff": 0.0}
+11:15:22 {"case": "norbornane skeleton (7 atoms, bridged)", "atoms": 7, "bonds": 8, "states": 4, "induced_width": 2, "max_abs_diff_one_body": 2.886579864025407e-15, "max_abs_diff_pair": 1.9984014443252818e-15, "logZ_abs_diff": 3.552713678800501e-15}
+11:15:22 {"case": "two separate pieces", "atoms": 5, "bonds": 4, "states": 4, "induced_width": 2, "max_abs_diff_one_body": 5.551115123125783e-16, "max_abs_diff_pair": 6.661338147750939e-16, "logZ_abs_diff": 1.7763568394002505e-15}
+11:15:22 {"experiment": "T0-i optional: pairwise model (b) trained on the exact likelihood, initialised from the selected pseudo-likelihood model", "eval_split": "test", "smoke": false, "seed": 0, "n_train": 235972, "n_val": 29249, "n_eval": 29668, "Q": 13, "initialised_from": {"lr": 0.0003, "wd": 0.0, "stopping_epoch": 36, "val_full_bits": 9.01912331208885}, "setting": {"lr": 0.0003, "wd": 0.0, "epochs": 8, "batch_size": 256, "grid": "none (single setting)"}, "stopping_epoch": 8, "val_subset_bits": 8.17346525661627, "val_full_bits": 8.198398009749603, "val_full_pl_bits": 7.440433138980741, "params": 908475, "train_seconds": 205.70391273498535, "nll_bits": {"all": {"mean": 8.19727456102591, "se": 0.0364631692968922, "n": 29668, "bits_per_heavy_atom": 0.32969883624582513, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 7.672584866727513, "se": 0.04287289628490295, "n": 21449, "bits_per_heavy_atom": 0.3087064973774528, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 9.56654932109481, "se": 0.06701332983957999, "n": 8219, "bits_per_heavy_atom": 0.3844112098859795, "mean_heavy_atoms": 24.886239201849374}}, "pseudo_likelihood_bits": {"all": {"mean": 7.415944355516872, "se": 0.03582893707781907, "n": 29668, "bits_per_heavy_atom": 0.2982733109005082, "mean_heavy_atoms": 24.862916273425913}, "orbit_eq_1": {"mean": 6.913058590504948, "se": 0.04232347262260819, "n": 21449, "bits_per_heavy_atom": 0.27814695317278715, "mean_heavy_atoms": 24.853979206489814}, "orbit_gt_1": {"mean": 8.728317731078468, "se": 0.06509848738036345, "n": 8219, "bits_per_heavy_atom": 0.35072867620873144, "mean_heavy_atoms": 24.886239201849374}}, "too_wide_for_exact_evaluation": 0, "orbit_level": {"note": "Added after the QM9 results were seen. This model is symmetric by construction, so the orbit-level bits are computed here by the identity NLL - log2(orbit size) (verified by explicit evaluation for the pairwise model of the main run), on the molecules with at most 64 distinct orbit members.", "n_covered": 29667, "orbit_level_bits": {"all": {"mean": 7.875435995884099, "se": 0.03611426468441109, "n": 29667}, "orbit_eq_1": {"mean": 7.672584866727513, "se": 0.04287289628490295, "n": 21449}, "orbit_gt_1": {"mean": 8.404877936657961, "se": 0.06655177514329659, "n": 8218}}}, "sample_valence_ok_share": 0.998280976135904, "observed_valence_ok_share": 0.9982135634353512, "job_ids": ["4216295"]}
+11:15:22 wrote /scratch/project_2001912/sethih1/extra-projects/nii-graph/info-geom/results/t0/geom_skeleton_exact.json

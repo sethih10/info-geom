@@ -1,0 +1,161 @@
+{
+ "ising_4x4": [
+  {
+   "K": 0.1,
+   "kl_bits": -1.473099635828306e-15,
+   "max_coupling_error": 3.139849491518021e-13
+  },
+  {
+   "K": 0.3,
+   "kl_bits": 2.579511383322864e-15,
+   "max_coupling_error": 6.113006692956818e-12
+  },
+  {
+   "K": 0.44068679350977147,
+   "kl_bits": -1.5558842951434184e-15,
+   "max_coupling_error": 6.963873921961294e-13
+  },
+  {
+   "K": 0.6,
+   "kl_bits": -2.4996120650882562e-15,
+   "max_coupling_error": 3.616456718953822e-12
+  },
+  {
+   "K": 0.8,
+   "kl_bits": 2.6193153687220688e-15,
+   "max_coupling_error": 4.61051579191813e-08
+  }
+ ],
+ "phi4_3x3": [
+  {
+   "m2": -6.0,
+   "kl_bits": 5.396201981390322e-12,
+   "max_coupling_error": 1.5728697531740723,
+   "action_in_basis_residual": 3.743352294804936e-10,
+   "n_features": 14,
+   "converged": true,
+   "moment_mismatch": 9.503505638031429e-12,
+   "max_logprob_error_on_mass": 6.0021552847899784e-05,
+   "prob_site_at_outer_level": 0.0003120988619346411,
+   "bond_coupling_fitted": 1.4553328137352577,
+   "bond_coupling_action": 2.0000000000031357
+  },
+  {
+   "m2": -4.0,
+   "kl_bits": 2.1323517806857246e-12,
+   "max_coupling_error": 3.968143811982285,
+   "action_in_basis_residual": 4.879012749370304e-10,
+   "n_features": 14,
+   "converged": true,
+   "moment_mismatch": 6.834886232049813e-10,
+   "max_logprob_error_on_mass": 0.004108019280526065,
+   "prob_site_at_outer_level": 1.302689397604357e-05,
+   "bond_coupling_fitted": 0.9038118329560512,
+   "bond_coupling_action": 2.0000000000016347
+  },
+  {
+   "m2": -2.0,
+   "kl_bits": 9.144527517010898e-11,
+   "max_coupling_error": 6.029945000237184,
+   "action_in_basis_residual": 6.035349997546291e-10,
+   "n_features": 14,
+   "converged": true,
+   "moment_mismatch": 4.489832992489105e-10,
+   "max_logprob_error_on_mass": 0.036294414498105,
+   "prob_site_at_outer_level": 1.7758773080721818e-07,
+   "bond_coupling_fitted": 0.3960124869006781,
+   "bond_coupling_action": 2.000000000002198
+  },
+  {
+   "m2": 0.0,
+   "kl_bits": 1.8792502105902066e-12,
+   "max_coupling_error": 7.337210844466645,
+   "action_in_basis_residual": 6.880469527459354e-10,
+   "n_features": 14,
+   "converged": true,
+   "moment_mismatch": 1.0128532587674512e-11,
+   "max_logprob_error_on_mass": 0.0008579767761531798,
+   "prob_site_at_outer_level": 2.743088967498946e-10,
+   "bond_coupling_fitted": 0.6729397476768162,
+   "bond_coupling_action": 2.0000000000019065
+  }
+ ]
+}
+ising L=4 K=0.1000 D1=0.0073 share_2=0.999972 share_4=1.000000
+ising L=4 K=0.1500 D1=0.0399 share_2=0.999882 share_4=1.000000
+ising L=4 K=0.2000 D1=0.1404 share_2=0.999717 share_4=1.000000
+ising L=4 K=0.2500 D1=0.3909 share_2=0.999511 share_4=1.000000
+ising L=4 K=0.3000 D1=0.9190 share_2=0.999332 share_4=1.000000
+ising L=4 K=0.3500 D1=1.8240 share_2=0.999237 share_4=1.000000
+ising L=4 K=0.4000 D1=3.0117 share_2=0.999250 share_4=1.000000
+ising L=4 K=0.4407 D1=3.9841 share_2=0.999327 share_4=1.000000
+ising L=4 K=0.4500 D1=4.1892 share_2=0.999350 share_4=1.000000
+ising L=4 K=0.5000 D1=5.1221 share_2=0.999497 share_4=1.000000
+ising L=4 K=0.5500 D1=5.7681 share_2=0.999647 share_4=1.000000
+ising L=4 K=0.6000 D1=6.1903 share_2=0.999770 share_4=1.000000
+ising L=4 K=0.6500 D1=6.4626 share_2=0.999858 share_4=1.000000
+ising L=4 K=0.7000 D1=6.6395 share_2=0.999916 share_4=1.000000
+ising L=4 K=0.7500 D1=6.7559 share_2=0.999952 share_4=1.000000
+ising L=4 K=0.8000 D1=6.8336 share_2=0.999973 share_4=1.000000
+ising L=6 K=0.1000 D1=0.0132 share_2=0.999965 share_4=1.000000
+ising L=6 K=0.1500 D1=0.0684 share_2=0.999846 share_4=1.000000
+ising L=6 K=0.2000 D1=0.2263 share_2=0.999613 share_4=1.000000
+ising L=6 K=0.2500 D1=0.6024 share_2=0.999315 share_4=1.000000
+ising L=6 K=0.3000 D1=1.4474 share_2=0.999093 share_4=1.000000
+ising L=6 K=0.3500 D1=3.2633 share_2=0.999084 share_4=1.000000
+ising L=6 K=0.4000 D1=6.4186 share_2=0.999269 share_4=1.000000
+ising L=6 K=0.4407 D1=9.3581 share_2=0.999471 share_4=1.000000
+ising L=6 K=0.4500 D1=9.9750 share_2=0.999517 share_4=1.000000
+ising L=6 K=0.5000 D1=12.6143 share_2=0.999724 share_4=1.000000
+ising L=6 K=0.5500 D1=14.2294 share_2=0.999855 share_4=1.000000
+ising L=6 K=0.6000 D1=15.2012 share_2=0.999926 share_4=1.000000
+ising L=6 K=0.6500 D1=15.8070 share_2=0.999962 share_4=1.000000
+ising L=6 K=0.7000 D1=16.1975 share_2=0.999981 share_4=1.000000
+ising L=6 K=0.7500 D1=16.4551 share_2=0.999990 share_4=1.000000
+ising L=6 K=0.8000 D1=16.6276 share_2=0.999995 share_4=1.000000
+phi4 L=4 m2=+0.0 D1=0.0164 share_2=0.992739
+phi4 L=4 m2=-0.5 D1=0.0498 share_2=0.994402
+phi4 L=4 m2=-1.0 D1=0.1625 share_2=0.996986
+phi4 L=4 m2=-1.5 D1=0.5703 share_2=0.999300
+phi4 L=4 m2=-2.0 D1=1.8238 share_2=0.999788
+phi4 L=4 m2=-2.5 D1=3.8276 share_2=0.999444
+phi4 L=4 m2=-3.0 D1=5.2318 share_2=0.999445
+phi4 L=4 m2=-3.5 D1=5.9227 share_2=0.999633
+phi4 L=4 m2=-4.0 D1=6.2807 share_2=0.999766
+phi4 L=4 m2=-4.5 D1=6.4895 share_2=0.999840
+phi4 L=4 m2=-5.0 D1=6.6226 share_2=0.999883
+phi4 L=4 m2=-5.5 D1=6.7127 share_2=0.999912
+phi4 L=4 m2=-6.0 D1=6.7762 share_2=0.999932
+{
+ "ising_L4": {
+  "min_share_2": 0.9992372965075822,
+  "at": 0.35,
+  "all_ge_0.95": true
+ },
+ "ising_L6": {
+  "min_share_2": 0.9990839071198995,
+  "at": 0.35,
+  "all_ge_0.95": true
+ },
+ "phi4_L4": {
+  "min_share_2": 0.9927388298742607,
+  "at": 0.0,
+  "all_ge_0.95": true
+ },
+ "outcome": "pairs suffice after coarse-graining",
+ "ising_L6_min_within_0.1_of_Kc": true,
+ "fisher_peak_ising_L4": {
+  "K": 0.36,
+  "fisher_per_site": 5.546402998459538
+ },
+ "fisher_peak_ising_L6": {
+  "K": 0.39,
+  "fisher_per_site": 6.33032862938797
+ },
+ "all_fits_converged": true,
+ "n_rows_not_converged": 0,
+ "part_a_pass": false,
+ "part_a_pass_ising": true,
+ "part_a_phi4_kl_pass": true,
+ "part_a_phi4_couplings_pass": false
+}

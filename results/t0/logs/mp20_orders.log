@@ -1,0 +1,15 @@
+B: all two-body lam 0.3: val 14.387 bits, 150 sweeps, mismatch 1.1e-06, 30s
+B: all two-body lam 0.5: val 14.260 bits, 150 sweeps, mismatch 1.5e-08, 31s
+B: all two-body lam 0.7: val 14.380 bits, 122 sweeps, mismatch 9.1e-10, 21s
+B: all two-body lam 0.9: val 14.752 bits, 73 sweeps, mismatch 9.6e-10, 15s
+B: all two-body {'lam': 0.5, 'val_bits': 14.259764818368767, 'test_nll_bits': 14.359984312483313, 'test_sem': 0.0857257064336624, 'sweeps': 150, 'n_marginal_cells': 32307}
+C: type with each site pair lam 0.3: val 14.617 bits, 61 sweeps, mismatch 8.9e-10, 7s
+C: type with each site pair lam 0.5: val 14.335 bits, 33 sweeps, mismatch 7.6e-10, 3s
+C: type with each site pair lam 0.7: val 14.325 bits, 20 sweeps, mismatch 8.6e-10, 2s
+C: type with each site pair lam 0.9: val 14.615 bits, 10 sweeps, mismatch 9.3e-10, 1s
+C: type with each site pair {'lam': 0.7, 'val_bits': 14.324606557195569, 'test_nll_bits': 14.422429443713412, 'test_sem': 0.07796679187159176, 'sweeps': 20, 'n_marginal_cells': 760416}
+D: all three-body lam 0.3: val 16.571 bits, 150 sweeps, mismatch 4.0e-07, 21s
+D: all three-body lam 0.5: val 15.837 bits, 150 sweeps, mismatch 2.4e-07, 21s
+D: all three-body lam 0.7: val 15.372 bits, 150 sweeps, mismatch 6.1e-08, 25s
+D: all three-body lam 0.9: val 15.075 bits, 150 sweeps, mismatch 1.5e-09, 23s
+D: all three-body {'lam': 0.9, 'val_bits': 15.075194451912731, 'test_nll_bits': 15.226204533182138, 'test_sem': 0.08221076174764984, 'sweeps': 150, 'n_marginal_cells': 1465385}

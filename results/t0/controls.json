@@ -1,0 +1,8203 @@
+{
+ "part1": [
+  {
+   "n": 6,
+   "m": 1,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 6,
+   "m": 2,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 6,
+   "m": 3,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 6,
+   "m": 4,
+   "trials": 200,
+   "frac_exact2": 0.99,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9966666666666666,
+   "min_share2": 0.6666666666666595
+  },
+  {
+   "n": 6,
+   "m": 5,
+   "trials": 200,
+   "frac_exact2": 0.88,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9661217989487986,
+   "min_share2": 0.7012776249685938
+  },
+  {
+   "n": 6,
+   "m": 6,
+   "trials": 200,
+   "frac_exact2": 0.835,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9558814276155349,
+   "min_share2": 0.49561043359190954
+  },
+  {
+   "n": 6,
+   "m": 7,
+   "trials": 200,
+   "frac_exact2": 0.545,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.8759843106431775,
+   "min_share2": 0.3224633879154798
+  },
+  {
+   "n": 6,
+   "m": 8,
+   "trials": 200,
+   "frac_exact2": 0.385,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.8199075026767778,
+   "min_share2": 0.203519304443176
+  },
+  {
+   "n": 8,
+   "m": 1,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 8,
+   "m": 2,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 8,
+   "m": 3,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 8,
+   "m": 4,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 8,
+   "m": 5,
+   "trials": 200,
+   "frac_exact2": 0.975,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9957247343765403,
+   "min_share2": 0.8289893750616054
+  },
+  {
+   "n": 8,
+   "m": 6,
+   "trials": 200,
+   "frac_exact2": 0.87,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9795789126687763,
+   "min_share2": 0.6410081452354309
+  },
+  {
+   "n": 8,
+   "m": 7,
+   "trials": 200,
+   "frac_exact2": 0.82,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9721185721033422,
+   "min_share2": 0.6759708343833455
+  },
+  {
+   "n": 8,
+   "m": 8,
+   "trials": 200,
+   "frac_exact2": 0.53,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9207352526632997,
+   "min_share2": 0.3719547267939427
+  },
+  {
+   "n": 10,
+   "m": 1,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 10,
+   "m": 2,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 10,
+   "m": 3,
+   "trials": 200,
+   "frac_exact2": 1.0,
+   "frac_exact4": 1.0,
+   "mean_share2": 1.0,
+   "min_share2": 1.0
+  },
+  {
+   "n": 10,
+   "m": 4,
+   "trials": 200,
+   "frac_exact2": 0.995,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9992857142857143,
+   "min_share2": 0.8571428571428585
+  },
+  {
+   "n": 10,
+   "m": 5,
+   "trials": 200,
+   "frac_exact2": 0.985,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9982030741551594,
+   "min_share2": 0.8802049436772894
+  },
+  {
+   "n": 10,
+   "m": 6,
+   "trials": 200,
+   "frac_exact2": 0.985,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9984411626586556,
+   "min_share2": 0.8960775105770347
+  },
+  {
+   "n": 10,
+   "m": 7,
+   "trials": 200,
+   "frac_exact2": 0.945,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.9948461828455518,
+   "min_share2": 0.8615869557588424
+  },
+  {
+   "n": 10,
+   "m": 8,
+   "trials": 200,
+   "frac_exact2": 0.855,
+   "frac_exact4": 1.0,
+   "mean_share2": 0.987026113575272,
+   "min_share2": 0.8635560483902469
+  }
+ ],
+ "part2": [
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.5326081307424444,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.7798978865841752,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.7499999999965907,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.7798978865841701,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 32,
+   "total_bits": 3.0,
+   "share": {
+    "2": 0.25162916738782215,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 8,
+   "total_bits": 5.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 8,
+   "total_bits": 5.0,
+   "share": {
+    "2": 0.7999999999991122,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 32,
+   "total_bits": 3.0,
+   "share": {
+    "2": 0.5016793972552934,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.5326081307424444,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.7798978865841752,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.7500000000000018,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 16,
+   "total_bits": 4.0,
+   "share": {
+    "2": 0.779897886584165,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 8,
+   "total_bits": 5.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 4,
+   "total_bits": 6.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 8 sites",
+   "n": 8,
+   "size": 2,
+   "total_bits": 7.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7491334872337725,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8067312598478189,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7711985815541271,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8900287784071556,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7711985815541686,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.39925333902901694,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.5055927182996085,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5922526834680052,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153328832,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.420553226063242,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153328888,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8067312598478631,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7452636734185444,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.39925333902901694,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.4986568221621525,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.27921384704617724,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.6562209696266207,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7726628250383804,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.469650609805609,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 0.7983881714360177,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.4765168668488173,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.42010226345844764,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5480789488377732,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.5164162357670052,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7880767945534491,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5480789488377741,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5555079090375568,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.0764181028915533,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7711985815541548,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.39925333902901666,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.4820799016513006,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8900287784071776,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8080660019645176,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7298892683389504,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.2238896293210678,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7393901264770669,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153328114,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8900287784071446,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5922526834680061,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.0764181028915533,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.49865682216214924,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.48207990165125103,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.6251572552329054,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.420553226063242,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.25879038077360983,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.6969975529682954,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7298892683389567,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.32733487066068334,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5480789488377737,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.4820799016512973,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.3992533390290164,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.6562209696266239,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.17942025748951063,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5970463927900206,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.49865682216214924,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 0.8116511639142487,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.8627586431748046,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5970463927900956,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7880767945534204,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 8,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.8888888888888901,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5375064020771435,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.5055927182996087,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5922526834680052,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.36344681653733585,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7726628250381813,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5480789488377741,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.17942025748951063,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153328832,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.469650609805609,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.48207990165119596,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7183065656372124,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7452636734193147,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7726628250382477,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.36344681653733585,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153148118,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 0.7983881714360225,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.5164162357670052,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5555079090375568,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.4765168668488173,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.5922526834680061,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7491334872337725,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7711985815540802,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.49865682216215557,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8067312598477526,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7298892683389504,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.6251572552329054,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.73939012647707,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.6969975529682537,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153327396,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.8441162657881189,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8651389153208615,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 6,
+   "total_bits": 9.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 6,
+   "total_bits": 9.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.862758643176134,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 48,
+   "total_bits": 6.415037499278844,
+   "share": {
+    "2": 0.7298892683389504,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8900287784039261,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8080660019646061,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.8067312598446559,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 0.7726628250382919,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 12,
+   "total_bits": 8.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 24,
+   "total_bits": 7.415037499278844,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 4,
+   "total_bits": 10.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "ring, 12 sites",
+   "n": 12,
+   "size": 2,
+   "total_bits": 11.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8383494355729333,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7807675720177812,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8300393202699813,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5837180285004218,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.926632628602548,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8150597938928783,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5808213415523612,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7807675720177668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5073563175634302,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48644151589167484,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5859302135650548,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5684649275988244,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4665409875552644,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.23659276116706726,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5856828463816388,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9036269774971794,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2661668563129507,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7526229650250131,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5728411593749825,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6088991045257647,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7239985995117068,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.7300285218168784,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.35578308046539775,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8181818181818127,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43190424920448284,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347153,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.651598739560536,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.43462331266249504,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7739581424805339,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 8,
+   "total_bits": 13.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.8442027090625688,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.6086430435748281,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6079164910008514,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.45750932114997017,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5837180285004218,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8030313739985662,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4837403122977785,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5474507726272251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5196810515114331,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3732286728808389,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.23659276116706726,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.35578308046539775,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.1220405055513477,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6496901708058397,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6016803695040782,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.40029459027007364,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4318195439737984,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3331879255508856,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5808213415523608,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2661668563129507,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5859302135650704,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.34118261147353124,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4318195439737984,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.12200697832600893,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.13729556874526616,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.226608595043587,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4433745568825592,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7899673698001403,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.676554560584183,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24329541405383281,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5432791408281188,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.30407223692675434,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.1032759170545332,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5076797634243368,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.45750932114997056,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5196810515114331,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2138831840237312,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.46654098755526463,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3557830804653979,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.1220405055513477,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43004060421528123,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4837403122977785,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44763392023125803,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.13729556874526616,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4837956797421914,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.431904249204483,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6394319446848196,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43190424920448284,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.12200697832600893,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4433745568825592,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.1032759170545332,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7526229650250131,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.45374761169543243,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.30407223692675434,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538272,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.30685873972450295,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.226608595043587,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6349001080986849,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5076797634243368,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24329541405383281,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.45374761169469435,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5723501113890714,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48697375917956487,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538272,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.312076456652697,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8181818181818127,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3752664080149426,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6470735710400086,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5684649275988245,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.22610862969707513,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2661668563129507,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3557830804653979,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6394319446848196,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.35578308046539736,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5526225308409668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.38646100200233374,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.46654098755526463,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548319388,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5728411593749827,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.40333121039528386,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5294430732107007,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.27740129480239734,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.651598739560532,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.33773976721344834,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5723501113890714,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.23659276116706726,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548319388,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.40333121039593994,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4057204949336924,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.27740129480239734,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4346233126624991,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347153,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4829147918472167,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5956234573620383,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7109706328201263,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.585682846381639,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5928198246750627,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7239985995117022,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43286556371516877,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8813023325194251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347236,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9118467036334018,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5478642670398634,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6909987212765729,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5781951763910351,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6417545140604255,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.20983100045785696,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.535350965748707,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383029002,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4213813286886847,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.9170648073397741,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3732286728808393,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48379567974219917,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.30685873972450295,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3331879255508856,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.226608595043587,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6417545140604357,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.20983100045785696,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3291530952133319,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3752664080149426,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2661668563129507,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.34118261147353124,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.20451590889299787,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.22610862969707513,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.13729556874526616,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48379567974219917,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538272,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038537,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.15140178421169082,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383029002,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21247719128990306,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4213813286886847,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.543306982995898,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.47425585974005013,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.312076456652697,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5432791408281239,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5688245333007205,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398547362022,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6349001080986798,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4346233126624991,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.1032759170545332,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538206,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21247719128990306,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.40606274799714176,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4057204949336924,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.15140178421169082,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.2216177972542918,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5723501113880105,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24329541405383304,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.45374761169469435,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398547362022,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.38075916980383595,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8011839386540228,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.48291479184722125,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347236,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9298587905950381,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 8,
+   "total_bits": 13.0,
+   "share": {
+    "2": 0.9230769230709215,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6520726868849656,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.9266326286025462,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5474507726272251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.7731852901605326,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4002945902700734,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5856828463816396,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43004060421528817,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6496901708058351,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5491208107539742,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.6086430435748281,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.45750932114997017,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.226608595043587,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.45750932114997056,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44763392023125803,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3732286728808389,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.48291479184722125,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.15140178421169082,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.2138831840237312,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538206,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.7731852901605326,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5491208107539742,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347153,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4319042492044826,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.818181818181809,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5474507726272251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6496901708058442,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43286556371516877,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5723501113880105,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.43004060421528817,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8300393202699774,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5073563175634302,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3557830804653979,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.7300285218168412,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5837180285004218,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5859302135650548,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.40333121039528386,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4033312103959194,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.9266326291258924,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.6666666666660959,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.690998721276577,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8640943810696164,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8171104774841919,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3291530952133319,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6491649125401708,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5353509657487068,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.8362178356000813,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5478642670398634,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6909987212765648,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.543306982995898,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6417545140604306,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5075784349964272,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.818181818181809,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4837956797421812,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6470735710400086,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5526225308409668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538272,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.38646100200233374,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5474507726272251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6909987212765648,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4300406042152722,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5433069829959071,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8030313739985253,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4837403123282895,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.35578308046539736,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.30685873972450317,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.15140178421169082,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.33773976721344834,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 4,
+   "total_bits": 14.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038537,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.2216177972542918,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.38646100200233374,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.20451590889299787,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.23659276116706726,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.1220405055513477,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548319334,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24932002191107827,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383028956,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21247719128990306,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3736895033545298,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24329541405383304,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.38075916980383595,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.27740129480239734,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6394319446847603,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5454545454545431,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.91666666568729,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5841129750121988,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6016803695040782,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.43181954397379796,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.20451590889299787,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.815059793892134,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5808213415523608,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4318195439737984,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.13729556874526616,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48644151589167484,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5995863852418071,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6662070947131189,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3736895033545298,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9036269774805764,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.30407223692675434,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.38075916980383595,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7526229650250086,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9036269774805784,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5728411593749825,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5432791408281239,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038537,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.1032759170545332,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.48697375917956487,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548319334,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.24932002191107827,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6349001080986798,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.312076456652697,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538206,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.7272727272721046,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.312076456652697,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6394319446847603,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.45374761169540934,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5995863852418071,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3736895033545298,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.30407223692675434,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.6088991045254245,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5999999999999973,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8754887502162874,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5841129750121988,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5781951763910351,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5196810515114605,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7090107606095566,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6662070947131462,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383028956,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383028956,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21247719128990306,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4213813286886843,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3736895033545298,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5688245333007205,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548312313,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6666666666666637,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3807591698038486,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7090107606095566,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6662070947131462,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383029002,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.676554560583805,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383028956,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5999999999999973,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.2216177972542918,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.8616541669070471,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5526225308409668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347153,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7239985995117022,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.21409414654538206,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5956234573620383,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.466540987555264,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.1220405055513477,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3557830804653979,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.3023697539582868,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.40606274799714176,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.651598739560532,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.27740129480239734,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5294430732107007,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.8011839386540228,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5454545454545431,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.5526225308409668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7899673698001676,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.3732286728808389,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5076797634243368,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7109706328201508,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.38646100200233335,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5856828463816394,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6496901708058351,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5928198246750627,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5920398548312313,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.4213813286886843,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6417545140604153,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.4829147918472167,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5433069829959071,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.5837180285004215,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5728411593749825,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5859302135650599,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7739581424805339,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.43462331266249504,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.651598739560536,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5432791408281188,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.8813023325194251,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.4837403123282895,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347195,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5808213415523612,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.5196810515114605,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.30685873972450295,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.5076797634243368,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6927829425567155,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7239985995117068,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.47425585974005013,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 256,
+   "total_bits": 8.0,
+   "share": {
+    "2": 0.6349001080986747,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7375986705347195,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.44337455688255883,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6392844383029002,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.7526229650250131,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.9166666666592148,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.9170648073533648,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.8442027090625449,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 128,
+   "total_bits": 9.0,
+   "share": {
+    "2": 0.6079164910008514,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.838349435572933,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7807675720177668,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 64,
+   "total_bits": 10.0,
+   "share": {
+    "2": 0.7807675720177853,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9118467036350532,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 16,
+   "total_bits": 12.0,
+   "share": {
+    "2": 0.9266326286025462,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 8,
+   "total_bits": 13.0,
+   "share": {
+    "2": 0.9230769230769064,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.9036269774805784,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 32,
+   "total_bits": 11.0,
+   "share": {
+    "2": 0.929858790621467,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 8,
+   "total_bits": 13.0,
+   "share": {
+    "2": 0.9230769230769064,
+    "4": 1.0
+   },
+   "exact": {
+    "2": false,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 8,
+   "total_bits": 13.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  },
+  {
+   "cell": "square torus, 4x4",
+   "n": 16,
+   "size": 2,
+   "total_bits": 15.0,
+   "share": {
+    "2": 1.0,
+    "4": 1.0
+   },
+   "exact": {
+    "2": true,
+    "4": true
+   }
+  }
+ ],
+ "seed": 0
+}

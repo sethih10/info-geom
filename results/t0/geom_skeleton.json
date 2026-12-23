@@ -1,0 +1,3486 @@
+{
+ "experiment": "T0-i GEOM-Drugs elements from the unlabelled skeleton",
+ "eval_split": "test",
+ "smoke": false,
+ "seed": 0,
+ "n_molecules_prepared": 314222,
+ "n_unique": 294889,
+ "n_train": 235972,
+ "n_val": 29249,
+ "n_val_subset_for_stopping": 5000,
+ "n_eval": 29668,
+ "states": [
+  "B",
+  "C",
+  "N",
+  "O",
+  "F",
+  "Si",
+  "P",
+  "S",
+  "Cl",
+  "Br",
+  "I",
+  "Bi",
+  "reserved (unseen element)"
+ ],
+ "Q": 13,
+ "eval_atoms_with_unseen_element": 0,
+ "eval_molecules_with_unseen_element": 0,
+ "n_eval_orbit_eq_1": 21449,
+ "n_eval_orbit_gt_1": 8219,
+ "mean_log2_orbit": 0.32126769500421654,
+ "mean_heavy_atoms": 24.862916273425913,
+ "total_heavy_atoms": 737633,
+ "uniform_bits_per_heavy_atom": {
+  "over_elements_seen_in_training": 3.584962500721156,
+  "over_model_states_including_reserved": 3.700439718141092
+ },
+ "uniform_bits_per_molecule": 89.1326224988017,
+ "reference_train_element_frequency": {
+  "all": {
+   "mean": 32.69298763250903,
+   "se": 0.05574550914416475,
+   "n": 29668,
+   "bits_per_heavy_atom": 1.3149297239701558,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 32.34294755169155,
+   "se": 0.06556075930441974,
+   "n": 21449,
+   "bits_per_heavy_atom": 1.3013186855506116,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 33.606481937589216,
+   "se": 0.10525735814603288,
+   "n": 8219,
+   "bits_per_heavy_atom": 1.3504041998877765,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "reference_train_element_frequency_given_degree": {
+  "all": {
+   "mean": 26.240783528252138,
+   "se": 0.04353239221454017,
+   "n": 29668,
+   "bits_per_heavy_atom": 1.0554185695544864,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 25.979423762773465,
+   "se": 0.05115261896724664,
+   "n": 21449,
+   "bits_per_heavy_atom": 1.0452822683616707,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 26.922850155548893,
+   "se": 0.082430463149291,
+   "n": 8219,
+   "bits_per_heavy_atom": 1.0818368310768376,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "observed_valence_ok_share": 0.9982135634353512,
+ "valence_rule": "skeleton degree <= 4 (C, Si), 3 (N, B), 2 (O), 1 (F, Cl, Br, I), 6 (S), 5 (P); other states unconstrained",
+ "network": "sparse GIN, 5 layers, hidden 256, residual + LayerNorm, input = skeleton degree embedding (ar: plus embedding of the element already placed or a mask token)",
+ "pair_scope": "one-body tables and pair tables on bonded pairs only; trained by pseudo-likelihood; evaluated with exact log Z by variable elimination (min-fill order, float64), induced width at most 5",
+ "ar_training": "8 prefixes sampled per molecule per step; evaluation over every position",
+ "grid": [
+  {
+   "lr": 0.001,
+   "wd": 0.0
+  },
+  {
+   "lr": 0.001,
+   "wd": 0.01
+  },
+  {
+   "lr": 0.0003,
+   "wd": 0.0
+  },
+  {
+   "lr": 0.0003,
+   "wd": 0.01
+  }
+ ],
+ "epochs": 40,
+ "batch_size": 256,
+ "optimiser": "AdamW, cosine learning-rate decay to 0, gradient-norm clip 5, loss in nats per heavy atom",
+ "selection": "stopping epoch: lowest exact bits/molecule on the fixed validation subset; setting: lowest exact bits/molecule on the full validation split at the stopping epoch; test evaluated once per model",
+ "models": {
+  "indep": {
+   "selected": {
+    "lr": 0.0003,
+    "wd": 0.01,
+    "stopping_epoch": 40,
+    "val_full_bits": 10.283307050029855,
+    "val_subset_bits": 10.345925532337189
+   },
+   "params": 733714,
+   "train_seconds_selected_setting": 1941.7084860801697,
+   "train_seconds_whole_grid": 7766.1105625629425,
+   "eval_seconds": 0.35713982582092285,
+   "nll_bits": {
+    "all": {
+     "mean": 10.323287771950918,
+     "se": 0.04092950221707936,
+     "n": 29668,
+     "bits_per_heavy_atom": 0.4152082426060654,
+     "mean_heavy_atoms": 24.862916273425913
+    },
+    "orbit_eq_1": {
+     "mean": 9.78317844817093,
+     "se": 0.04793738233738812,
+     "n": 21449,
+     "bits_per_heavy_atom": 0.39362624257834605,
+     "mean_heavy_atoms": 24.853979206489814
+    },
+    "orbit_gt_1": {
+     "mean": 11.73280290587925,
+     "se": 0.0764451194317351,
+     "n": 8219,
+     "bits_per_heavy_atom": 0.471457451273206,
+     "mean_heavy_atoms": 24.886239201849374
+    }
+   },
+   "sample_valence_ok_share": 0.9983483888364568,
+   "sample_valence_ok_share_by_orbit": {
+    "orbit_eq_1": 0.9983216000745956,
+    "orbit_gt_1": 0.9984182990631464
+   },
+   "sample_identical_to_observed_share": 0.03296481057031145,
+   "sample_reserved_state_atoms": 0,
+   "grid": [
+    {
+     "lr": 0.001,
+     "wd": 0.0,
+     "stopping_epoch": 35,
+     "val_subset_bits": 10.354781518943627,
+     "val_full_bits": 10.338700394094294,
+     "val_full_pl_bits": null,
+     "train_seconds": 1940.823275089264,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 14.714562196416844,
+       "seconds": 54.00793194770813
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 13.419386803033547,
+       "seconds": 107.43201231956482
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 12.760200667999964,
+       "seconds": 161.20645475387573
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 12.509968357208468,
+       "seconds": 214.59391283988953
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 12.137920006167866,
+       "seconds": 268.35384821891785
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 11.930374424241943,
+       "seconds": 321.7589273452759
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 11.753319881813828,
+       "seconds": 375.49112915992737
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 11.541126965182306,
+       "seconds": 428.90601420402527
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 11.545537432117062,
+       "seconds": 482.6436905860901
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 11.445094814704033,
+       "seconds": 536.1089189052582
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 11.300768909794105,
+       "seconds": 589.5878455638885
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 11.234165288180014,
+       "seconds": 621.1013696193695
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 11.134441661803862,
+       "seconds": 648.39111495018
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 11.005889593179335,
+       "seconds": 675.718893289566
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 10.972085001489937,
+       "seconds": 702.9654302597046
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 10.93018947938899,
+       "seconds": 755.2274193763733
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 10.838456357196726,
+       "seconds": 808.6067912578583
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 10.87897577474688,
+       "seconds": 862.4656896591187
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 10.79758106435318,
+       "seconds": 915.9624361991882
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 10.746167537876556,
+       "seconds": 969.8507170677185
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 10.700307247737717,
+       "seconds": 1023.2356245517731
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 10.66141588940902,
+       "seconds": 1077.1263873577118
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 10.60410740215311,
+       "seconds": 1130.6493980884552
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 10.561523958168236,
+       "seconds": 1184.438886165619
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 10.551223690030104,
+       "seconds": 1237.9064917564392
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 10.514554128374973,
+       "seconds": 1291.3752102851868
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 10.500147441447794,
+       "seconds": 1324.0249500274658
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 10.47506093140317,
+       "seconds": 1351.358488559723
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 10.423780498744481,
+       "seconds": 1378.731906414032
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 10.447326552125622,
+       "seconds": 1406.1279680728912
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 10.405664389970815,
+       "seconds": 1459.4897799491882
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 10.378830093365147,
+       "seconds": 1512.6471259593964
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 10.381054150870142,
+       "seconds": 1566.2443091869354
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 10.369555157550177,
+       "seconds": 1619.5596730709076
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 10.354781518943627,
+       "seconds": 1673.2591795921326
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 10.362412444810735,
+       "seconds": 1726.6114294528961
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 10.358255221010788,
+       "seconds": 1780.302752494812
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 10.359155536982671,
+       "seconds": 1833.7152607440948
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 10.356499776724895,
+       "seconds": 1887.4051995277405
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 10.356551833767535,
+       "seconds": 1940.823275089264
+      }
+     ]
+    },
+    {
+     "lr": 0.001,
+     "wd": 0.01,
+     "stopping_epoch": 39,
+     "val_subset_bits": 10.37546336091955,
+     "val_full_bits": 10.317322072844103,
+     "val_full_pl_bits": null,
+     "train_seconds": 1941.8853433132172,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 14.8780687233631,
+       "seconds": 53.96401858329773
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 13.446922326808073,
+       "seconds": 107.2603690624237
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 12.778689418037462,
+       "seconds": 160.99413776397705
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 12.463829669609463,
+       "seconds": 214.45491433143616
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 12.12829374207476,
+       "seconds": 268.169935464859
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 11.882934450197116,
+       "seconds": 321.55081033706665
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 11.73255145522286,
+       "seconds": 375.2917649745941
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 11.60628776403316,
+       "seconds": 428.69383668899536
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 11.472164730030979,
+       "seconds": 482.41345381736755
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 11.417214677663276,
+       "seconds": 535.8664972782135
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 11.303214371461374,
+       "seconds": 589.3223898410797
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 11.249771765775213,
+       "seconds": 620.9517049789429
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 11.129807929179616,
+       "seconds": 648.2543535232544
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 11.101975613443498,
+       "seconds": 675.581848859787
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 11.001809124328506,
+       "seconds": 702.8757162094116
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 10.91831585844956,
+       "seconds": 756.8250575065613
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 10.923663976551728,
+       "seconds": 810.2359929084778
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 10.884743516355035,
+       "seconds": 864.0492625236511
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 10.796164397388338,
+       "seconds": 917.5001497268677
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 10.780928110781325,
+       "seconds": 971.3555030822754
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 10.747998744691035,
+       "seconds": 1024.7830200195312
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 10.707260162047826,
+       "seconds": 1078.6706173419952
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 10.667097718692544,
+       "seconds": 1132.2126457691193
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 10.625421292484925,
+       "seconds": 1186.0444231033325
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 10.589054847340323,
+       "seconds": 1239.5171570777893
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 10.532054698791372,
+       "seconds": 1292.976866722107
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 10.503007530764709,
+       "seconds": 1324.6202447414398
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 10.495562402944998,
+       "seconds": 1351.9462530612946
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 10.476371167831635,
+       "seconds": 1379.3494691848755
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 10.46867303455831,
+       "seconds": 1406.5656440258026
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 10.429908028028088,
+       "seconds": 1460.5261616706848
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 10.42502926028677,
+       "seconds": 1513.6799659729004
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 10.393593404298796,
+       "seconds": 1567.2820584774017
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 10.391700519985188,
+       "seconds": 1620.6262373924255
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 10.379773991761834,
+       "seconds": 1674.348177909851
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 10.386795880499697,
+       "seconds": 1727.6852040290833
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 10.379151996596864,
+       "seconds": 1781.3885464668274
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 10.378749383593803,
+       "seconds": 1834.7892751693726
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 10.37546336091955,
+       "seconds": 1888.4765276908875
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 10.375777127169151,
+       "seconds": 1941.8853433132172
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.0,
+     "stopping_epoch": 40,
+     "val_subset_bits": 10.330426658728136,
+     "val_full_bits": 10.294741044075447,
+     "val_full_pl_bits": null,
+     "train_seconds": 1941.6934580802917,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 15.429001061845023,
+       "seconds": 53.63556718826294
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 13.986002049807587,
+       "seconds": 106.792720079422
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 13.224614467532069,
+       "seconds": 160.52941393852234
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 12.782119784265545,
+       "seconds": 213.93188619613647
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 12.410158570244672,
+       "seconds": 267.6851816177368
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 12.15862121279487,
+       "seconds": 321.0737020969391
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 11.946887817047967,
+       "seconds": 374.83534264564514
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 11.73396638808461,
+       "seconds": 428.2763259410858
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 11.692443015691861,
+       "seconds": 481.9893457889557
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 11.516004962996716,
+       "seconds": 535.468489408493
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 11.386428798011668,
+       "seconds": 588.9202048778534
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 11.374952616099668,
+       "seconds": 620.7411954402924
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 11.205782101240917,
+       "seconds": 648.0343236923218
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 11.145745148133626,
+       "seconds": 675.3626058101654
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 11.077095683278332,
+       "seconds": 702.7361888885498
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 10.984559500482643,
+       "seconds": 756.4720146656036
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 10.930890627000647,
+       "seconds": 809.8295059204102
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 10.904478925136381,
+       "seconds": 863.6464283466339
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 10.818545089642402,
+       "seconds": 917.1300301551819
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 10.795069703328435,
+       "seconds": 971.0414555072784
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 10.770207901488812,
+       "seconds": 1024.4587161540985
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 10.71976254704475,
+       "seconds": 1078.3533766269684
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 10.666771077073388,
+       "seconds": 1131.862149477005
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 10.648688303432216,
+       "seconds": 1185.644701719284
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 10.606659824673207,
+       "seconds": 1239.1160147190094
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 10.5317398626991,
+       "seconds": 1292.5549068450928
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 10.509251184313428,
+       "seconds": 1324.4151055812836
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 10.491563182977275,
+       "seconds": 1351.7423408031464
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 10.468639778504944,
+       "seconds": 1379.1349215507507
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 10.439268575281472,
+       "seconds": 1406.4101815223694
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 10.409167233398458,
+       "seconds": 1460.323832988739
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 10.394977856621137,
+       "seconds": 1513.4526672363281
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 10.368491483242153,
+       "seconds": 1567.046033859253
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 10.351963011065733,
+       "seconds": 1620.372470855713
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 10.350976714090496,
+       "seconds": 1674.0696654319763
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 10.343394289853004,
+       "seconds": 1727.412781715393
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 10.332441054797645,
+       "seconds": 1781.1116862297058
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 10.333577163707556,
+       "seconds": 1834.543122291565
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 10.330850222386331,
+       "seconds": 1888.266203403473
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 10.330426658728136,
+       "seconds": 1941.6934580802917
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.01,
+     "stopping_epoch": 40,
+     "val_subset_bits": 10.345925532337189,
+     "val_full_bits": 10.283307050029855,
+     "val_full_pl_bits": null,
+     "train_seconds": 1941.7084860801697,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 15.636942737502311,
+       "seconds": 53.64233374595642
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 13.986049470655544,
+       "seconds": 106.89057683944702
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 13.284076370593835,
+       "seconds": 160.62605905532837
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 12.714694528898077,
+       "seconds": 214.0437662601471
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 12.329329600633319,
+       "seconds": 267.79344868659973
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 12.221162368046553,
+       "seconds": 321.21553111076355
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 11.9223507005268,
+       "seconds": 374.9713456630707
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 11.739313966824321,
+       "seconds": 428.3630907535553
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 11.700714105435301,
+       "seconds": 482.09552001953125
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 11.435631091708322,
+       "seconds": 535.5835602283478
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 11.376071493057438,
+       "seconds": 589.0362057685852
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 11.31835298291549,
+       "seconds": 620.8038165569305
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 11.184029230994103,
+       "seconds": 648.0988781452179
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 11.109211614969688,
+       "seconds": 675.4278798103333
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 11.080582113760336,
+       "seconds": 702.8215637207031
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 10.999583204930776,
+       "seconds": 756.4517850875854
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 10.957550631442242,
+       "seconds": 809.8205604553223
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 10.897504852945413,
+       "seconds": 863.6568462848663
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 10.818868659599955,
+       "seconds": 917.1059589385986
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 10.813987625249474,
+       "seconds": 971.0143613815308
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 10.826892529194252,
+       "seconds": 1024.4308593273163
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 10.764233710813976,
+       "seconds": 1078.3166813850403
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 10.68711906194713,
+       "seconds": 1131.838722705841
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 10.682467962566745,
+       "seconds": 1185.6323428153992
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 10.60091721017563,
+       "seconds": 1239.1082758903503
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 10.538287649190412,
+       "seconds": 1292.5521268844604
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 10.52260939072664,
+       "seconds": 1324.446021080017
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 10.493278125382089,
+       "seconds": 1351.8104524612427
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 10.482986790613856,
+       "seconds": 1379.1863627433777
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 10.463789892604234,
+       "seconds": 1406.4750435352325
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 10.41994309773695,
+       "seconds": 1460.3185725212097
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 10.4084100400512,
+       "seconds": 1513.486777305603
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 10.380967171534177,
+       "seconds": 1567.0740325450897
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 10.368771327585021,
+       "seconds": 1620.4275228977203
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 10.356311671875067,
+       "seconds": 1674.1456241607666
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 10.361932405935123,
+       "seconds": 1727.4959580898285
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 10.349091929451967,
+       "seconds": 1781.1742770671844
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 10.34970293133024,
+       "seconds": 1834.5862083435059
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 10.34641506827475,
+       "seconds": 1888.2828285694122
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 10.345925532337189,
+       "seconds": 1941.7084860801697
+      }
+     ]
+    }
+   ]
+  },
+  "pair": {
+   "selected": {
+    "lr": 0.0003,
+    "wd": 0.0,
+    "stopping_epoch": 36,
+    "val_full_bits": 9.01912331208885,
+    "val_subset_bits": 8.994095019473223
+   },
+   "params": 908475,
+   "train_seconds_selected_setting": 1965.3446152210236,
+   "train_seconds_whole_grid": 7861.4168174266815,
+   "eval_seconds": 2.2473528385162354,
+   "nll_bits": {
+    "all": {
+     "mean": 9.049412481357132,
+     "se": 0.04013506063410324,
+     "n": 29668,
+     "bits_per_heavy_atom": 0.363972286349585,
+     "mean_heavy_atoms": 24.862916273425913
+    },
+    "orbit_eq_1": {
+     "mean": 8.358365031955527,
+     "se": 0.04616395367695338,
+     "n": 21449,
+     "bits_per_heavy_atom": 0.336298866371185,
+     "mean_heavy_atoms": 24.853979206489814
+    },
+    "orbit_gt_1": {
+     "mean": 10.85282855900831,
+     "se": 0.07699522011221191,
+     "n": 8219,
+     "bits_per_heavy_atom": 0.43609757468705046,
+     "mean_heavy_atoms": 24.886239201849374
+    }
+   },
+   "sample_valence_ok_share": 0.9971349602265067,
+   "sample_valence_ok_share_by_orbit": {
+    "orbit_eq_1": 0.9969695556902419,
+    "orbit_gt_1": 0.9975666139433021
+   },
+   "sample_identical_to_observed_share": 0.0544357556963732,
+   "sample_reserved_state_atoms": 0,
+   "grid": [
+    {
+     "lr": 0.001,
+     "wd": 0.0,
+     "stopping_epoch": 23,
+     "val_subset_bits": 9.4040560315868,
+     "val_full_bits": 9.43876588108917,
+     "val_full_pl_bits": 7.77997353308039,
+     "train_seconds": 1966.5185759067535,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 13.423879605489644,
+       "seconds": 55.65506076812744,
+       "val_subset_pl_bits": 11.833996360924598
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 12.035187223598749,
+       "seconds": 110.37863183021545,
+       "val_subset_pl_bits": 10.50095303471563
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 11.336001576873981,
+       "seconds": 165.61966633796692,
+       "val_subset_pl_bits": 9.860666038336495
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 10.870095084275203,
+       "seconds": 220.37927055358887,
+       "val_subset_pl_bits": 9.421666420446446
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 10.655598694285736,
+       "seconds": 275.5144670009613,
+       "val_subset_pl_bits": 9.200476024073279
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 10.514659329926198,
+       "seconds": 330.2627739906311,
+       "val_subset_pl_bits": 9.046129432871695
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 10.36139359370526,
+       "seconds": 385.3122835159302,
+       "val_subset_pl_bits": 8.830167870962361
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 10.234132072343128,
+       "seconds": 439.8510420322418,
+       "val_subset_pl_bits": 8.737354803947479
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 10.096194075366872,
+       "seconds": 494.8692045211792,
+       "val_subset_pl_bits": 8.567112722808618
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 9.971900548795006,
+       "seconds": 549.382865190506,
+       "val_subset_pl_bits": 8.489340042417863
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 9.967550896494425,
+       "seconds": 601.471432685852,
+       "val_subset_pl_bits": 8.422203158289788
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 9.80672451890923,
+       "seconds": 629.9532413482666,
+       "val_subset_pl_bits": 8.30414433791289
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 9.801015983342834,
+       "seconds": 658.4782695770264,
+       "val_subset_pl_bits": 8.301431993956284
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 9.662109841279488,
+       "seconds": 686.9574420452118,
+       "val_subset_pl_bits": 8.13373624089829
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 9.626260908973029,
+       "seconds": 709.9080243110657,
+       "val_subset_pl_bits": 8.108405398642414
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 9.622219569817837,
+       "seconds": 765.4896559715271,
+       "val_subset_pl_bits": 8.045868239623738
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 9.650013421651263,
+       "seconds": 820.3225634098053,
+       "val_subset_pl_bits": 8.056535192539933
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 9.506968044723427,
+       "seconds": 875.6040782928467,
+       "val_subset_pl_bits": 7.939396907411891
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 9.466137155526908,
+       "seconds": 930.3929724693298,
+       "val_subset_pl_bits": 7.904724477808728
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 9.508733161970644,
+       "seconds": 985.6525511741638,
+       "val_subset_pl_bits": 7.877221325237357
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 9.463714403809334,
+       "seconds": 1040.4403612613678,
+       "val_subset_pl_bits": 7.8540839572267
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 9.41988993877518,
+       "seconds": 1095.6007571220398,
+       "val_subset_pl_bits": 7.793564588131021
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 9.4040560315868,
+       "seconds": 1150.2762291431427,
+       "val_subset_pl_bits": 7.772706695951379
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 9.40457415733512,
+       "seconds": 1205.255630016327,
+       "val_subset_pl_bits": 7.764409099338961
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 9.446755577310695,
+       "seconds": 1259.8094928264618,
+       "val_subset_pl_bits": 7.733816579153096
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 9.435377818778015,
+       "seconds": 1311.940470457077,
+       "val_subset_pl_bits": 7.737357671289338
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 9.427404817211258,
+       "seconds": 1340.4819605350494,
+       "val_subset_pl_bits": 7.727943023547192
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 9.449586097844447,
+       "seconds": 1369.007393836975,
+       "val_subset_pl_bits": 7.675002852317838
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 9.41799252321781,
+       "seconds": 1397.5425262451172,
+       "val_subset_pl_bits": 7.676501285022043
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 9.490172350290267,
+       "seconds": 1420.048701286316,
+       "val_subset_pl_bits": 7.678727467284718
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 9.412379366625226,
+       "seconds": 1475.6712846755981,
+       "val_subset_pl_bits": 7.638955892052791
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 9.454884123991656,
+       "seconds": 1530.5695390701294,
+       "val_subset_pl_bits": 7.642433573994863
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 9.488062904457143,
+       "seconds": 1585.6441793441772,
+       "val_subset_pl_bits": 7.628821986527696
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 9.485496550727689,
+       "seconds": 1640.3660762310028,
+       "val_subset_pl_bits": 7.617393405791326
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 9.532972280180172,
+       "seconds": 1695.4733200073242,
+       "val_subset_pl_bits": 7.628642637342104
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 9.519955997987719,
+       "seconds": 1750.1124594211578,
+       "val_subset_pl_bits": 7.628465892213021
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 9.531207200000889,
+       "seconds": 1805.174394607544,
+       "val_subset_pl_bits": 7.628394546655225
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 9.548166212842583,
+       "seconds": 1859.8932163715363,
+       "val_subset_pl_bits": 7.6344002770566775
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 9.536071326806251,
+       "seconds": 1914.968854188919,
+       "val_subset_pl_bits": 7.6292839223747695
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 9.535438465291477,
+       "seconds": 1966.5185759067535,
+       "val_subset_pl_bits": 7.629661045978364
+      }
+     ]
+    },
+    {
+     "lr": 0.001,
+     "wd": 0.01,
+     "stopping_epoch": 25,
+     "val_subset_bits": 9.311836532205254,
+     "val_full_bits": 9.339585228720123,
+     "val_full_pl_bits": 7.69540296013301,
+     "train_seconds": 1964.3741636276245,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 13.380275390627384,
+       "seconds": 55.53846764564514,
+       "val_subset_pl_bits": 11.845290241983179
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 12.077604105006696,
+       "seconds": 110.4687979221344,
+       "val_subset_pl_bits": 10.584388430390849
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 11.416665907445271,
+       "seconds": 165.6398570537567,
+       "val_subset_pl_bits": 9.916133326601063
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 10.976695504840414,
+       "seconds": 220.4759418964386,
+       "val_subset_pl_bits": 9.543757791612498
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 10.655982962398435,
+       "seconds": 275.6634304523468,
+       "val_subset_pl_bits": 9.191348268211737
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 10.52700061264007,
+       "seconds": 330.4020926952362,
+       "val_subset_pl_bits": 9.038232870080215
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 10.36080700412892,
+       "seconds": 385.5817778110504,
+       "val_subset_pl_bits": 8.871820536583193
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 10.254151048575341,
+       "seconds": 440.24981665611267,
+       "val_subset_pl_bits": 8.75826057742123
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 10.103488733126234,
+       "seconds": 495.33684635162354,
+       "val_subset_pl_bits": 8.656914216461988
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 9.980940071114857,
+       "seconds": 549.9926905632019,
+       "val_subset_pl_bits": 8.517922878643777
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 9.890967692486488,
+       "seconds": 601.7243475914001,
+       "val_subset_pl_bits": 8.423053105967664
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 9.827001661172028,
+       "seconds": 630.2837886810303,
+       "val_subset_pl_bits": 8.336081483330025
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 9.798793557175813,
+       "seconds": 658.8568468093872,
+       "val_subset_pl_bits": 8.285894466697684
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 9.685846680372222,
+       "seconds": 687.4076883792877,
+       "val_subset_pl_bits": 8.162415652632781
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 9.687138961224166,
+       "seconds": 710.0937552452087,
+       "val_subset_pl_bits": 8.16077678829236
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 9.580848947140371,
+       "seconds": 765.7506430149078,
+       "val_subset_pl_bits": 8.10974746339243
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 9.6129642990149,
+       "seconds": 820.6272206306458,
+       "val_subset_pl_bits": 8.039541170118941
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 9.61263644427751,
+       "seconds": 875.8398869037628,
+       "val_subset_pl_bits": 8.028684761884277
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 9.512802112174109,
+       "seconds": 930.6508920192719,
+       "val_subset_pl_bits": 7.979884742970964
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 9.500703416615073,
+       "seconds": 985.9333176612854,
+       "val_subset_pl_bits": 7.914655955142388
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 9.480105013677237,
+       "seconds": 1040.631353855133,
+       "val_subset_pl_bits": 7.890868831159036
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 9.42454561916494,
+       "seconds": 1095.824313879013,
+       "val_subset_pl_bits": 7.831921180351617
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 9.348789515729257,
+       "seconds": 1150.5312457084656,
+       "val_subset_pl_bits": 7.793296674897943
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 9.373321284822637,
+       "seconds": 1205.5242919921875,
+       "val_subset_pl_bits": 7.755786282265588
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 9.311836532205254,
+       "seconds": 1260.0664594173431,
+       "val_subset_pl_bits": 7.710447540722603
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 9.337533736194318,
+       "seconds": 1312.1552648544312,
+       "val_subset_pl_bits": 7.732514934074672
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 9.333566861234788,
+       "seconds": 1340.6970031261444,
+       "val_subset_pl_bits": 7.715328917196504
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 9.357642768256,
+       "seconds": 1369.2204477787018,
+       "val_subset_pl_bits": 7.67099215307389
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 9.362996736471626,
+       "seconds": 1397.751377105713,
+       "val_subset_pl_bits": 7.694543059061769
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 9.319649559146862,
+       "seconds": 1420.2319526672363,
+       "val_subset_pl_bits": 7.623316969026286
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 9.333585855014071,
+       "seconds": 1475.612027645111,
+       "val_subset_pl_bits": 7.61891455093464
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 9.365721800184462,
+       "seconds": 1530.301816701889,
+       "val_subset_pl_bits": 7.635040488188629
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 9.387996823480755,
+       "seconds": 1585.1479926109314,
+       "val_subset_pl_bits": 7.631053121995751
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 9.35265423157026,
+       "seconds": 1639.475635766983,
+       "val_subset_pl_bits": 7.601541150663991
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 9.37896973777506,
+       "seconds": 1694.1369795799255,
+       "val_subset_pl_bits": 7.609978135737349
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 9.376796512514609,
+       "seconds": 1748.3847076892853,
+       "val_subset_pl_bits": 7.609421201721206
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 9.408421383690083,
+       "seconds": 1803.0822851657867,
+       "val_subset_pl_bits": 7.6161675307262255
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 9.409744970431648,
+       "seconds": 1857.3998312950134,
+       "val_subset_pl_bits": 7.613515518023615
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 9.406361214613725,
+       "seconds": 1912.0211262702942,
+       "val_subset_pl_bits": 7.612936420680568
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 9.406008689287464,
+       "seconds": 1964.3741636276245,
+       "val_subset_pl_bits": 7.612900419051065
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.0,
+     "stopping_epoch": 36,
+     "val_subset_bits": 8.994095019473223,
+     "val_full_bits": 9.01912331208885,
+     "val_full_pl_bits": 7.457049009078552,
+     "train_seconds": 1965.3446152210236,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 13.836042576212858,
+       "seconds": 55.57869863510132,
+       "val_subset_pl_bits": 12.306757238114512
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 12.556779273825907,
+       "seconds": 110.46473979949951,
+       "val_subset_pl_bits": 11.06011273231848
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 11.670389519902065,
+       "seconds": 165.66774940490723,
+       "val_subset_pl_bits": 10.188315847204981
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 11.424117623519257,
+       "seconds": 220.54986000061035,
+       "val_subset_pl_bits": 9.931398087139714
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 10.983576433808919,
+       "seconds": 275.7473864555359,
+       "val_subset_pl_bits": 9.480543845158703
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 10.702664737856571,
+       "seconds": 330.50895619392395,
+       "val_subset_pl_bits": 9.205281138669111
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 10.43258966448195,
+       "seconds": 385.7305316925049,
+       "val_subset_pl_bits": 8.969600847961363
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 10.341522483609149,
+       "seconds": 440.3396029472351,
+       "val_subset_pl_bits": 8.86805492318022
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 10.272101339434078,
+       "seconds": 495.42467761039734,
+       "val_subset_pl_bits": 8.785253123421521
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 10.089982920990733,
+       "seconds": 550.0803756713867,
+       "val_subset_pl_bits": 8.608441438710813
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 9.97526053417856,
+       "seconds": 601.781252861023,
+       "val_subset_pl_bits": 8.463128773537738
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 9.808875246136996,
+       "seconds": 630.3206923007965,
+       "val_subset_pl_bits": 8.347449594540286
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 9.768665793652035,
+       "seconds": 658.8864109516144,
+       "val_subset_pl_bits": 8.299204452726181
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 9.646913070347836,
+       "seconds": 687.4509291648865,
+       "val_subset_pl_bits": 8.138436470635092
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 9.773635393271224,
+       "seconds": 710.0932304859161,
+       "val_subset_pl_bits": 8.231963126387729
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 9.581178682882426,
+       "seconds": 761.7096660137177,
+       "val_subset_pl_bits": 8.103916903268948
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 9.532732764547859,
+       "seconds": 815.9675812721252,
+       "val_subset_pl_bits": 8.044566547931334
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 9.440024678775783,
+       "seconds": 870.6864631175995,
+       "val_subset_pl_bits": 7.951920530366824
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 9.38250362484991,
+       "seconds": 925.0676028728485,
+       "val_subset_pl_bits": 7.940368401668649
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 9.351198753874145,
+       "seconds": 979.7948844432831,
+       "val_subset_pl_bits": 7.858777152183544
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 9.443819948773621,
+       "seconds": 1034.0954701900482,
+       "val_subset_pl_bits": 7.847133689630413
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 9.26965294192037,
+       "seconds": 1088.9412705898285,
+       "val_subset_pl_bits": 7.761158707772048
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 9.26086774925581,
+       "seconds": 1143.3294832706451,
+       "val_subset_pl_bits": 7.7574309059787065
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 9.256727333474965,
+       "seconds": 1198.0947842597961,
+       "val_subset_pl_bits": 7.74275714351676
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 9.172255027935611,
+       "seconds": 1252.4497900009155,
+       "val_subset_pl_bits": 7.657712563215089
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 9.086509837234466,
+       "seconds": 1306.8667573928833,
+       "val_subset_pl_bits": 7.615529863460467
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 9.110857922010064,
+       "seconds": 1336.5212326049805,
+       "val_subset_pl_bits": 7.593584335619278
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 9.09547194170626,
+       "seconds": 1364.853370666504,
+       "val_subset_pl_bits": 7.562280153130759
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 9.078826632928013,
+       "seconds": 1393.1987307071686,
+       "val_subset_pl_bits": 7.550280032594899
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 9.08031935654038,
+       "seconds": 1418.772957086563,
+       "val_subset_pl_bits": 7.531377081484901
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 9.029581776777876,
+       "seconds": 1474.4682681560516,
+       "val_subset_pl_bits": 7.503382309710071
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 9.029176099095718,
+       "seconds": 1529.3996105194092,
+       "val_subset_pl_bits": 7.488513652029641
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 9.042677517086188,
+       "seconds": 1584.5911202430725,
+       "val_subset_pl_bits": 7.480319214669577
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 9.007387358436256,
+       "seconds": 1639.3438563346863,
+       "val_subset_pl_bits": 7.46234478438566
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 9.013743030141208,
+       "seconds": 1694.3792262077332,
+       "val_subset_pl_bits": 7.452449982687761
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 8.994095019473223,
+       "seconds": 1749.0531759262085,
+       "val_subset_pl_bits": 7.442583154743379
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 9.008548090409484,
+       "seconds": 1804.0521597862244,
+       "val_subset_pl_bits": 7.443935948366128
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 9.00169964972237,
+       "seconds": 1858.7554004192352,
+       "val_subset_pl_bits": 7.437921774857899
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 9.000005237498451,
+       "seconds": 1913.782499074936,
+       "val_subset_pl_bits": 7.435912553195109
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 9.000116738168899,
+       "seconds": 1965.3446152210236,
+       "val_subset_pl_bits": 7.436006225551233
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.01,
+     "stopping_epoch": 36,
+     "val_subset_bits": 9.062717655931753,
+     "val_full_bits": 9.07274806546171,
+     "val_full_pl_bits": 7.472094337997002,
+     "train_seconds": 1965.17946267128,
+     "job_id": "4214408,4214675,4214895",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 13.921603324321984,
+       "seconds": 55.006004095077515,
+       "val_subset_pl_bits": 12.351911583420575
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 12.399387402202194,
+       "seconds": 109.39408111572266,
+       "val_subset_pl_bits": 10.918245234560032
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 11.740618555181905,
+       "seconds": 164.11015009880066,
+       "val_subset_pl_bits": 10.257613674158145
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 11.353296474087713,
+       "seconds": 218.3992795944214,
+       "val_subset_pl_bits": 9.884848721846822
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 10.945954509323576,
+       "seconds": 273.0522801876068,
+       "val_subset_pl_bits": 9.473478190374191
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 10.651436027340646,
+       "seconds": 327.3367385864258,
+       "val_subset_pl_bits": 9.196740974041207
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 10.434565272551565,
+       "seconds": 381.9950315952301,
+       "val_subset_pl_bits": 9.037482368179298
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 10.31063512344816,
+       "seconds": 436.2209916114807,
+       "val_subset_pl_bits": 8.852691557698957
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 10.220367825036718,
+       "seconds": 490.9227545261383,
+       "val_subset_pl_bits": 8.757482586613627
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 10.087668985924337,
+       "seconds": 545.311895608902,
+       "val_subset_pl_bits": 8.640940036617327
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 9.958479323353199,
+       "seconds": 599.4311738014221,
+       "val_subset_pl_bits": 8.492946493548352
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 9.915660095209033,
+       "seconds": 627.6768822669983,
+       "val_subset_pl_bits": 8.46127178687896
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 9.794844510598265,
+       "seconds": 655.9601619243622,
+       "val_subset_pl_bits": 8.347997249355045
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 9.67506508580788,
+       "seconds": 684.2262117862701,
+       "val_subset_pl_bits": 8.201424821765265
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 9.815935303776595,
+       "seconds": 708.6996467113495,
+       "val_subset_pl_bits": 8.27847377752226
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 9.587153785183132,
+       "seconds": 764.1889524459839,
+       "val_subset_pl_bits": 8.125211763942737
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 9.53363126114035,
+       "seconds": 819.0062680244446,
+       "val_subset_pl_bits": 8.077296210210022
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 9.478231648182682,
+       "seconds": 874.1916236877441,
+       "val_subset_pl_bits": 8.020292898806662
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 9.459893131244922,
+       "seconds": 928.998204946518,
+       "val_subset_pl_bits": 7.982917126477322
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 9.399716814745329,
+       "seconds": 984.1775240898132,
+       "val_subset_pl_bits": 7.907270693509327
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 9.468090227635033,
+       "seconds": 1038.8172826766968,
+       "val_subset_pl_bits": 7.900896517648563
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 9.357044988189184,
+       "seconds": 1093.8794662952423,
+       "val_subset_pl_bits": 7.839047257175884
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 9.309847917461713,
+       "seconds": 1148.43879032135,
+       "val_subset_pl_bits": 7.81362624697235
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 9.285027829521383,
+       "seconds": 1203.2833280563354,
+       "val_subset_pl_bits": 7.783854081537525
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 9.240594950463937,
+       "seconds": 1257.6641573905945,
+       "val_subset_pl_bits": 7.7338355008539335
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 9.170279536319608,
+       "seconds": 1310.2173166275024,
+       "val_subset_pl_bits": 7.67556019332312
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 9.19820228577035,
+       "seconds": 1338.680106639862,
+       "val_subset_pl_bits": 7.655858629958058
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 9.192755519840901,
+       "seconds": 1367.0985827445984,
+       "val_subset_pl_bits": 7.641551141151191
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 9.157454463505674,
+       "seconds": 1395.4609608650208,
+       "val_subset_pl_bits": 7.601759438285184
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 9.153819886228542,
+       "seconds": 1418.463124513626,
+       "val_subset_pl_bits": 7.586049041336821
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 9.09279485860897,
+       "seconds": 1474.210825920105,
+       "val_subset_pl_bits": 7.55177052422205
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 9.099658234411233,
+       "seconds": 1529.0337386131287,
+       "val_subset_pl_bits": 7.54556032807719
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 9.113921988382165,
+       "seconds": 1584.2666108608246,
+       "val_subset_pl_bits": 7.5290136057626835
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 9.077850164423262,
+       "seconds": 1639.1407277584076,
+       "val_subset_pl_bits": 7.50947603193709
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 9.0855749504061,
+       "seconds": 1694.2600030899048,
+       "val_subset_pl_bits": 7.507770184335654
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 9.062717655931753,
+       "seconds": 1748.9617574214935,
+       "val_subset_pl_bits": 7.497900899666106
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 9.072172167273102,
+       "seconds": 1804.053087234497,
+       "val_subset_pl_bits": 7.498613368272327
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 9.072869166556124,
+       "seconds": 1858.7048411369324,
+       "val_subset_pl_bits": 7.494579393292291
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 9.070387329834604,
+       "seconds": 1913.7847244739532,
+       "val_subset_pl_bits": 7.491597043268774
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 9.0690522930169,
+       "seconds": 1965.17946267128,
+       "val_subset_pl_bits": 7.491367542580681
+      }
+     ]
+    }
+   ],
+   "pseudo_likelihood_bits": {
+    "all": {
+     "mean": 7.4322414160914265,
+     "se": 0.036873966954090606,
+     "n": 29668,
+     "bits_per_heavy_atom": 0.2989287875306561,
+     "mean_heavy_atoms": 24.862916273425913
+    },
+    "orbit_eq_1": {
+     "mean": 6.936676643210012,
+     "se": 0.043670075007349624,
+     "n": 21449,
+     "bits_per_heavy_atom": 0.2790972256627109,
+     "mean_heavy_atoms": 24.853979206489814
+    },
+    "orbit_gt_1": {
+     "mean": 8.725509309209018,
+     "se": 0.06668986706425493,
+     "n": 8219,
+     "bits_per_heavy_atom": 0.3506158258159231,
+     "mean_heavy_atoms": 24.886239201849374
+    }
+   },
+   "too_wide_for_exact_evaluation": 0,
+   "induced_width_histogram": {
+    "1": 76,
+    "2": 29245,
+    "3": 346,
+    "4": 1
+   },
+   "sampling": "exact ancestral sampling through the elimination order"
+  },
+  "ar": {
+   "selected": {
+    "lr": 0.001,
+    "wd": 0.01,
+    "stopping_epoch": 40,
+    "val_full_bits": 4.532238164573857,
+    "val_subset_bits": 4.50164654816268
+   },
+   "params": 737298,
+   "train_seconds_selected_setting": 3206.3604073524475,
+   "train_seconds_whole_grid": 12826.459170103073,
+   "eval_seconds": 6.575864553451538,
+   "nll_bits": {
+    "all": {
+     "mean": 4.523647968557119,
+     "se": 0.028178061841808492,
+     "n": 29668,
+     "bits_per_heavy_atom": 0.1819435788951316,
+     "mean_heavy_atoms": 24.862916273425913
+    },
+    "orbit_eq_1": {
+     "mean": 4.43404879236991,
+     "se": 0.03282032028104187,
+     "n": 21449,
+     "bits_per_heavy_atom": 0.17840397931982263,
+     "mean_heavy_atoms": 24.853979206489814
+    },
+    "orbit_gt_1": {
+     "mean": 4.757473583600242,
+     "se": 0.054779906457990905,
+     "n": 8219,
+     "bits_per_heavy_atom": 0.19116884415571717,
+     "mean_heavy_atoms": 24.886239201849374
+    }
+   },
+   "sample_valence_ok_share": 0.9981124443845221,
+   "sample_valence_ok_share_by_orbit": {
+    "orbit_eq_1": 0.9979486223133945,
+    "orbit_gt_1": 0.9985399683659812
+   },
+   "sample_identical_to_observed_share": 0.2082715383578266,
+   "sample_reserved_state_atoms": 0,
+   "grid": [
+    {
+     "lr": 0.001,
+     "wd": 0.0,
+     "stopping_epoch": 40,
+     "val_subset_bits": 4.519544200343372,
+     "val_full_bits": 4.556252344047047,
+     "val_full_pl_bits": null,
+     "train_seconds": 3207.1052289009094,
+     "job_id": "4214408,4214675,4214895,4215412,4215699",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 9.82813685774871,
+       "seconds": 119.74697375297546
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 8.502654814401343,
+       "seconds": 239.27372288703918
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 7.768814618415502,
+       "seconds": 358.75631380081177
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 7.323703073020594,
+       "seconds": 478.29211044311523
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 6.950220983081779,
+       "seconds": 597.9087874889374
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 6.792442844228599,
+       "seconds": 717.8196992874146
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 6.589764674696011,
+       "seconds": 837.4497804641724
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 6.4620405630977995,
+       "seconds": 957.0847902297974
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 6.216753399521652,
+       "seconds": 1076.7824547290802
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 6.192158173994362,
+       "seconds": 1196.350512266159
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 6.018763483126632,
+       "seconds": 1315.7701354026794
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 5.875481767932499,
+       "seconds": 1435.0623545646667
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 5.858180153091025,
+       "seconds": 1554.4286596775055
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 5.669087988748013,
+       "seconds": 1673.8352427482605
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 5.694237128653831,
+       "seconds": 1765.897845506668
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 5.611225084127555,
+       "seconds": 1823.4893305301666
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 5.510161411626688,
+       "seconds": 1880.7491114139557
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 5.332858821835626,
+       "seconds": 1938.8017542362213
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 5.262037166794501,
+       "seconds": 1996.4343008995056
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 5.240270379338629,
+       "seconds": 2054.138736486435
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 5.157428978921318,
+       "seconds": 2111.8087527751923
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 5.043895543343747,
+       "seconds": 2169.4668231010437
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 5.009754933391627,
+       "seconds": 2227.1613545417786
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 5.011626694494717,
+       "seconds": 2284.8764219284058
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 4.8875439803519685,
+       "seconds": 2342.5746607780457
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 4.863340480019924,
+       "seconds": 2400.2684123516083
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 4.796197053900513,
+       "seconds": 2458.004308462143
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 4.7579377970177115,
+       "seconds": 2515.665035009384
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 4.757848013409574,
+       "seconds": 2573.295045375824
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 4.683382387155421,
+       "seconds": 2631.2495906352997
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 4.676095754733593,
+       "seconds": 2688.8076281547546
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 4.599764309908508,
+       "seconds": 2746.4178256988525
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 4.596456156177179,
+       "seconds": 2803.9649546146393
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 4.565281480870859,
+       "seconds": 2861.614837884903
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 4.547309794562665,
+       "seconds": 2919.2009205818176
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 4.539932502824816,
+       "seconds": 2976.809893846512
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 4.524330357300322,
+       "seconds": 3034.416772842407
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 4.5226499549574015,
+       "seconds": 3091.997735261917
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 4.51999958913429,
+       "seconds": 3149.5887093544006
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 4.519544200343372,
+       "seconds": 3207.1052289009094
+      }
+     ]
+    },
+    {
+     "lr": 0.001,
+     "wd": 0.01,
+     "stopping_epoch": 40,
+     "val_subset_bits": 4.50164654816268,
+     "val_full_bits": 4.532238164573857,
+     "val_full_pl_bits": null,
+     "train_seconds": 3206.3604073524475,
+     "job_id": "4214408,4214675,4214895,4215412,4215699",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 9.77045437450632,
+       "seconds": 119.71571183204651
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 8.332138826009748,
+       "seconds": 239.21587538719177
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 7.880287816816776,
+       "seconds": 358.69077014923096
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 7.3895536826113455,
+       "seconds": 478.14705181121826
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 7.00482713962935,
+       "seconds": 597.8042848110199
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 6.85484794459717,
+       "seconds": 717.7055206298828
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 6.589107819281999,
+       "seconds": 837.2848334312439
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 6.4717205284476735,
+       "seconds": 956.8890817165375
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 6.2776149930223815,
+       "seconds": 1076.55242061615
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 6.215805773303031,
+       "seconds": 1196.1438612937927
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 6.071776070729361,
+       "seconds": 1314.5421867370605
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 5.918874012842388,
+       "seconds": 1433.8475828170776
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 5.810483135304404,
+       "seconds": 1553.249365568161
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 5.71003152328586,
+       "seconds": 1672.6817762851715
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 5.662265657441733,
+       "seconds": 1765.0950791835785
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 5.578174308899225,
+       "seconds": 1822.6826164722443
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 5.486152116517083,
+       "seconds": 1880.294585466385
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 5.311920473652909,
+       "seconds": 1938.3571310043335
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 5.3456061765387455,
+       "seconds": 1995.9897010326385
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 5.254293022501914,
+       "seconds": 2053.692888021469
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 5.219489972029066,
+       "seconds": 2111.3541576862335
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 5.122092254224048,
+       "seconds": 2168.975994348526
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 5.005781045275911,
+       "seconds": 2226.6827125549316
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 5.01233743766214,
+       "seconds": 2284.384486436844
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 4.9211726662574655,
+       "seconds": 2342.0905113220215
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 4.852587247358308,
+       "seconds": 2399.7754175662994
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 4.7897560666953565,
+       "seconds": 2457.4955887794495
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 4.72218616887318,
+       "seconds": 2515.1442363262177
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 4.719572474811021,
+       "seconds": 2572.8126990795135
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 4.654786596387106,
+       "seconds": 2630.787393093109
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 4.660461607784946,
+       "seconds": 2688.27791428566
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 4.595449206412792,
+       "seconds": 2745.8263471126556
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 4.579659593835359,
+       "seconds": 2803.379239320755
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 4.558198826165827,
+       "seconds": 2860.9747364521027
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 4.5287774924377135,
+       "seconds": 2918.5459558963776
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 4.523781923427451,
+       "seconds": 2976.123037338257
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 4.5089852994706705,
+       "seconds": 3033.7231981754303
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 4.504872026958261,
+       "seconds": 3091.235761642456
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 4.502175770242262,
+       "seconds": 3148.81884932518
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 4.50164654816268,
+       "seconds": 3206.3604073524475
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.0,
+     "stopping_epoch": 40,
+     "val_subset_bits": 4.547433132519158,
+     "val_full_bits": 4.582043753514884,
+     "val_full_pl_bits": null,
+     "train_seconds": 3206.4165275096893,
+     "job_id": "4214408,4214675,4214895,4215412,4215699",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 10.107385387411176,
+       "seconds": 119.69690680503845
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 8.725303212981581,
+       "seconds": 239.16594910621643
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 7.934457381590473,
+       "seconds": 358.6522743701935
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 7.46154932708262,
+       "seconds": 478.0960657596588
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 7.139691210329861,
+       "seconds": 597.7464594841003
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 6.890236689421585,
+       "seconds": 717.5434064865112
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 6.693591007420653,
+       "seconds": 837.0790641307831
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 6.512723516807536,
+       "seconds": 956.7224419116974
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 6.3296779694243615,
+       "seconds": 1076.4062705039978
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 6.195831057797986,
+       "seconds": 1195.9875860214233
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 6.008746543927764,
+       "seconds": 1315.3924658298492
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 5.983940419707032,
+       "seconds": 1434.7099080085754
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 5.782734441299901,
+       "seconds": 1554.1048204898834
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 5.66686384497885,
+       "seconds": 1673.54043507576
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 5.630845987051801,
+       "seconds": 1765.588419675827
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 5.537454406940306,
+       "seconds": 1823.1885080337524
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 5.509781558565251,
+       "seconds": 1880.4130430221558
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 5.359928455068325,
+       "seconds": 1938.3912699222565
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 5.301531232535917,
+       "seconds": 1996.02956032753
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 5.253347944041534,
+       "seconds": 2053.6709728240967
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 5.2038405732638155,
+       "seconds": 2111.340793132782
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 5.084559289769169,
+       "seconds": 2168.926158428192
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 5.007943521708895,
+       "seconds": 2226.6390607357025
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 4.974541422550119,
+       "seconds": 2284.3357667922974
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 4.947406759888488,
+       "seconds": 2342.0379436016083
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 4.881036661652504,
+       "seconds": 2399.6978962421417
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 4.8334269033526045,
+       "seconds": 2457.4267766475677
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 4.79515500955975,
+       "seconds": 2515.0512046813965
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 4.747783786572163,
+       "seconds": 2572.7537150382996
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 4.694415192993948,
+       "seconds": 2630.7078733444214
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 4.677174891022843,
+       "seconds": 2688.260936021805
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 4.63307160670075,
+       "seconds": 2745.849292755127
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 4.609292633325554,
+       "seconds": 2803.385260105133
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 4.595775824778037,
+       "seconds": 2861.001554250717
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 4.57547368424912,
+       "seconds": 2918.5813081264496
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 4.565641108553653,
+       "seconds": 2976.181161403656
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 4.5522052850549795,
+       "seconds": 3033.776070833206
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 4.551807402421527,
+       "seconds": 3091.3213763237
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 4.548369458968259,
+       "seconds": 3148.903972387314
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 4.547433132519158,
+       "seconds": 3206.4165275096893
+      }
+     ]
+    },
+    {
+     "lr": 0.0003,
+     "wd": 0.01,
+     "stopping_epoch": 40,
+     "val_subset_bits": 4.523621624564921,
+     "val_full_bits": 4.589418268697005,
+     "val_full_pl_bits": null,
+     "train_seconds": 3206.577006340027,
+     "job_id": "4214408,4214675,4214895,4215412,4215699",
+     "curve": [
+      {
+       "epoch": 1,
+       "val_subset_bits": 9.779468132412154,
+       "seconds": 119.69038271903992
+      },
+      {
+       "epoch": 2,
+       "val_subset_bits": 8.741290016954645,
+       "seconds": 239.1706690788269
+      },
+      {
+       "epoch": 3,
+       "val_subset_bits": 7.914429786010269,
+       "seconds": 358.65739274024963
+      },
+      {
+       "epoch": 4,
+       "val_subset_bits": 7.435185095138706,
+       "seconds": 478.1060161590576
+      },
+      {
+       "epoch": 5,
+       "val_subset_bits": 7.161952401497134,
+       "seconds": 597.730664730072
+      },
+      {
+       "epoch": 6,
+       "val_subset_bits": 6.8744532964228116,
+       "seconds": 717.6012909412384
+      },
+      {
+       "epoch": 7,
+       "val_subset_bits": 6.601008688357703,
+       "seconds": 837.1651494503021
+      },
+      {
+       "epoch": 8,
+       "val_subset_bits": 6.522095574767181,
+       "seconds": 956.8049058914185
+      },
+      {
+       "epoch": 9,
+       "val_subset_bits": 6.293251255432216,
+       "seconds": 1076.479593038559
+      },
+      {
+       "epoch": 10,
+       "val_subset_bits": 6.232913427075693,
+       "seconds": 1196.1024386882782
+      },
+      {
+       "epoch": 11,
+       "val_subset_bits": 6.039223227590893,
+       "seconds": 1314.5856747627258
+      },
+      {
+       "epoch": 12,
+       "val_subset_bits": 5.929220862654518,
+       "seconds": 1433.8813545703888
+      },
+      {
+       "epoch": 13,
+       "val_subset_bits": 5.802402487445918,
+       "seconds": 1553.196291923523
+      },
+      {
+       "epoch": 14,
+       "val_subset_bits": 5.654959641184645,
+       "seconds": 1672.5986471176147
+      },
+      {
+       "epoch": 15,
+       "val_subset_bits": 5.655688258536269,
+       "seconds": 1765.2485358715057
+      },
+      {
+       "epoch": 16,
+       "val_subset_bits": 5.589967896303828,
+       "seconds": 1822.8446063995361
+      },
+      {
+       "epoch": 17,
+       "val_subset_bits": 5.487487952572355,
+       "seconds": 1880.4079513549805
+      },
+      {
+       "epoch": 18,
+       "val_subset_bits": 5.324527880346489,
+       "seconds": 1938.44575715065
+      },
+      {
+       "epoch": 19,
+       "val_subset_bits": 5.2837380307318,
+       "seconds": 1996.0783116817474
+      },
+      {
+       "epoch": 20,
+       "val_subset_bits": 5.227225966252338,
+       "seconds": 2053.7925810813904
+      },
+      {
+       "epoch": 21,
+       "val_subset_bits": 5.20371823698182,
+       "seconds": 2111.461448431015
+      },
+      {
+       "epoch": 22,
+       "val_subset_bits": 5.058993232031908,
+       "seconds": 2169.127053499222
+      },
+      {
+       "epoch": 23,
+       "val_subset_bits": 5.036885265731921,
+       "seconds": 2226.8296678066254
+      },
+      {
+       "epoch": 24,
+       "val_subset_bits": 5.006268162450809,
+       "seconds": 2284.553297996521
+      },
+      {
+       "epoch": 25,
+       "val_subset_bits": 4.946122930539877,
+       "seconds": 2342.2505362033844
+      },
+      {
+       "epoch": 26,
+       "val_subset_bits": 4.849832113499413,
+       "seconds": 2399.9555678367615
+      },
+      {
+       "epoch": 27,
+       "val_subset_bits": 4.813994614108939,
+       "seconds": 2457.689018726349
+      },
+      {
+       "epoch": 28,
+       "val_subset_bits": 4.782812151796493,
+       "seconds": 2515.3639912605286
+      },
+      {
+       "epoch": 29,
+       "val_subset_bits": 4.741066501615327,
+       "seconds": 2572.9576120376587
+      },
+      {
+       "epoch": 30,
+       "val_subset_bits": 4.675338209835127,
+       "seconds": 2630.930447101593
+      },
+      {
+       "epoch": 31,
+       "val_subset_bits": 4.671546251844453,
+       "seconds": 2688.47137594223
+      },
+      {
+       "epoch": 32,
+       "val_subset_bits": 4.62734480391421,
+       "seconds": 2746.0224888324738
+      },
+      {
+       "epoch": 33,
+       "val_subset_bits": 4.602138546712507,
+       "seconds": 2803.5830550193787
+      },
+      {
+       "epoch": 34,
+       "val_subset_bits": 4.578972173533275,
+       "seconds": 2861.202697992325
+      },
+      {
+       "epoch": 35,
+       "val_subset_bits": 4.556761764218924,
+       "seconds": 2918.7719225883484
+      },
+      {
+       "epoch": 36,
+       "val_subset_bits": 4.546720244564554,
+       "seconds": 2976.3510797023773
+      },
+      {
+       "epoch": 37,
+       "val_subset_bits": 4.5353450573485325,
+       "seconds": 3033.944801568985
+      },
+      {
+       "epoch": 38,
+       "val_subset_bits": 4.526868196325137,
+       "seconds": 3091.463355779648
+      },
+      {
+       "epoch": 39,
+       "val_subset_bits": 4.5241154608310445,
+       "seconds": 3149.0489418506622
+      },
+      {
+       "epoch": 40,
+       "val_subset_bits": 4.523621624564921,
+       "seconds": 3206.577006340027
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "job_ids": [
+  "4214408",
+  "4214675",
+  "4214895",
+  "4215412",
+  "4215699",
+  "4216006"
+ ],
+ "paired_bits_indep_minus_pair": {
+  "all": {
+   "mean": 1.2738752905937842,
+   "se": 0.022323937676653516,
+   "n": 29668,
+   "bits_per_heavy_atom": 0.05123595625648038,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 1.4248134162154007,
+   "se": 0.025812606588538,
+   "n": 21449,
+   "bits_per_heavy_atom": 0.05732737620716109,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 0.8799743468709408,
+   "se": 0.043930548324016556,
+   "n": 8219,
+   "bits_per_heavy_atom": 0.03535987658615558,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "paired_bits_ar_minus_pair": {
+  "all": {
+   "mean": -4.525764512800014,
+   "se": 0.031724790355182525,
+   "n": 29668,
+   "bits_per_heavy_atom": -0.18202870745445338,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": -3.9243162395856186,
+   "se": 0.03622372358582768,
+   "n": 21449,
+   "bits_per_heavy_atom": -0.1578948870513624,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": -6.095354975408066,
+   "se": 0.06134705146632715,
+   "n": 8219,
+   "bits_per_heavy_atom": -0.2449287305313332,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "paired_bits_indep_minus_ar": {
+  "all": {
+   "mean": 5.7996398033937995,
+   "se": 0.033029144601195395,
+   "n": 29668,
+   "bits_per_heavy_atom": 0.2332646637109338,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 5.349129655801019,
+   "se": 0.039060170798365344,
+   "n": 21449,
+   "bits_per_heavy_atom": 0.21522226325852348,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 6.9753293222790065,
+   "se": 0.059930670584570446,
+   "n": 8219,
+   "bits_per_heavy_atom": 0.28028860711748876,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "orbit_level": {
+  "note": "This metric was added after the QM9 results were seen (request of the coordinator, 2026-12-21). It was added before any GEOM-Drugs model was trained beyond a one-epoch check and before the test split was evaluated.",
+  "definition": "-log2( sum over the distinct images s' of the observed assignment under Aut(skeleton) of p(s') ), each image evaluated explicitly by every model (ar: chain rule in the dataset's atom order for each image)",
+  "cap_distinct_members": 64,
+  "n_eval": 29668,
+  "n_covered": 29667,
+  "n_not_covered": 1,
+  "n_covered_orbit_eq_1": 21449,
+  "n_covered_orbit_gt_1": 8218,
+  "assignments_evaluated": 40676,
+  "enumerated_orbit_size_differs_from_stored": 0,
+  "mean_log2_orbit": {
+   "all": {
+    "mean": 0.32100886423922526,
+    "se": 0.0032370590400757817,
+    "n": 29667
+   },
+   "orbit_eq_1": {
+    "mean": 0.0,
+    "se": 0.0,
+    "n": 21449
+   },
+   "orbit_gt_1": {
+    "mean": 1.15884278113715,
+    "se": 0.004290697374171871,
+    "n": 8218
+   }
+  },
+  "models": {
+   "indep": {
+    "orbit_level_bits": {
+     "all": {
+      "mean": 10.001010538978633,
+      "se": 0.04056444067210144,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 9.78317851654693,
+      "se": 0.047937382584188414,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 10.569552647659293,
+      "se": 0.07573721253431064,
+      "n": 8218
+     }
+    },
+    "plain_nll_bits_same_subset": {
+     "all": {
+      "mean": 10.322019397881377,
+      "se": 0.04091122223024918,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 9.78317851654693,
+      "se": 0.047937382584188414,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 11.728395409531728,
+      "se": 0.07632724311325138,
+      "n": 8218
+     }
+    },
+    "plain_minus_orbit_level_bits": {
+     "all": {
+      "mean": 0.3210088589027425,
+      "se": 0.003237059009376664,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 0.0,
+      "se": 0.0,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 1.1588427618724337,
+      "se": 0.00429069753011825,
+      "n": 8218
+     }
+    },
+    "max_abs_diff_from_plain_minus_log2_orbit": 1.8837344782696164e-05,
+    "max_abs_diff_plain_here_vs_main_evaluation": 3.150421806452641e-05
+   },
+   "pair": {
+    "orbit_level_bits": {
+     "all": {
+      "mean": 8.727351187206558,
+      "se": 0.03960981775085514,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 8.35836496843849,
+      "se": 0.04616395318774335,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 9.690406116186391,
+      "se": 0.07598555780125447,
+      "n": 8218
+     }
+    },
+    "plain_nll_bits_same_subset": {
+     "all": {
+      "mean": 9.048360046286135,
+      "se": 0.040122612686674566,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 8.35836496843849,
+      "se": 0.04616395318774335,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 10.849248878697193,
+      "se": 0.07692131912890786,
+      "n": 8218
+     }
+    },
+    "plain_minus_orbit_level_bits": {
+     "all": {
+      "mean": 0.3210088590795756,
+      "se": 0.003237058986855633,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 0.0,
+      "se": 0.0,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 1.158842762510802,
+      "se": 0.004290697293504026,
+      "n": 8218
+     }
+    },
+    "max_abs_diff_from_plain_minus_log2_orbit": 1.9132562982804302e-05,
+    "max_abs_diff_plain_here_vs_main_evaluation": 4.5091607006497725e-05
+   },
+   "ar": {
+    "orbit_level_bits": {
+     "all": {
+      "mean": 4.509910162908264,
+      "se": 0.02801074390515669,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 4.434048793934318,
+      "se": 0.032820320478965395,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 4.707908520552721,
+      "se": 0.05367444043863569,
+      "n": 8218
+     }
+    },
+    "plain_nll_bits_same_subset": {
+     "all": {
+      "mean": 4.523457965777384,
+      "se": 0.028178371189033283,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 4.434048793934318,
+      "se": 0.032820320478965395,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 4.756816121881289,
+      "se": 0.054782626856843736,
+      "n": 8218
+     }
+    },
+    "plain_minus_orbit_level_bits": {
+     "all": {
+      "mean": 0.013547802869119616,
+      "se": 0.0017771238234823568,
+      "n": 29667
+     },
+     "orbit_eq_1": {
+      "mean": 0.0,
+      "se": 0.0,
+      "n": 21449
+     },
+     "orbit_gt_1": {
+      "mean": 0.04890760132856798,
+      "se": 0.006399280472616715,
+      "n": 8218
+     }
+    },
+    "max_abs_diff_from_plain_minus_log2_orbit": 24.604281510014165,
+    "max_abs_diff_plain_here_vs_main_evaluation": 3.0376968773282442e-05
+   }
+  },
+  "paired_orbit_level_bits_indep_minus_pair": {
+   "all": {
+    "mean": 1.273659351772077,
+    "se": 0.022323644839063687,
+    "n": 29667
+   },
+   "orbit_eq_1": {
+    "mean": 1.4248135481084374,
+    "se": 0.02581260646886959,
+    "n": 21449
+   },
+   "orbit_gt_1": {
+    "mean": 0.8791465314729043,
+    "se": 0.043928093647513294,
+    "n": 8218
+   }
+  },
+  "paired_orbit_level_bits_ar_minus_pair": {
+   "all": {
+    "mean": -4.217441024298294,
+    "se": 0.031098560970880332,
+    "n": 29667
+   },
+   "orbit_eq_1": {
+    "mean": -3.924316174504173,
+    "se": 0.03622372305274784,
+    "n": 21449
+   },
+   "orbit_gt_1": {
+    "mean": -4.982497595633669,
+    "se": 0.059724143783531886,
+    "n": 8218
+   }
+  },
+  "paired_orbit_level_bits_indep_minus_ar": {
+   "all": {
+    "mean": 5.491100376070372,
+    "se": 0.032639572117478005,
+    "n": 29667
+   },
+   "orbit_eq_1": {
+    "mean": 5.34912972261261,
+    "se": 0.039060171093740256,
+    "n": 21449
+   },
+   "orbit_gt_1": {
+    "mean": 5.861644127106574,
+    "se": 0.05888775613939807,
+    "n": 8218
+   }
+  }
+ },
+ "checks": {
+  "elimination_vs_brute_force_synthetic": {
+   "logZ": [
+    {
+     "case": "path of 4 atoms",
+     "atoms": 4,
+     "bonds": 3,
+     "states": 3,
+     "joint_states": 81,
+     "induced_width": 1,
+     "logZ_elimination": 8.126332203951756,
+     "logZ_brute_force": 8.126332203951756,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 0.0
+    },
+    {
+     "case": "ring of 5 atoms",
+     "atoms": 5,
+     "bonds": 5,
+     "states": 4,
+     "joint_states": 1024,
+     "induced_width": 2,
+     "logZ_elimination": 25.470104386121566,
+     "logZ_brute_force": 25.470104386121566,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 3.552713678800501e-15
+    },
+    {
+     "case": "two fused 4-rings plus one substituent (7 atoms)",
+     "atoms": 7,
+     "bonds": 8,
+     "states": 4,
+     "joint_states": 16384,
+     "induced_width": 2,
+     "logZ_elimination": 22.831430529754897,
+     "logZ_brute_force": 22.831430529754904,
+     "abs_diff": 7.105427357601002e-15,
+     "abs_diff_other_order": 3.552713678800501e-15
+    },
+    {
+     "case": "naphthalene skeleton (10 atoms, two fused 6-rings)",
+     "atoms": 10,
+     "bonds": 11,
+     "states": 3,
+     "joint_states": 59049,
+     "induced_width": 2,
+     "logZ_elimination": 28.933572186846277,
+     "logZ_brute_force": 28.933572186846273,
+     "abs_diff": 3.552713678800501e-15,
+     "abs_diff_other_order": 7.105427357601002e-15
+    },
+    {
+     "case": "tetrahedron K4 (width 3)",
+     "atoms": 4,
+     "bonds": 6,
+     "states": 5,
+     "joint_states": 625,
+     "induced_width": 3,
+     "logZ_elimination": 19.188784209854543,
+     "logZ_brute_force": 19.188784209854543,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 0.0
+    },
+    {
+     "case": "norbornane skeleton (7 atoms, bridged)",
+     "atoms": 7,
+     "bonds": 8,
+     "states": 4,
+     "joint_states": 16384,
+     "induced_width": 2,
+     "logZ_elimination": 18.94957893028398,
+     "logZ_brute_force": 18.94957893028398,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 0.0
+    },
+    {
+     "case": "5-ring plus substituent, 13 states (6 atoms)",
+     "atoms": 6,
+     "bonds": 6,
+     "states": 13,
+     "joint_states": 4826809,
+     "induced_width": 2,
+     "logZ_elimination": 33.882876312192415,
+     "logZ_brute_force": 33.882876312192415,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 0.0
+    },
+    {
+     "case": "two separate pieces (ring of 3 and a pair)",
+     "atoms": 5,
+     "bonds": 4,
+     "states": 4,
+     "joint_states": 1024,
+     "induced_width": 2,
+     "logZ_elimination": 14.465972213287056,
+     "logZ_brute_force": 14.465972213287056,
+     "abs_diff": 0.0,
+     "abs_diff_other_order": 0.0
+    }
+   ],
+   "sampler": {
+    "case": "two fused 4-rings plus substituent, 2 states, 128 joint states",
+    "samples": 100000,
+    "sum_p": 0.9999999999999989,
+    "total_variation_sampler_vs_exact": 0.0069643760323495636,
+    "total_variation_of_direct_draws_from_exact_same_n": 0.005388843206677018
+   },
+   "max_abs_diff": 7.105427357601002e-15
+  },
+  "elimination_vs_brute_force_on_selected_pair_model": [
+   {
+    "mol": 32548,
+    "atoms": 4,
+    "bonds": 4,
+    "rings": 1,
+    "joint_states": 28561,
+    "induced_width": 2,
+    "logZ_elimination": 14.03589433399605,
+    "logZ_brute_force": 14.03589433399605,
+    "abs_diff": 0.0
+   },
+   {
+    "mol": 87286,
+    "atoms": 4,
+    "bonds": 3,
+    "rings": 0,
+    "joint_states": 28561,
+    "induced_width": 1,
+    "logZ_elimination": 11.312813863105918,
+    "logZ_brute_force": 11.31281386310592,
+    "abs_diff": 1.7763568394002505e-15
+   },
+   {
+    "mol": 249684,
+    "atoms": 4,
+    "bonds": 3,
+    "rings": 0,
+    "joint_states": 28561,
+    "induced_width": 1,
+    "logZ_elimination": 11.312813863105918,
+    "logZ_brute_force": 11.31281386310592,
+    "abs_diff": 1.7763568394002505e-15
+   },
+   {
+    "mol": 307917,
+    "atoms": 4,
+    "bonds": 3,
+    "rings": 0,
+    "joint_states": 28561,
+    "induced_width": 1,
+    "logZ_elimination": 11.312813863105918,
+    "logZ_brute_force": 11.31281386310592,
+    "abs_diff": 1.7763568394002505e-15
+   },
+   {
+    "mol": 4385,
+    "atoms": 6,
+    "bonds": 5,
+    "rings": 0,
+    "joint_states": 4826809,
+    "induced_width": 1,
+    "logZ_elimination": 17.061856472578075,
+    "logZ_brute_force": 17.061856472578075,
+    "abs_diff": 0.0
+   }
+  ],
+  "max_abs_change_in_bits_under_random_atom_renumbering_50_molecules": {
+   "indep": 9.769962616701378e-15,
+   "pair": 8.215650382226158e-14
+  },
+  "below_uniform": {
+   "indep": true,
+   "pair": true,
+   "ar": true
+  }
+ },
+ "wall_seconds_this_job": 30.640284061431885
+}

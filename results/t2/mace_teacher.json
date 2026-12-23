@@ -1,0 +1,282 @@
+{
+ "summary": {
+  "pooled_mae_meV_atom": 35.94106595927343,
+  "n_structures": 15890,
+  "frac_spearman_ge_0.9": 0.5333333333333333,
+  "frac_sign_agrees": 0.9666666666666667,
+  "frac_same_lowest_structure": 0.3333333333333333,
+  "adequate": false
+ },
+ "cells": {
+  "AgCu_fcc": {
+   "n": 629,
+   "mae_meV_atom": 18.812522613337713,
+   "spearman": 0.9866307617899974,
+   "min_dft_meV_atom": 33.15574999999976,
+   "min_mace_meV_atom": 61.79658462266091,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AgCu_bcc": {
+   "n": 629,
+   "mae_meV_atom": 25.770244070346603,
+   "spearman": 0.9858721469326326,
+   "min_dft_meV_atom": 21.96662500000007,
+   "min_mace_meV_atom": 54.418968209080546,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AgCu_hcp": {
+   "n": 331,
+   "mae_meV_atom": 20.747562466339385,
+   "spearman": 0.9802940407606808,
+   "min_dft_meV_atom": 29.759499999999996,
+   "min_mace_meV_atom": 58.529380913356576,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlFe_fcc": {
+   "n": 629,
+   "mae_meV_atom": 121.04620083244741,
+   "spearman": 0.7761332868489106,
+   "min_dft_meV_atom": -183.81300000000022,
+   "min_mace_meV_atom": -293.2881047032625,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AlFe_bcc": {
+   "n": 629,
+   "mae_meV_atom": 40.62392854326188,
+   "spearman": 0.9258289922958338,
+   "min_dft_meV_atom": -530.4340000000001,
+   "min_mace_meV_atom": -374.91694673441066,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AlFe_hcp": {
+   "n": 331,
+   "mae_meV_atom": 133.17021680918265,
+   "spearman": 0.7480233485438598,
+   "min_dft_meV_atom": -176.829666666666,
+   "min_mace_meV_atom": -311.4513923992348,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AlMg_fcc": {
+   "n": 629,
+   "mae_meV_atom": 14.976453504824121,
+   "spearman": 0.9569757736112176,
+   "min_dft_meV_atom": -23.813500000000044,
+   "min_mace_meV_atom": -8.387469659018265,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlMg_bcc": {
+   "n": 629,
+   "mae_meV_atom": 11.990374515223364,
+   "spearman": 0.8980941012773824,
+   "min_dft_meV_atom": -12.997999999999843,
+   "min_mace_meV_atom": 0.8720772499261065,
+   "sign_of_lowest_agrees": false,
+   "same_lowest_structure": false
+  },
+  "AlMg_hcp": {
+   "n": 331,
+   "mae_meV_atom": 8.25303178732452,
+   "spearman": 0.9540534011905906,
+   "min_dft_meV_atom": -11.099499999999818,
+   "min_mace_meV_atom": -2.873027279751028,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AlNi_fcc": {
+   "n": 629,
+   "mae_meV_atom": 32.87344156382102,
+   "spearman": 0.9967307563410971,
+   "min_dft_meV_atom": -551.4287500000004,
+   "min_mace_meV_atom": -510.92900073180306,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "AlNi_bcc": {
+   "n": 629,
+   "mae_meV_atom": 23.024443284446637,
+   "spearman": 0.9978797027504408,
+   "min_dft_meV_atom": -749.1775,
+   "min_mace_meV_atom": -720.1916087152216,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlNi_hcp": {
+   "n": 331,
+   "mae_meV_atom": 46.30145046110211,
+   "spearman": 0.9948322816120292,
+   "min_dft_meV_atom": -578.4085000000001,
+   "min_mace_meV_atom": -534.7237761900154,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlTi_fcc": {
+   "n": 629,
+   "mae_meV_atom": 11.765522488759311,
+   "spearman": 0.9806929554400516,
+   "min_dft_meV_atom": -430.2239999999995,
+   "min_mace_meV_atom": -430.31586416417866,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlTi_bcc": {
+   "n": 629,
+   "mae_meV_atom": 11.714946763149637,
+   "spearman": 0.9809699331617652,
+   "min_dft_meV_atom": -428.1164999999998,
+   "min_mace_meV_atom": -402.0992053562127,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "AlTi_hcp": {
+   "n": 331,
+   "mae_meV_atom": 8.542419684514403,
+   "spearman": 0.9849836037365615,
+   "min_dft_meV_atom": -372.28225000000003,
+   "min_mace_meV_atom": -378.2278182751586,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "CoNi_fcc": {
+   "n": 629,
+   "mae_meV_atom": 18.582015075789034,
+   "spearman": 0.44724495410145465,
+   "min_dft_meV_atom": -6.459875000000004,
+   "min_mace_meV_atom": -11.681104586047653,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CoNi_bcc": {
+   "n": 629,
+   "mae_meV_atom": 17.45200376290365,
+   "spearman": 0.4454600106839432,
+   "min_dft_meV_atom": -8.723374999999978,
+   "min_mace_meV_atom": -9.026384592699888,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CoNi_hcp": {
+   "n": 331,
+   "mae_meV_atom": 24.57408449986862,
+   "spearman": 0.6036891264885814,
+   "min_dft_meV_atom": -8.62649999999987,
+   "min_mace_meV_atom": -14.878423835738452,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuFe_fcc": {
+   "n": 629,
+   "mae_meV_atom": 100.14982994598654,
+   "spearman": 0.8731059647133083,
+   "min_dft_meV_atom": 64.29300000000104,
+   "min_mace_meV_atom": 39.29805853861712,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuFe_bcc": {
+   "n": 629,
+   "mae_meV_atom": 22.639914814859107,
+   "spearman": 0.8791499522859583,
+   "min_dft_meV_atom": 36.163874999999734,
+   "min_mace_meV_atom": 41.26979235947914,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuFe_hcp": {
+   "n": 331,
+   "mae_meV_atom": 123.41187247353143,
+   "spearman": 0.881363851450846,
+   "min_dft_meV_atom": 78.9218749999998,
+   "min_mace_meV_atom": 43.35593759837497,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuNi_fcc": {
+   "n": 629,
+   "mae_meV_atom": 17.058349703106604,
+   "spearman": 0.8567393492084386,
+   "min_dft_meV_atom": -22.471428571427587,
+   "min_mace_meV_atom": -6.11275425555502,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuNi_bcc": {
+   "n": 629,
+   "mae_meV_atom": 7.956325620552654,
+   "spearman": 0.90814943295273,
+   "min_dft_meV_atom": -19.505875000000117,
+   "min_mace_meV_atom": -10.668501037526923,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "CuNi_hcp": {
+   "n": 331,
+   "mae_meV_atom": 19.911048657962585,
+   "spearman": 0.6703222668206471,
+   "min_dft_meV_atom": -22.81000000000022,
+   "min_mace_meV_atom": -1.5500315752657867,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "FeV_fcc": {
+   "n": 629,
+   "mae_meV_atom": 22.020619478448257,
+   "spearman": 0.8661796892969617,
+   "min_dft_meV_atom": -190.6377499999996,
+   "min_mace_meV_atom": -197.88125728518224,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "FeV_bcc": {
+   "n": 629,
+   "mae_meV_atom": 111.72991971329789,
+   "spearman": 0.8703392735989214,
+   "min_dft_meV_atom": -361.20000000000016,
+   "min_mace_meV_atom": -189.2109542312417,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "FeV_hcp": {
+   "n": 331,
+   "mae_meV_atom": 28.659197326230117,
+   "spearman": 0.7646687822424001,
+   "min_dft_meV_atom": -147.5298750000005,
+   "min_mace_meV_atom": -172.8353890268215,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": false
+  },
+  "NbNi_fcc": {
+   "n": 629,
+   "mae_meV_atom": 25.15176546839532,
+   "spearman": 0.9730401921484723,
+   "min_dft_meV_atom": -417.2962500000006,
+   "min_mace_meV_atom": -359.26691772698314,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "NbNi_bcc": {
+   "n": 629,
+   "mae_meV_atom": 19.599985349575693,
+   "spearman": 0.9189688269868111,
+   "min_dft_meV_atom": -210.22199999999947,
+   "min_mace_meV_atom": -219.9895961146563,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  },
+  "NbNi_hcp": {
+   "n": 331,
+   "mae_meV_atom": 29.229805921774727,
+   "spearman": 0.9437987048440949,
+   "min_dft_meV_atom": -444.7606249999998,
+   "min_mace_meV_atom": -394.7959049094152,
+   "sign_of_lowest_agrees": true,
+   "same_lowest_structure": true
+  }
+ }
+}

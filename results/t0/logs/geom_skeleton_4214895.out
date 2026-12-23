@@ -1,0 +1,50 @@
+NVIDIA GH200 120GB, 97871 MiB
+==> results/t0/logs/geom_skeleton_4214895_shard0.out <==
+10:45:18 indep lr=0.001 wd=0.0 done: stopping epoch 35, FULL validation 10.3387 bits/mol, 1941s
+10:45:18 stage 1 of this process finished; 11 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard10.out <==
+10:45:53 ar lr=0.0003 wd=0.0 epoch 15/40 val-subset 5.6308 bits/mol best 5.6308 at 15  1766s
+10:47:47 ar lr=0.0003 wd=0.0: time budget reached after epoch 17; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214895_shard11.out <==
+10:45:52 ar lr=0.0003 wd=0.01 epoch 15/40 val-subset 5.6557 bits/mol best 5.6550 at 14  1765s
+10:47:47 ar lr=0.0003 wd=0.01: time budget reached after epoch 17; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214895_shard1.out <==
+10:45:19 indep lr=0.001 wd=0.01 done: stopping epoch 39, FULL validation 10.3173 bits/mol, 1942s
+10:45:19 stage 1 of this process finished; 9 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard2.out <==
+10:45:19 indep lr=0.0003 wd=0.0 done: stopping epoch 40, FULL validation 10.2947 bits/mol, 1942s
+10:45:19 stage 1 of this process finished; 10 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard3.out <==
+10:45:19 indep lr=0.0003 wd=0.01 done: stopping epoch 40, FULL validation 10.2833 bits/mol, 1942s
+10:45:19 stage 1 of this process finished; 11 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard4.out <==
+10:45:37 pair lr=0.001 wd=0.0 done: stopping epoch 23, FULL validation 9.4388 bits/mol, 1967s
+10:45:37 stage 1 of this process finished; 10 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard5.out <==
+10:45:35 pair lr=0.001 wd=0.01 done: stopping epoch 25, FULL validation 9.3396 bits/mol, 1964s
+10:45:35 stage 1 of this process finished; 11 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard6.out <==
+10:45:37 pair lr=0.0003 wd=0.0 done: stopping epoch 36, FULL validation 9.0191 bits/mol, 1965s
+10:45:37 stage 1 of this process finished; 11 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard7.out <==
+10:45:37 pair lr=0.0003 wd=0.01 done: stopping epoch 36, FULL validation 9.0727 bits/mol, 1965s
+10:45:37 stage 1 of this process finished; 11 settings not finished here
+
+==> results/t0/logs/geom_skeleton_4214895_shard8.out <==
+10:45:53 ar lr=0.001 wd=0.0 epoch 15/40 val-subset 5.6942 bits/mol best 5.6691 at 14  1766s
+10:47:47 ar lr=0.001 wd=0.0: time budget reached after epoch 17; repeat the command to continue
+
+==> results/t0/logs/geom_skeleton_4214895_shard9.out <==
+10:45:52 ar lr=0.001 wd=0.01 epoch 15/40 val-subset 5.6623 bits/mol best 5.6623 at 15  1765s
+10:47:47 ar lr=0.001 wd=0.01: time budget reached after epoch 17; repeat the command to continue
+1 %, 4 MiB
+seconds used so far: 700

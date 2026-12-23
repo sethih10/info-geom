@@ -1,0 +1,217 @@
+{
+ "experiment": "T0-i optional: pairwise model (b) trained on the exact likelihood, initialised from the selected pseudo-likelihood model",
+ "eval_split": "test",
+ "smoke": false,
+ "seed": 0,
+ "n_train": 235972,
+ "n_val": 29249,
+ "n_eval": 29668,
+ "Q": 13,
+ "initialised_from": {
+  "lr": 0.0003,
+  "wd": 0.0,
+  "stopping_epoch": 36,
+  "val_full_bits": 9.01912331208885
+ },
+ "setting": {
+  "lr": 0.0003,
+  "wd": 0.0,
+  "epochs": 8,
+  "batch_size": 256,
+  "grid": "none (single setting)"
+ },
+ "stopping_epoch": 8,
+ "val_subset_bits": 8.17346525661627,
+ "val_full_bits": 8.198398009749603,
+ "val_full_pl_bits": 7.440433138980741,
+ "params": 908475,
+ "train_seconds": 205.70391273498535,
+ "curve": [
+  {
+   "epoch": 0,
+   "val_subset_bits": 8.994094933689802,
+   "val_subset_pl_bits": 7.442583055620944
+  },
+  {
+   "epoch": 1,
+   "train_exact_bits": 8.509853402956105,
+   "val_subset_bits": 8.95207386156166,
+   "val_subset_pl_bits": 8.01132667110149,
+   "seconds": 25.660176753997803
+  },
+  {
+   "epoch": 2,
+   "train_exact_bits": 8.270881643392244,
+   "val_subset_bits": 8.885692589660065,
+   "val_subset_pl_bits": 7.965709753539224,
+   "seconds": 51.29916548728943
+  },
+  {
+   "epoch": 3,
+   "train_exact_bits": 8.086635881387751,
+   "val_subset_bits": 8.679536231717432,
+   "val_subset_pl_bits": 7.823531135150362,
+   "seconds": 77.05248522758484
+  },
+  {
+   "epoch": 4,
+   "train_exact_bits": 7.869158708117643,
+   "val_subset_bits": 8.541004730234313,
+   "val_subset_pl_bits": 7.725255989865972,
+   "seconds": 102.83266305923462
+  },
+  {
+   "epoch": 5,
+   "train_exact_bits": 7.642398493996514,
+   "val_subset_bits": 8.39325864431835,
+   "val_subset_pl_bits": 7.60189085789502,
+   "seconds": 128.42711472511292
+  },
+  {
+   "epoch": 6,
+   "train_exact_bits": 7.425179473783742,
+   "val_subset_bits": 8.264639178177442,
+   "val_subset_pl_bits": 7.505701226227038,
+   "seconds": 154.13683819770813
+  },
+  {
+   "epoch": 7,
+   "train_exact_bits": 7.249347626310208,
+   "val_subset_bits": 8.189422961900659,
+   "val_subset_pl_bits": 7.439942466976536,
+   "seconds": 179.83456349372864
+  },
+  {
+   "epoch": 8,
+   "train_exact_bits": 7.147488696256976,
+   "val_subset_bits": 8.17346525661627,
+   "val_subset_pl_bits": 7.425807547935206,
+   "seconds": 205.70391273498535
+  }
+ ],
+ "nll_bits": {
+  "all": {
+   "mean": 8.19727456102591,
+   "se": 0.0364631692968922,
+   "n": 29668,
+   "bits_per_heavy_atom": 0.32969883624582513,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 7.672584866727513,
+   "se": 0.04287289628490295,
+   "n": 21449,
+   "bits_per_heavy_atom": 0.3087064973774528,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 9.56654932109481,
+   "se": 0.06701332983957999,
+   "n": 8219,
+   "bits_per_heavy_atom": 0.3844112098859795,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "pseudo_likelihood_bits": {
+  "all": {
+   "mean": 7.415944355516872,
+   "se": 0.03582893707781907,
+   "n": 29668,
+   "bits_per_heavy_atom": 0.2982733109005082,
+   "mean_heavy_atoms": 24.862916273425913
+  },
+  "orbit_eq_1": {
+   "mean": 6.913058590504948,
+   "se": 0.04232347262260819,
+   "n": 21449,
+   "bits_per_heavy_atom": 0.27814695317278715,
+   "mean_heavy_atoms": 24.853979206489814
+  },
+  "orbit_gt_1": {
+   "mean": 8.728317731078468,
+   "se": 0.06509848738036345,
+   "n": 8219,
+   "bits_per_heavy_atom": 0.35072867620873144,
+   "mean_heavy_atoms": 24.886239201849374
+  }
+ },
+ "too_wide_for_exact_evaluation": 0,
+ "orbit_level": {
+  "note": "Added after the QM9 results were seen. This model is symmetric by construction, so the orbit-level bits are computed here by the identity NLL - log2(orbit size) (verified by explicit evaluation for the pairwise model of the main run), on the molecules with at most 64 distinct orbit members.",
+  "n_covered": 29667,
+  "orbit_level_bits": {
+   "all": {
+    "mean": 7.875435995884099,
+    "se": 0.03611426468441109,
+    "n": 29667
+   },
+   "orbit_eq_1": {
+    "mean": 7.672584866727513,
+    "se": 0.04287289628490295,
+    "n": 21449
+   },
+   "orbit_gt_1": {
+    "mean": 8.404877936657961,
+    "se": 0.06655177514329659,
+    "n": 8218
+   }
+  }
+ },
+ "sample_valence_ok_share": 0.998280976135904,
+ "observed_valence_ok_share": 0.9982135634353512,
+ "marginals_vs_brute_force": [
+  {
+   "case": "ring of 5 atoms",
+   "atoms": 5,
+   "bonds": 5,
+   "states": 4,
+   "induced_width": 2,
+   "max_abs_diff_one_body": 6.106226635438361e-16,
+   "max_abs_diff_pair": 5.551115123125783e-16,
+   "logZ_abs_diff": 1.7763568394002505e-15
+  },
+  {
+   "case": "two fused 4-rings plus one substituent (7 atoms)",
+   "atoms": 7,
+   "bonds": 8,
+   "states": 4,
+   "induced_width": 2,
+   "max_abs_diff_one_body": 1.3322676295501878e-15,
+   "max_abs_diff_pair": 1.7763568394002505e-15,
+   "logZ_abs_diff": 0.0
+  },
+  {
+   "case": "tetrahedron K4 (width 3)",
+   "atoms": 4,
+   "bonds": 6,
+   "states": 5,
+   "induced_width": 3,
+   "max_abs_diff_one_body": 2.3314683517128287e-15,
+   "max_abs_diff_pair": 2.4424906541753444e-15,
+   "logZ_abs_diff": 0.0
+  },
+  {
+   "case": "norbornane skeleton (7 atoms, bridged)",
+   "atoms": 7,
+   "bonds": 8,
+   "states": 4,
+   "induced_width": 2,
+   "max_abs_diff_one_body": 2.886579864025407e-15,
+   "max_abs_diff_pair": 1.9984014443252818e-15,
+   "logZ_abs_diff": 3.552713678800501e-15
+  },
+  {
+   "case": "two separate pieces",
+   "atoms": 5,
+   "bonds": 4,
+   "states": 4,
+   "induced_width": 2,
+   "max_abs_diff_one_body": 5.551115123125783e-16,
+   "max_abs_diff_pair": 6.661338147750939e-16,
+   "logZ_abs_diff": 1.7763568394002505e-15
+  }
+ ],
+ "job_ids": [
+  "4216295"
+ ]
+}

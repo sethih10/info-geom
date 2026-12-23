@@ -1,0 +1,58 @@
+AgCu_bcc T*=2494 {'D1_bits': 7.311, 'share_2': 0.988, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.953}
+AgCu_fcc T*=2358 {'D1_bits': 7.343, 'share_2': 0.989, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.895}
+AlFe_bcc T*=1936 {'D1_bits': 7.723, 'share_2': 0.993, 'share_3': -4264835132.677, 'share_4': 1.0, 'share_nn': 0.96}
+AlFe_fcc T*=769 {'D1_bits': 7.892, 'share_2': 0.984, 'share_3': 0.998, 'share_4': 1.0, 'share_nn': 0.338}
+AlMg_bcc T*=320 {'D1_bits': 7.547, 'share_2': 0.911, 'share_3': 0.993, 'share_4': 1.0, 'share_nn': 0.13}
+AlMg_fcc T*=432 {'D1_bits': 7.994, 'share_2': 0.973, 'share_3': 0.984, 'share_4': 1.0, 'share_nn': 0.122}
+AlNi_bcc T*=5306 {'D1_bits': 7.846, 'share_2': 0.998, 'share_3': -887897731452606.1, 'share_4': 1.0, 'share_nn': 0.988}
+AlNi_fcc T*=1202 {'D1_bits': 7.896, 'share_2': 0.982, 'share_3': 0.996, 'share_4': 1.0, 'share_nn': 0.311}
+AlTi_bcc T*=631 {'D1_bits': 7.969, 'share_2': 0.793, 'share_3': 0.981, 'share_4': 1.0, 'share_nn': 0.571}
+AlTi_fcc T*=1708 {'D1_bits': 7.944, 'share_2': 0.986, 'share_3': 0.996, 'share_4': 1.0, 'share_nn': 0.148}
+CoNi_bcc T*=308 {'D1_bits': 5.523, 'share_2': 0.929, 'share_3': 0.998, 'share_4': 1.0, 'share_nn': 0.91}
+CoNi_fcc T*=48 {'D1_bits': 6.843, 'share_2': 0.91, 'share_3': 1.0, 'share_4': 1.0, 'share_nn': 0.314}
+CuFe_bcc T*=2553 {'D1_bits': 7.976, 'share_2': 0.981, 'share_3': 0.984, 'share_4': 1.0, 'share_nn': 0.974}
+CuFe_fcc T*=2192 {'D1_bits': 7.985, 'share_2': 0.966, 'share_3': 0.975, 'share_4': 0.999, 'share_nn': 0.952}
+CuNi_bcc T*=45 {'D1_bits': 4.239, 'share_2': 0.33, 'share_3': 0.863, 'share_4': 1.0, 'share_nn': 0.054}
+CuNi_fcc T*=92 {'D1_bits': 2.299, 'share_2': 0.573, 'share_3': 0.998, 'share_4': 1.0, 'share_nn': 0.262}
+FeV_bcc T*=985 {'D1_bits': 7.488, 'share_2': 0.862, 'share_3': -5135274627.66, 'share_4': 1.0, 'share_nn': 0.786}
+FeV_fcc T*=1272 {'D1_bits': 7.833, 'share_2': 0.984, 'share_3': 0.998, 'share_4': 1.0, 'share_nn': 0.143}
+NbNi_bcc T*=3897 {'D1_bits': 5.9, 'share_2': 0.836, 'share_3': 0.985, 'share_4': 0.999, 'share_nn': 0.213}
+NbNi_fcc T*=3899 {'D1_bits': 6.257, 'share_2': 0.865, 'share_3': 0.992, 'share_4': 0.999, 'share_nn': 0.224}
+{
+ "at_T_star": {
+  "n_cells": 20,
+  "n_with_dependence": 20,
+  "share_2_quartiles": [
+   0.8646344462066248,
+   0.9695556038654576,
+   0.9847765872685552
+  ],
+  "share_2_iqr": 0.12014214106193044,
+  "frac_share_2_ge_0.95": 0.55,
+  "frac_share_3_ge_0.95": 0.8,
+  "frac_share_4_ge_0.95": 1.0,
+  "frac_share_nn_ge_0.95": 0.25,
+  "share_nn_median": 0.3257447170855693,
+  "outcome_A_pair_terms_suffice": false,
+  "outcome_C_one_coupling": false,
+  "no_finding": false
+ },
+ "at_1000K": {
+  "n_cells": 20,
+  "n_with_dependence": 20,
+  "share_2_quartiles": [
+   -3280.8693657738154,
+   0.8822919598144519,
+   0.9810482520365453
+  ],
+  "share_2_iqr": 3281.850414025852,
+  "frac_share_2_ge_0.95": 0.35,
+  "frac_share_3_ge_0.95": 0.65,
+  "frac_share_4_ge_0.95": 0.55,
+  "frac_share_nn_ge_0.95": 0.3,
+  "share_nn_median": 0.3621078865688625,
+  "outcome_A_pair_terms_suffice": false,
+  "outcome_C_one_coupling": false,
+  "no_finding": false
+ }
+}

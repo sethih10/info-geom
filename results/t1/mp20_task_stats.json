@@ -1,0 +1,46 @@
+{
+ "n_records": 29446,
+ "n_types": 1749,
+ "n_elements": 89,
+ "precision_types": 41,
+ "by_sites": {
+  "1": {
+   "train": 147,
+   "val": 53,
+   "test": 47,
+   "test_novel": 44,
+   "test_in_unseen_type": 1,
+   "test_orbit_gt_1": 0,
+   "types": 56
+  },
+  "2": {
+   "train": 2740,
+   "val": 933,
+   "test": 910,
+   "test_novel": 906,
+   "test_in_unseen_type": 30,
+   "test_orbit_gt_1": 76,
+   "types": 308
+  },
+  "3": {
+   "train": 9088,
+   "val": 3085,
+   "test": 3074,
+   "test_novel": 3055,
+   "test_in_unseen_type": 70,
+   "test_orbit_gt_1": 777,
+   "types": 605
+  },
+  "4": {
+   "train": 5617,
+   "val": 1819,
+   "test": 1933,
+   "test_novel": 1918,
+   "test_in_unseen_type": 86,
+   "test_orbit_gt_1": 790,
+   "types": 780
+  }
+ },
+ "precision_heldout_orbits": 5336,
+ "precision_types_train_structures": 7839
+}
