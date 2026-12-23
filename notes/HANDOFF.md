@@ -2,6 +2,31 @@
 
 Last updated: 2026-12-23. Keep this file current: update it in the same commit as any new result.
 
+## If you are a new session: start here
+
+1. `source env.sh && python -m pytest -q` should print "22 passed".
+2. Nothing is running: no Slurm job, no background process. Everything is committed and pushed.
+3. The last message to the researcher ended with the question "Shall I write the rules and run
+   the spin-ice test on the data already on disk?" It has not been answered. Ask again or wait;
+   do not start it unasked.
+4. If the answer is yes, the first steps are, in this order: (a) append the rules to
+   `notes/PREREG.md` before computing any correlation; (b) register the magnet positions of
+   `data/spinice/unz/<T>K/coordinates_NNN.dat` to a lattice (columns: x, y, moment x, moment y,
+   axis angle of +45 or -45 degrees; positions jitter between frames; the lattice in that paper
+   may not be plain square ice, so read the paper, Nat. Commun. 14, 5674 (2023), first);
+   (c) reuse `experiments/t3_lattice.py::project_safe` for the fits.
+
+## What is on disk but not in git (under `data/`, on Roihu only)
+
+| Folder | What | Source and licence |
+|---|---|---|
+| `mp_20`, `qm9`, `geom_drugs` | benchmark sets of T0 and T1 | see `notes/LOG.md`, 2026-12-21 |
+| `magndata` probe (60 files) | magnetic structures | Bilbao server; bulk needs the researcher's account |
+| `ba10/`, `ba10_cells.npz` | BA10-18 alloy DFT energies | Hugging Face `colabfit/BA10-18`, CC-BY-4.0 |
+| `mace/` | MACE-MPA-0 medium weights (79 MB) | see `notes/LOG.md`, 2026-12-23 |
+| `oqmd_jarvis/`, `oqmd_lattice.parquet` | copy of OQMD, and its fcc and bcc compounds | Hugging Face `colabfit/JARVIS_OQMD_no_CFID`; licence "unknown": do not redistribute |
+| `spinice/` | measured spin-ice states | Zenodo 10.5281/zenodo.8250892, CC BY 4.0 |
+
 ## Read in this order
 
 1. `CLAUDE.md`: the researcher's brief. Its working rules (section 3) are binding.
